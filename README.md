@@ -63,6 +63,38 @@ Comment out the runs you do not want to execute, e.g., less seeds or/and less da
         - set: `dataset.load_true_graph: true`.
         - set: `dataset.load_graph: false`.
 
+### Local Llama graph refinement with Hugging Face
+
+Using the pip virtual environment, log in interactively (the token is stored outside
+the repository):
+
+```bash
+.venv/bin/hf auth login
+.venv/bin/hf auth whoami
+```
+
+Your account must also have access to
+[meta-llama/Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct).
+Request access on its model page if downloading it returns 403. No token needs to
+be added to `env.py`; the loader uses the saved login or `HF_TOKEN`.
+
+For a short Sachs run with GES and local Llama refinement:
+
+```bash
+.venv/bin/python main.py --config-name sweep_c2bm_bn \
+  hydra.mode=RUN dataset=sachs llm=llama \
+  dataset.load_true_graph=false dataset.load_graph=false \
+  dataset.autoencoder.epochs=5 trainer.max_epochs=5 trainer.devices=1 \
+  engine.test_interv_noise=0
+```
+
+The first run downloads Llama weights and the RAG sentence embedding model.
+Sachs uses the bundled background documents. Llama inference selects CUDA, Apple
+MPS, or CPU according to availability. Generation settings are under
+`llm.generation_kwargs`; model loading settings are under `llm.llm_model_kwargs`.
+The default Llama configuration does not use 4-bit quantization. Changing from GPT
+to Llama is a different experimental setting from the paper's GPT-based results.
+
 6) (optional) to enable logging with wandb, set `trainer.logger: wandb` and insert you wandb entity in env.py:
 
 7) run the code:  `python main.py --config-name sweep_{}.yaml`
