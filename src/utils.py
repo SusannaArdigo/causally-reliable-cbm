@@ -20,7 +20,7 @@ import warnings
 import numbers
 
 def model_has_concepts(model):
-    if target_classname(model) in ['BlackBox_Multi', 'CBM', 'CEM', 'C2BM', 'SCBM']:
+    if target_classname(model) in ['BlackBox_Multi', 'CBM', 'CEM', 'C2BM', 'C2BMMessagePassing', 'SCBM']:
         return True
     elif target_classname(model) in ['BlackBox']:
         return False
@@ -29,7 +29,7 @@ def model_has_concepts(model):
     
 
 def model_is_causal(model):
-    if target_classname(model) in ['C2BM']:
+    if target_classname(model) in ['C2BM', 'C2BMMessagePassing']:
         return True
     elif target_classname(model) in ['BlackBox', 'BlackBox_Multi', 'CEM', 'CBM', 'SCBM']:
         return False

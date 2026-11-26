@@ -75,6 +75,12 @@ class C2BM(nn.Module):
         # get list of propagators
         self.prop_type = prop_type
         self.cat_latent = cat_latent
+        self._build_propagators(graph_levels, hidden_size, n_layers_propagation, activation)
+
+    def _build_propagators(self, graph_levels, hidden_size, n_layers_propagation, activation):
+        prop_type = self.prop_type
+        cat_latent = self.cat_latent
+        concept_hidden_size = self.concept_hidden_size
         if prop_type in ['dense', 'mlp', 'embeddings', 'equations']:
             self.propagators = nn.ModuleDict()
             for i in range(1, len(graph_levels)):
