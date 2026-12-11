@@ -1,0 +1,345 @@
+{
+  "meta": {
+    "intervention_prob": 0.8,
+    "batch_size": 512,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "summary": {
+    "BlackBox": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7904518585312094,
+      "acc_pre_std": 0.00034947148810164576,
+      "acc_do_parents_mean": 0.7904518585312094,
+      "cace_before_mean": 0.0,
+      "cace_after_mean": 0.0
+    },
+    "CBM-Linear": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.788347860935778,
+      "acc_pre_std": 0.00021643591819148886,
+      "acc_do_parents_mean": 1.0,
+      "cace_before_mean": 0.12527764588594437,
+      "cace_after_mean": 0.21617536743481955
+    },
+    "CBM-MLP": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7816685034899643,
+      "acc_pre_std": 0.006587384004624636,
+      "acc_do_parents_mean": 0.9954747353304612,
+      "cace_before_mean": 0.1045513426264127,
+      "cace_after_mean": 0.05997509385148684
+    },
+    "CEM": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7879971946698728,
+      "acc_pre_std": 0.0032629874596597987,
+      "acc_do_parents_mean": 0.9998330160638546,
+      "cace_before_mean": 0.13726054628690085,
+      "cace_after_mean": 0.11071023096640904
+    },
+    "C2BM": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7862772601275757,
+      "acc_pre_std": 0.001718069146964852,
+      "acc_do_parents_mean": 1.0,
+      "cace_before_mean": 0.26124106844266254,
+      "cace_after_mean": 0.0
+    },
+    "MP_shared": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7888822095314431,
+      "acc_pre_std": 0.0013039724146113698,
+      "acc_do_parents_mean": 1.0,
+      "cace_before_mean": 0.2438498536745707,
+      "cace_after_mean": 0.0
+    },
+    "MP_untied": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7888321143505994,
+      "acc_pre_std": 0.005203847477769893,
+      "acc_do_parents_mean": 1.0,
+      "cace_before_mean": 0.2017875462770462,
+      "cace_after_mean": 0.0
+    },
+    "RelMP": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7902013826269912,
+      "acc_pre_std": 0.0007641225788095844,
+      "acc_do_parents_mean": 1.0,
+      "cace_before_mean": 0.1914147436618805,
+      "cace_after_mean": 0.0
+    },
+    "RelFG_do": {
+      "n_seeds": 3,
+      "acc_pre_mean": 0.7909862071268744,
+      "acc_pre_std": 0.0009057243176916903,
+      "acc_do_parents_mean": 1.0,
+      "cace_before_mean": 0.13559046387672424,
+      "cace_after_mean": 0.0
+    }
+  },
+  "records": [
+    {
+      "seed": 1,
+      "models": {
+        "BlackBox": {
+          "params": 37122,
+          "epochs": 96,
+          "acc_pre": 0.7900510970844605,
+          "acc_do_parents": 0.7900510970844605,
+          "cace_before_do_qual": 0.0,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 16.6
+        },
+        "CBM-Linear": {
+          "params": 38736,
+          "epochs": 80,
+          "acc_pre": 0.7881474802124036,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.12226347625255585,
+          "cace_after_do_qual": 0.21749405562877655,
+          "elapsed_s": 90.8
+        },
+        "CBM-MLP": {
+          "params": 39061,
+          "epochs": 39,
+          "acc_pre": 0.7853421500851618,
+          "acc_do_parents": 0.9959923855325118,
+          "cace_before_do_qual": 0.08416784554719925,
+          "cace_after_do_qual": 0.04561556503176689,
+          "elapsed_s": 46.9
+        },
+        "CEM": {
+          "params": 41258,
+          "epochs": 104,
+          "acc_pre": 0.7833884380322613,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.13387423753738403,
+          "cace_after_do_qual": 0.11481302976608276,
+          "elapsed_s": 190.2
+        },
+        "C2BM": {
+          "params": 48320,
+          "epochs": 89,
+          "acc_pre": 0.7852419597234745,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.2796933948993683,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 135.9
+        },
+        "MP_shared": {
+          "params": 48486,
+          "epochs": 54,
+          "acc_pre": 0.7874461476805932,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.2556004822254181,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 62.8
+        },
+        "MP_untied": {
+          "params": 49664,
+          "epochs": 102,
+          "acc_pre": 0.7916541428714557,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.16834014654159546,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 133.3
+        },
+        "RelMP": {
+          "params": 48660,
+          "epochs": 57,
+          "acc_pre": 0.78934976455265,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.20267076790332794,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 70.8
+        },
+        "RelFG_do": {
+          "params": 48660,
+          "epochs": 61,
+          "acc_pre": 0.7905019537120529,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.1376187950372696,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 90.1
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "models": {
+        "BlackBox": {
+          "params": 37122,
+          "epochs": 82,
+          "acc_pre": 0.7904017633503657,
+          "acc_do_parents": 0.7904017633503657,
+          "cace_before_do_qual": 0.0,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 14.1
+        },
+        "CBM-Linear": {
+          "params": 38736,
+          "epochs": 81,
+          "acc_pre": 0.7882476705740907,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.12450071424245834,
+          "cace_after_do_qual": 0.21163511276245117,
+          "elapsed_s": 90.6
+        },
+        "CBM-MLP": {
+          "params": 39061,
+          "epochs": 49,
+          "acc_pre": 0.7872457669572187,
+          "acc_do_parents": 0.9956417192666066,
+          "cace_before_do_qual": 0.08605103194713593,
+          "cace_after_do_qual": 0.06822565197944641,
+          "elapsed_s": 55.7
+        },
+        "CEM": {
+          "params": 41258,
+          "epochs": 91,
+          "acc_pre": 0.7905019537120529,
+          "acc_do_parents": 0.999499048191564,
+          "cace_before_do_qual": 0.14206518232822418,
+          "cace_after_do_qual": 0.10898831486701965,
+          "elapsed_s": 166.9
+        },
+        "C2BM": {
+          "params": 48320,
+          "epochs": 39,
+          "acc_pre": 0.7848912934575694,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.2999945878982544,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 60.5
+        },
+        "MP_shared": {
+          "params": 48486,
+          "epochs": 44,
+          "acc_pre": 0.788598336839996,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.2636953592300415,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 51.7
+        },
+        "MP_untied": {
+          "params": 49664,
+          "epochs": 134,
+          "acc_pre": 0.7933072838392946,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.16874445974826813,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 173.9
+        },
+        "RelMP": {
+          "params": 48660,
+          "epochs": 53,
+          "acc_pre": 0.7912032862438634,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.190034419298172,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 65.3
+        },
+        "RelFG_do": {
+          "params": 48660,
+          "epochs": 48,
+          "acc_pre": 0.7902013826269912,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.13655617833137512,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 70.1
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "models": {
+        "BlackBox": {
+          "params": 37122,
+          "epochs": 74,
+          "acc_pre": 0.7909027151588017,
+          "acc_do_parents": 0.7909027151588017,
+          "cace_before_do_qual": 0.0,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 12.7
+        },
+        "CBM-Linear": {
+          "params": 38736,
+          "epochs": 58,
+          "acc_pre": 0.7886484320208396,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.1290687471628189,
+          "cace_after_do_qual": 0.2193969339132309,
+          "elapsed_s": 65.6
+        },
+        "CBM-MLP": {
+          "params": 39061,
+          "epochs": 51,
+          "acc_pre": 0.7724175934275123,
+          "acc_do_parents": 0.9947901011922653,
+          "cace_before_do_qual": 0.14343515038490295,
+          "cace_after_do_qual": 0.06608406454324722,
+          "elapsed_s": 58.9
+        },
+        "CEM": {
+          "params": 41258,
+          "epochs": 89,
+          "acc_pre": 0.7901011922653041,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.1358422189950943,
+          "cace_after_do_qual": 0.10832934826612473,
+          "elapsed_s": 164.3
+        },
+        "C2BM": {
+          "params": 48320,
+          "epochs": 31,
+          "acc_pre": 0.7886985272016832,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.204035222530365,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 47.0
+        },
+        "MP_shared": {
+          "params": 48486,
+          "epochs": 60,
+          "acc_pre": 0.7906021440737401,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.21225371956825256,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 69.9
+        },
+        "MP_untied": {
+          "params": 49664,
+          "epochs": 31,
+          "acc_pre": 0.781534916341048,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.268278032541275,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 39.3
+        },
+        "RelMP": {
+          "params": 48660,
+          "epochs": 69,
+          "acc_pre": 0.7900510970844605,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.18153904378414154,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 84.7
+        },
+        "RelFG_do": {
+          "params": 48660,
+          "epochs": 47,
+          "acc_pre": 0.792255285041579,
+          "acc_do_parents": 1.0,
+          "cace_before_do_qual": 0.13259641826152802,
+          "cace_after_do_qual": 0.0,
+          "elapsed_s": 71.8
+        }
+      }
+    }
+  ]
+}

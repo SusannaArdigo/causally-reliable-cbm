@@ -1,4 +1,4 @@
-from src.completion.llm.llama_v3_2 import get_llm_access, get_pretrained_llm
+from src.completion.llm.llama_v3_2 import LlamaClient
 from src.completion.graph_completion import complete_graph
 from src.completion.context_generator import Context_generator
 from src.completion.llm.llm_client import llm_client
@@ -7,9 +7,10 @@ from src.plots import maybe_plot_graph
 def complete_graph_with_llm(cfg, predicted_graph, dataset_name):
     # Complete the causal graph with an LLM and a RAG
     if cfg.llm is not None:
-        # get_llm_access()
-        # llm_model, llm_tokenizer = get_pretrained_llm(cfg.llm)
-        llm_model = llm_client(LLM=cfg.llm.get('name'), temperature=cfg.llm.get('temperature'), max_tries=cfg.llm.get('max_tries'))
+        if cfg.llm.name == 'llama':
+            llm_model = LlamaClient(cfg.llm)
+        else:
+            llm_model = llm_client(LLM=cfg.llm.get('name'), temperature=cfg.llm.get('temperature'), max_tries=cfg.llm.get('max_tries'))
         if cfg.rag is not None:
             rag_model = Context_generator(llm=llm_model, 
                                           embedder=cfg.rag.get('embedder'),

@@ -1,0 +1,1564 @@
+{
+  "per_seed": [
+    {
+      "seed": 1,
+      "x_roots_queries": {
+        "none": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4377711700549845,
+            "mean_shift_from_exact_base": 0.0
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.0020240246356228583,
+            "mean_p_dysp1": 0.4397600304532755,
+            "mean_shift_from_exact_base": 0.0020240246356228583
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.003124210952103966,
+            "mean_p_dysp1": 0.43934295369080634,
+            "mean_shift_from_exact_base": 0.003124210952103966
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.011324840588985126,
+            "mean_p_dysp1": 0.44187516857683656,
+            "mean_shift_from_exact_base": 0.011324840588985126
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.04096217277312292,
+            "mean_p_dysp1": 0.4419982256889343,
+            "mean_shift_from_exact_base": 0.04096217277312292
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.029095925536311174,
+            "mean_p_dysp1": 0.42030693954229353,
+            "mean_shift_from_exact_base": 0.029095925536311174
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.028912954634291818,
+            "mean_p_dysp1": 0.43965943428874016,
+            "mean_shift_from_exact_base": 0.028912954634291818
+          }
+        },
+        "obs_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.621469173221769,
+            "mean_shift_from_exact_base": 0.18369800316678447
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.006583061119787888,
+            "mean_p_dysp1": 0.627890541337905,
+            "mean_shift_from_exact_base": 0.1901193712829206
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.00303923309985478,
+            "mean_p_dysp1": 0.6184310193920649,
+            "mean_shift_from_exact_base": 0.1806598493370804
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.012098348544805826,
+            "mean_p_dysp1": 0.6251074151992798,
+            "mean_shift_from_exact_base": 0.18733624541251617
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.1794709475179335,
+            "mean_p_dysp1": 0.4419982256889343,
+            "mean_shift_from_exact_base": 0.04096217277312292
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.20116223370182718,
+            "mean_p_dysp1": 0.42030693954229353,
+            "mean_shift_from_exact_base": 0.029095925536311174
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.1972722993818244,
+            "mean_p_dysp1": 0.4241968644037843,
+            "mean_shift_from_exact_base": 0.04032387765285702
+          }
+        },
+        "do_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4377711700549844,
+            "mean_shift_from_exact_base": 3.136102488809911e-16
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.002024024635622981,
+            "mean_p_dysp1": 0.4397600304532755,
+            "mean_shift_from_exact_base": 0.002024024635622853
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.003124210952103919,
+            "mean_p_dysp1": 0.43934295369080656,
+            "mean_shift_from_exact_base": 0.0031242109521038832
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.011324840566633413,
+            "mean_p_dysp1": 0.44187516854703424,
+            "mean_shift_from_exact_base": 0.011324840566633384
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.040962172773122925,
+            "mean_p_dysp1": 0.4419982256889343,
+            "mean_shift_from_exact_base": 0.04096217277312292
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.02909592553631113,
+            "mean_p_dysp1": 0.42030693954229353,
+            "mean_shift_from_exact_base": 0.029095925536311174
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.04012436884028069,
+            "mean_p_dysp1": 0.42467160549759864,
+            "mean_shift_from_exact_base": 0.04012436884028072
+          }
+        },
+        "do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.13932560537428054,
+            "mean_shift_from_exact_base": 0.298445564680704
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.0017137104971707874,
+            "mean_p_dysp1": 0.1385922766323456,
+            "mean_shift_from_exact_base": 0.299178893422639
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.0015306652517963965,
+            "mean_p_dysp1": 0.1377949401224841,
+            "mean_shift_from_exact_base": 0.29997622993250034
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.00238382195858302,
+            "mean_p_dysp1": 0.14014426451921463,
+            "mean_shift_from_exact_base": 0.2976269050142292
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.02497676392409434,
+            "mean_p_dysp1": 0.1530249008089304,
+            "mean_shift_from_exact_base": 0.28474626956642907
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.05961760965317096,
+            "mean_p_dysp1": 0.19894321537017823,
+            "mean_shift_from_exact_base": 0.23882795502753298
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.1749914786811134,
+            "mean_p_dysp1": 0.3143171101436019,
+            "mean_shift_from_exact_base": 0.12345408599959057
+          }
+        },
+        "do_bronc1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.8065542675623801,
+            "mean_shift_from_exact_base": 0.36878309750739563
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.0032288520839558817,
+            "mean_p_dysp1": 0.809783119646336,
+            "mean_shift_from_exact_base": 0.3720119495913515
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.004263588841575425,
+            "mean_p_dysp1": 0.8108178564039554,
+            "mean_shift_from_exact_base": 0.373046686348971
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.004682000596621977,
+            "mean_p_dysp1": 0.8112362679541111,
+            "mean_shift_from_exact_base": 0.37346509810401757
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.03815995888246082,
+            "mean_p_dysp1": 0.8242816017568111,
+            "mean_shift_from_exact_base": 0.3865104312557231
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.01471909593797406,
+            "mean_p_dysp1": 0.8164679403603077,
+            "mean_shift_from_exact_base": 0.37869677058471996
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.21786057601814537,
+            "mean_p_dysp1": 0.5886936483830214,
+            "mean_shift_from_exact_base": 0.15092252148925026
+          }
+        },
+        "obs_xray1_do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4290992685559072,
+            "mean_shift_from_exact_base": 0.013885911059670568
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.005022489845013336,
+            "mean_p_dysp1": 0.43082074183345254,
+            "mean_shift_from_exact_base": 0.013231236269680171
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.014161717063507719,
+            "mean_p_dysp1": 0.41500639490083474,
+            "mean_shift_from_exact_base": 0.02282668573724877
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.014625675107973872,
+            "mean_p_dysp1": 0.4209393758773804,
+            "mean_shift_from_exact_base": 0.021696054708518347
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.27607436806735175,
+            "mean_p_dysp1": 0.1530249008089304,
+            "mean_shift_from_exact_base": 0.28474626956642907
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.2301560535284557,
+            "mean_p_dysp1": 0.19894321537017823,
+            "mean_shift_from_exact_base": 0.23882795502753298
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.14592328197535653,
+            "mean_p_dysp1": 0.2831759453266859,
+            "mean_shift_from_exact_base": 0.15459518347443385
+          }
+        }
+      },
+      "x_roots_xray_contrast": {
+        "Exact Bayes": {
+          "acc_before_xray": 0.573,
+          "acc_after_obs_true_xray": 0.5965,
+          "tv_to_exact_after_obs_true_xray": 0.0,
+          "self_shift_obs_xray1": 0.18369800316678447,
+          "self_shift_do_xray1": 3.136102488809911e-16
+        },
+        "RelFactor + ExactAE": {
+          "acc_before_xray": 0.574,
+          "acc_after_obs_true_xray": 0.5955,
+          "tv_to_exact_after_obs_true_xray": 0.003467826335672071,
+          "self_shift_obs_xray1": 0.17908806570125854,
+          "self_shift_do_xray1": 3.8884173658715324e-16
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "acc_before_xray": 0.573,
+          "acc_after_obs_true_xray": 0.602,
+          "tv_to_exact_after_obs_true_xray": 0.010155288220244566,
+          "self_shift_obs_xray1": 0.1832322464734316,
+          "self_shift_do_xray1": 2.2351741790771485e-11
+        },
+        "C2BM": {
+          "acc_before_xray": 0.568,
+          "acc_after_obs_true_xray": 0.568,
+          "tv_to_exact_after_obs_true_xray": 0.06351941137561608,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "C2BM-RelMP": {
+          "acc_before_xray": 0.567,
+          "acc_after_obs_true_xray": 0.567,
+          "tv_to_exact_after_obs_true_xray": 0.04728578597855931,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "SCBM": {
+          "acc_before_xray": 0.568,
+          "acc_after_obs_true_xray": 0.5755,
+          "tv_to_exact_after_obs_true_xray": 0.04976827031757901,
+          "self_shift_obs_xray1": 0.03435113030672073,
+          "self_shift_do_xray1": 0.03435113030672073
+        }
+      },
+      "x_all": {
+        "Exact Bayes": {
+          "base_tv_to_exact": 0.0,
+          "base_acc": 0.7205,
+          "post_do_b0_tv_to_exact": 0.0,
+          "post_do_b0_acc": 0.884,
+          "obs_true_xray_acc": 0.7205
+        },
+        "RelFactor + ExactAE": {
+          "base_tv_to_exact": 0.0027332567154803975,
+          "base_acc": 0.718,
+          "post_do_b0_tv_to_exact": 0.0024133335628612326,
+          "post_do_b0_acc": 0.8835,
+          "obs_true_xray_tv": 0.0031023447911336767
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "base_tv_to_exact": 0.03376741306714591,
+          "base_acc": 0.71,
+          "post_do_b0_tv_to_exact": 0.016174122345194875,
+          "post_do_b0_acc": 0.882,
+          "obs_true_xray_tv": 0.03935383275326566
+        },
+        "C2BM": {
+          "base_tv_to_exact": 0.041953044601217584,
+          "base_acc": 0.7125,
+          "post_do_b0_tv_to_exact": 0.06611682044175746,
+          "post_do_b0_acc": 0.8815
+        },
+        "C2BM-RelMP": {
+          "base_tv_to_exact": 0.053450801749434014,
+          "base_acc": 0.706,
+          "post_do_b0_tv_to_exact": 0.09516911228043776,
+          "post_do_b0_acc": 0.8815
+        },
+        "SCBM": {
+          "base_tv_to_exact": 0.04307388260536381,
+          "base_acc": 0.7065,
+          "post_do_b0_tv_to_exact": 0.060935178101101245,
+          "post_do_b0_acc": 0.867
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "x_roots_queries": {
+        "none": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.44103885486905287,
+            "mean_shift_from_exact_base": 0.0
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.006564334510546322,
+            "mean_p_dysp1": 0.4476022817209462,
+            "mean_shift_from_exact_base": 0.006564334510546322
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.011522909297874513,
+            "mean_p_dysp1": 0.45215164587677015,
+            "mean_shift_from_exact_base": 0.011522909297874513
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.0157456361647765,
+            "mean_p_dysp1": 0.45300753493607043,
+            "mean_shift_from_exact_base": 0.0157456361647765
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.030602868413636068,
+            "mean_p_dysp1": 0.4414161267019808,
+            "mean_shift_from_exact_base": 0.030602868413636068
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.024686858041220235,
+            "mean_p_dysp1": 0.4279667926877737,
+            "mean_shift_from_exact_base": 0.024686858041220235
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.029370604791743006,
+            "mean_p_dysp1": 0.44642522747814656,
+            "mean_shift_from_exact_base": 0.029370604791743006
+          }
+        },
+        "obs_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.6230620990685688,
+            "mean_shift_from_exact_base": 0.18202324419951593
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.008382073519822402,
+            "mean_p_dysp1": 0.6313572029240333,
+            "mean_shift_from_exact_base": 0.19031834805498057
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.010296591896321686,
+            "mean_p_dysp1": 0.6251403992324354,
+            "mean_shift_from_exact_base": 0.18410154436338252
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.016286924887844244,
+            "mean_p_dysp1": 0.632068086206913,
+            "mean_shift_from_exact_base": 0.19102923164705926
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.18164597242060465,
+            "mean_p_dysp1": 0.4414161267019808,
+            "mean_shift_from_exact_base": 0.030602868413636068
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.19509530661921365,
+            "mean_p_dysp1": 0.4279667926877737,
+            "mean_shift_from_exact_base": 0.024686858041220235
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.18501317932750447,
+            "mean_p_dysp1": 0.4380489241555333,
+            "mean_shift_from_exact_base": 0.030836747746841787
+          }
+        },
+        "do_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.44103885486905275,
+            "mean_shift_from_exact_base": 3.110428581365454e-16
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.00656433451054644,
+            "mean_p_dysp1": 0.4476022817209462,
+            "mean_shift_from_exact_base": 0.006564334510546327
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.011522909297874605,
+            "mean_p_dysp1": 0.4521516458767701,
+            "mean_shift_from_exact_base": 0.011522909297874515
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.015745636112622505,
+            "mean_p_dysp1": 0.4530075349211693,
+            "mean_shift_from_exact_base": 0.015745636112622433
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.030602868413636086,
+            "mean_p_dysp1": 0.4414161267019808,
+            "mean_shift_from_exact_base": 0.030602868413636068
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.024686858041220207,
+            "mean_p_dysp1": 0.4279667926877737,
+            "mean_shift_from_exact_base": 0.024686858041220235
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.030129950094199727,
+            "mean_p_dysp1": 0.4373823828697205,
+            "mean_shift_from_exact_base": 0.03012995009419972
+          }
+        },
+        "do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.14006102387554814,
+            "mean_shift_from_exact_base": 0.3009778309935047
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.00654761529153857,
+            "mean_p_dysp1": 0.1335134085840096,
+            "mean_shift_from_exact_base": 0.3075254462850433
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.0014826547546594282,
+            "mean_p_dysp1": 0.13883155731025196,
+            "mean_shift_from_exact_base": 0.3022072975588009
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.002811021455217004,
+            "mean_p_dysp1": 0.14091217067092657,
+            "mean_shift_from_exact_base": 0.300126683732465
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.027173012324567203,
+            "mean_p_dysp1": 0.14945381682924927,
+            "mean_shift_from_exact_base": 0.2915850387094245
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.016310861167983318,
+            "mean_p_dysp1": 0.13138165276497601,
+            "mean_shift_from_exact_base": 0.3096572025324852
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.18468994274042677,
+            "mean_p_dysp1": 0.32475110118091105,
+            "mean_shift_from_exact_base": 0.11628788825307794
+          }
+        },
+        "do_bronc1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.8066768373125913,
+            "mean_shift_from_exact_base": 0.36563798244353846
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.01297832298618963,
+            "mean_p_dysp1": 0.8196551602987809,
+            "mean_shift_from_exact_base": 0.37861630542972813
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.021320597452387752,
+            "mean_p_dysp1": 0.8279974347649791,
+            "mean_shift_from_exact_base": 0.3869585798959263
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.021699455720770075,
+            "mean_p_dysp1": 0.828376292437315,
+            "mean_shift_from_exact_base": 0.3873374381643086
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.018467864082602353,
+            "mean_p_dysp1": 0.8219480233490467,
+            "mean_shift_from_exact_base": 0.38090916812422865
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.02095155952347312,
+            "mean_p_dysp1": 0.8276278249025345,
+            "mean_shift_from_exact_base": 0.3865889702719002
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.22386158068717749,
+            "mean_p_dysp1": 0.5828152558654547,
+            "mean_shift_from_exact_base": 0.14177640175636105
+          }
+        },
+        "obs_xray1_do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.43041093879209774,
+            "mean_shift_from_exact_base": 0.01522291444547613
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.008611645496300842,
+            "mean_p_dysp1": 0.42182109778032123,
+            "mean_shift_from_exact_base": 0.01964768962833303
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.018513543455915982,
+            "mean_p_dysp1": 0.4118989171624845,
+            "mean_shift_from_exact_base": 0.029222150995673168
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.014919711802442767,
+            "mean_p_dysp1": 0.41774804939329624,
+            "mean_shift_from_exact_base": 0.026290672960395754
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.2809571226324694,
+            "mean_p_dysp1": 0.14945381682924927,
+            "mean_shift_from_exact_base": 0.2915850387094245
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.2990292864555301,
+            "mean_p_dysp1": 0.13138165276497601,
+            "mean_shift_from_exact_base": 0.3096572025324852
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.10406920417042395,
+            "mean_p_dysp1": 0.3263417650833726,
+            "mean_shift_from_exact_base": 0.11469712024737902
+          }
+        }
+      },
+      "x_roots_xray_contrast": {
+        "Exact Bayes": {
+          "acc_before_xray": 0.584,
+          "acc_after_obs_true_xray": 0.605,
+          "tv_to_exact_after_obs_true_xray": 0.0,
+          "self_shift_obs_xray1": 0.18202324419951593,
+          "self_shift_do_xray1": 3.110428581365454e-16
+        },
+        "RelFactor + ExactAE": {
+          "acc_before_xray": 0.586,
+          "acc_after_obs_true_xray": 0.605,
+          "tv_to_exact_after_obs_true_xray": 0.01039097975775816,
+          "self_shift_obs_xray1": 0.17298875335566521,
+          "self_shift_do_xray1": 2.645939023437904e-16
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "acc_before_xray": 0.5785,
+          "acc_after_obs_true_xray": 0.604,
+          "tv_to_exact_after_obs_true_xray": 0.01324406373905091,
+          "self_shift_obs_xray1": 0.17906055204942822,
+          "self_shift_do_xray1": 1.1175870895385742e-10
+        },
+        "C2BM": {
+          "acc_before_xray": 0.5845,
+          "acc_after_obs_true_xray": 0.5845,
+          "tv_to_exact_after_obs_true_xray": 0.06053679081853153,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "C2BM-RelMP": {
+          "acc_before_xray": 0.58,
+          "acc_after_obs_true_xray": 0.58,
+          "tv_to_exact_after_obs_true_xray": 0.048097694805718384,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "SCBM": {
+          "acc_before_xray": 0.575,
+          "acc_after_obs_true_xray": 0.5845,
+          "tv_to_exact_after_obs_true_xray": 0.05222146714361462,
+          "self_shift_obs_xray1": 0.026237568493932484,
+          "self_shift_do_xray1": 0.026237568493932484
+        }
+      },
+      "x_all": {
+        "Exact Bayes": {
+          "base_tv_to_exact": 0.0,
+          "base_acc": 0.694,
+          "post_do_b0_tv_to_exact": 0.0,
+          "post_do_b0_acc": 0.8795,
+          "obs_true_xray_acc": 0.6965
+        },
+        "RelFactor + ExactAE": {
+          "base_tv_to_exact": 0.010062453728109464,
+          "base_acc": 0.692,
+          "post_do_b0_tv_to_exact": 0.002618217465507999,
+          "post_do_b0_acc": 0.8795,
+          "obs_true_xray_tv": 0.0104447319078047
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "base_tv_to_exact": 0.03685055289355096,
+          "base_acc": 0.687,
+          "post_do_b0_tv_to_exact": 0.010556345952329533,
+          "post_do_b0_acc": 0.876,
+          "obs_true_xray_tv": 0.0427696750416626
+        },
+        "C2BM": {
+          "base_tv_to_exact": 0.04676912383767819,
+          "base_acc": 0.6895,
+          "post_do_b0_tv_to_exact": 0.04916972512906682,
+          "post_do_b0_acc": 0.8715
+        },
+        "C2BM-RelMP": {
+          "base_tv_to_exact": 0.05908577603811348,
+          "base_acc": 0.6845,
+          "post_do_b0_tv_to_exact": 0.037675603223826314,
+          "post_do_b0_acc": 0.8665
+        },
+        "SCBM": {
+          "base_tv_to_exact": 0.05104917480849539,
+          "base_acc": 0.689,
+          "post_do_b0_tv_to_exact": 0.031194534887868077,
+          "post_do_b0_acc": 0.8745
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "x_roots_queries": {
+        "none": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4357221095903339,
+            "mean_shift_from_exact_base": 0.0
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.008276389942460627,
+            "mean_p_dysp1": 0.42744571964787326,
+            "mean_shift_from_exact_base": 0.008276389942460627
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.00544374098004962,
+            "mean_p_dysp1": 0.43959245766484617,
+            "mean_shift_from_exact_base": 0.00544374098004962
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.01177811732078732,
+            "mean_p_dysp1": 0.4441865466237068,
+            "mean_shift_from_exact_base": 0.01177811732078732
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.03339085831150058,
+            "mean_p_dysp1": 0.42390760096162555,
+            "mean_shift_from_exact_base": 0.03339085831150058
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.02408248364322667,
+            "mean_p_dysp1": 0.43746333664655684,
+            "mean_shift_from_exact_base": 0.02408248364322667
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.01770745704190379,
+            "mean_p_dysp1": 0.427609922349453,
+            "mean_shift_from_exact_base": 0.01770745704190379
+          }
+        },
+        "obs_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.6094688695925388,
+            "mean_shift_from_exact_base": 0.1737467600022049
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.0063983083837344315,
+            "mean_p_dysp1": 0.6056609093827089,
+            "mean_shift_from_exact_base": 0.169938799792375
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.006187802360226939,
+            "mean_p_dysp1": 0.6106653161347337,
+            "mean_shift_from_exact_base": 0.17494320654439985
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.0147606149342948,
+            "mean_p_dysp1": 0.6194926701188087,
+            "mean_shift_from_exact_base": 0.18377056052102422
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.1855612692008827,
+            "mean_p_dysp1": 0.42390760096162555,
+            "mean_shift_from_exact_base": 0.03339085831150058
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.17200553234248497,
+            "mean_p_dysp1": 0.43746333664655684,
+            "mean_shift_from_exact_base": 0.02408248364322667
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.23908387013479207,
+            "mean_p_dysp1": 0.37038502471894025,
+            "mean_shift_from_exact_base": 0.06597785951198407
+          }
+        },
+        "do_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.43572210959033386,
+            "mean_shift_from_exact_base": 3.1202818107090027e-16
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.008276389942460473,
+            "mean_p_dysp1": 0.42744571964787337,
+            "mean_shift_from_exact_base": 0.008276389942460577
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.005443740980049651,
+            "mean_p_dysp1": 0.4395924576648465,
+            "mean_shift_from_exact_base": 0.0054437409800496325
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.011778117365490847,
+            "mean_p_dysp1": 0.4441865466833115,
+            "mean_shift_from_exact_base": 0.011778117365490804
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.03339085831150054,
+            "mean_p_dysp1": 0.42390760096162555,
+            "mean_shift_from_exact_base": 0.03339085831150058
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.024082483643226696,
+            "mean_p_dysp1": 0.43746333664655684,
+            "mean_shift_from_exact_base": 0.02408248364322667
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.06662746593056879,
+            "mean_p_dysp1": 0.36976524799317123,
+            "mean_shift_from_exact_base": 0.06662746593056888
+          }
+        },
+        "do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.13883969268794466,
+            "mean_shift_from_exact_base": 0.29688241690238926
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.001983841455322861,
+            "mean_p_dysp1": 0.13685585123262178,
+            "mean_shift_from_exact_base": 0.29886625835771213
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.004130918280808854,
+            "mean_p_dysp1": 0.14297010561530848,
+            "mean_shift_from_exact_base": 0.29275200397502543
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.007217303371991431,
+            "mean_p_dysp1": 0.14597067299485206,
+            "mean_shift_from_exact_base": 0.2897514368339004
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.04387127892393026,
+            "mean_p_dysp1": 0.15235390250198544,
+            "mean_shift_from_exact_base": 0.28336820673723984
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.014834361855451462,
+            "mean_p_dysp1": 0.13027875035628678,
+            "mean_shift_from_exact_base": 0.30544335854673116
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.22349977212552619,
+            "mean_p_dysp1": 0.36233938893675804,
+            "mean_shift_from_exact_base": 0.07339109951335071
+          }
+        },
+        "do_bronc1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.8064732821146574,
+            "mean_shift_from_exact_base": 0.37075117252432355
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.005058655352951803,
+            "mean_p_dysp1": 0.8014146267617056,
+            "mean_shift_from_exact_base": 0.36569251717137174
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.009359803422907799,
+            "mean_p_dysp1": 0.8158330855375653,
+            "mean_shift_from_exact_base": 0.38011097594723126
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.0098201817338738,
+            "mean_p_dysp1": 0.8162934626638889,
+            "mean_shift_from_exact_base": 0.38057135425819727
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.028444958283960757,
+            "mean_p_dysp1": 0.8053512259125709,
+            "mean_shift_from_exact_base": 0.3696291161322472
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.008489370202400714,
+            "mean_p_dysp1": 0.8132815450727939,
+            "mean_shift_from_exact_base": 0.37755943577675793
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.3012780571366277,
+            "mean_p_dysp1": 0.5051952351629734,
+            "mean_shift_from_exact_base": 0.06948697751073556
+          }
+        },
+        "obs_xray1_do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4187118299292373,
+            "mean_shift_from_exact_base": 0.02005457581614024
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.006020394171526682,
+            "mean_p_dysp1": 0.42011780516487407,
+            "mean_shift_from_exact_base": 0.018815609763202883
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.006695532129096872,
+            "mean_p_dysp1": 0.41913205591719643,
+            "mean_shift_from_exact_base": 0.018904444895999788
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.013306939874735394,
+            "mean_p_dysp1": 0.4279602322280407,
+            "mean_shift_from_exact_base": 0.01945213968519907
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.2663579270761433,
+            "mean_p_dysp1": 0.15235390250198544,
+            "mean_shift_from_exact_base": 0.28336820673723984
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.28843307888563446,
+            "mean_p_dysp1": 0.13027875035628678,
+            "mean_shift_from_exact_base": 0.30544335854673116
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.08906620884229881,
+            "mean_p_dysp1": 0.329693289346993,
+            "mean_shift_from_exact_base": 0.10602884377599978
+          }
+        }
+      },
+      "x_roots_xray_contrast": {
+        "Exact Bayes": {
+          "acc_before_xray": 0.6045,
+          "acc_after_obs_true_xray": 0.617,
+          "tv_to_exact_after_obs_true_xray": 0.0,
+          "self_shift_obs_xray1": 0.1737467600022049,
+          "self_shift_do_xray1": 3.1202818107090027e-16
+        },
+        "RelFactor + ExactAE": {
+          "acc_before_xray": 0.605,
+          "acc_after_obs_true_xray": 0.617,
+          "tv_to_exact_after_obs_true_xray": 0.0052640447325942715,
+          "self_shift_obs_xray1": 0.17107285846988762,
+          "self_shift_do_xray1": 5.410949466266857e-16
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "acc_before_xray": 0.61,
+          "acc_after_obs_true_xray": 0.6165,
+          "tv_to_exact_after_obs_true_xray": 0.010408322978843096,
+          "self_shift_obs_xray1": 0.17530612299591303,
+          "self_shift_do_xray1": 4.470348358154297e-11
+        },
+        "C2BM": {
+          "acc_before_xray": 0.5955,
+          "acc_after_obs_true_xray": 0.5955,
+          "tv_to_exact_after_obs_true_xray": 0.05396064905490279,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "C2BM-RelMP": {
+          "acc_before_xray": 0.594,
+          "acc_after_obs_true_xray": 0.594,
+          "tv_to_exact_after_obs_true_xray": 0.05095853574349985,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "SCBM": {
+          "acc_before_xray": 0.603,
+          "acc_after_obs_true_xray": 0.5855,
+          "tv_to_exact_after_obs_true_xray": 0.045089277541811884,
+          "self_shift_obs_xray1": 0.05929285478964448,
+          "self_shift_do_xray1": 0.05929285478964448
+        }
+      },
+      "x_all": {
+        "Exact Bayes": {
+          "base_tv_to_exact": 0.0,
+          "base_acc": 0.7305,
+          "post_do_b0_tv_to_exact": 0.0,
+          "post_do_b0_acc": 0.8815,
+          "obs_true_xray_acc": 0.7285
+        },
+        "RelFactor + ExactAE": {
+          "base_tv_to_exact": 0.005521793055727948,
+          "base_acc": 0.731,
+          "post_do_b0_tv_to_exact": 0.005499018481214268,
+          "post_do_b0_acc": 0.8815,
+          "obs_true_xray_tv": 0.005493821036924233
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "base_tv_to_exact": 0.02591007787416806,
+          "base_acc": 0.7335,
+          "post_do_b0_tv_to_exact": 0.015461157791274101,
+          "post_do_b0_acc": 0.8795,
+          "obs_true_xray_tv": 0.030145985358759154
+        },
+        "C2BM": {
+          "base_tv_to_exact": 0.050015348534715835,
+          "base_acc": 0.736,
+          "post_do_b0_tv_to_exact": 0.05633290520423057,
+          "post_do_b0_acc": 0.8715
+        },
+        "C2BM-RelMP": {
+          "base_tv_to_exact": 0.04366601299005285,
+          "base_acc": 0.7305,
+          "post_do_b0_tv_to_exact": 0.0244842308765398,
+          "post_do_b0_acc": 0.878
+        },
+        "SCBM": {
+          "base_tv_to_exact": 0.04200327212730777,
+          "base_acc": 0.735,
+          "post_do_b0_tv_to_exact": 0.04553800650294569,
+          "post_do_b0_acc": 0.861
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "x_roots_queries": {
+        "none": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.43828396043253753,
+            "mean_shift_from_exact_base": 0.0
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.004420788647860056,
+            "mean_p_dysp1": 0.43764823017718696,
+            "mean_shift_from_exact_base": 0.004420788647860056
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.0023226828838447187,
+            "mean_p_dysp1": 0.4361731198183997,
+            "mean_shift_from_exact_base": 0.0023226828838447187
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.009724463049305946,
+            "mean_p_dysp1": 0.4381959551423788,
+            "mean_shift_from_exact_base": 0.009724463049305946
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.05957212891116086,
+            "mean_p_dysp1": 0.4402636798620224,
+            "mean_shift_from_exact_base": 0.05957212891116086
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.022959767257305856,
+            "mean_p_dysp1": 0.4363244066387415,
+            "mean_shift_from_exact_base": 0.022959767257305856
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.02015346711901243,
+            "mean_p_dysp1": 0.4379415304660797,
+            "mean_shift_from_exact_base": 0.02015346711901243
+          }
+        },
+        "obs_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.6156348371907495,
+            "mean_shift_from_exact_base": 0.17735087675821196
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.00909659557754083,
+            "mean_p_dysp1": 0.6236053675995138,
+            "mean_shift_from_exact_base": 0.18532140716697615
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.007463446396322427,
+            "mean_p_dysp1": 0.608970413574547,
+            "mean_shift_from_exact_base": 0.17068645314200936
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.011952358278010312,
+            "mean_p_dysp1": 0.6152785802036523,
+            "mean_shift_from_exact_base": 0.17699461945073988
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.1764472610533524,
+            "mean_p_dysp1": 0.4402636798620224,
+            "mean_shift_from_exact_base": 0.05957212891116086
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.17931043046260106,
+            "mean_p_dysp1": 0.4363244066387415,
+            "mean_shift_from_exact_base": 0.022959767257305856
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.17973258325004798,
+            "mean_p_dysp1": 0.435902254909277,
+            "mean_shift_from_exact_base": 0.023746287341524622
+          }
+        },
+        "do_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4382839604325374,
+            "mean_shift_from_exact_base": 3.1087632468285164e-16
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.004420788647860124,
+            "mean_p_dysp1": 0.43764823017718707,
+            "mean_shift_from_exact_base": 0.004420788647860117
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.0023226828838445986,
+            "mean_p_dysp1": 0.4361731198183997,
+            "mean_shift_from_exact_base": 0.002322682883844696
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.009724463056756526,
+            "mean_p_dysp1": 0.43819595515728,
+            "mean_shift_from_exact_base": 0.009724463056756527
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.059572128911160836,
+            "mean_p_dysp1": 0.4402636798620224,
+            "mean_shift_from_exact_base": 0.05957212891116086
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.022959767257305846,
+            "mean_p_dysp1": 0.4363244066387415,
+            "mean_shift_from_exact_base": 0.022959767257305856
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.024193304406461783,
+            "mean_p_dysp1": 0.43591584960371255,
+            "mean_shift_from_exact_base": 0.02419330440646179
+          }
+        },
+        "do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.13942500732094204,
+            "mean_shift_from_exact_base": 0.2988589531115955
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.001040097809586304,
+            "mean_p_dysp1": 0.1393931648054354,
+            "mean_shift_from_exact_base": 0.2988907956271022
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.008413918688605176,
+            "mean_p_dysp1": 0.13119459113078774,
+            "mean_shift_from_exact_base": 0.3070893693017499
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.006195293670513927,
+            "mean_p_dysp1": 0.13366656741499902,
+            "mean_shift_from_exact_base": 0.30461739285362577
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.03652870550057265,
+            "mean_p_dysp1": 0.1515168873015791,
+            "mean_shift_from_exact_base": 0.28676707338148416
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.015279242999208445,
+            "mean_p_dysp1": 0.15174707548320293,
+            "mean_shift_from_exact_base": 0.28653688489718054
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.22261053305864179,
+            "mean_p_dysp1": 0.3620353923887014,
+            "mean_shift_from_exact_base": 0.07626592936842443
+          }
+        },
+        "do_bronc1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.8065708345534904,
+            "mean_shift_from_exact_base": 0.3682868741209528
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.006013030920413323,
+            "mean_p_dysp1": 0.800557803633077,
+            "mean_shift_from_exact_base": 0.3622738432005395
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.0025612671964562518,
+            "mean_p_dysp1": 0.8091321017499467,
+            "mean_shift_from_exact_base": 0.37084814131740906
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.0029883438174920754,
+            "mean_p_dysp1": 0.8095591783523559,
+            "mean_shift_from_exact_base": 0.37127521793844487
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.04473973396057954,
+            "mean_p_dysp1": 0.8224020913541317,
+            "mean_shift_from_exact_base": 0.3841181309937717
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.004836849264707582,
+            "mean_p_dysp1": 0.8061319634914398,
+            "mean_shift_from_exact_base": 0.36784800287636304
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.27848468317712377,
+            "mean_p_dysp1": 0.5280861621797085,
+            "mean_shift_from_exact_base": 0.08980219094382909
+          }
+        },
+        "obs_xray1_do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.42398289668499156,
+            "mean_shift_from_exact_base": 0.01841874392877343
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.011982216709139565,
+            "mean_p_dysp1": 0.4359651133941311,
+            "mean_shift_from_exact_base": 0.016960169783654208
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.015526653081350102,
+            "mean_p_dysp1": 0.40949012573334503,
+            "mean_shift_from_exact_base": 0.030565171658949643
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.013115867155174708,
+            "mean_p_dysp1": 0.4157613443434238,
+            "mean_shift_from_exact_base": 0.02816146881984593
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.2724660096339382,
+            "mean_p_dysp1": 0.1515168873015791,
+            "mean_shift_from_exact_base": 0.28676707338148416
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.27223582114963457,
+            "mean_p_dysp1": 0.15174707548320293,
+            "mean_shift_from_exact_base": 0.28653688489718054
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.08031258747665806,
+            "mean_p_dysp1": 0.34367033730447294,
+            "mean_shift_from_exact_base": 0.09461453580344255
+          }
+        }
+      },
+      "x_roots_xray_contrast": {
+        "Exact Bayes": {
+          "acc_before_xray": 0.5985,
+          "acc_after_obs_true_xray": 0.615,
+          "tv_to_exact_after_obs_true_xray": 0.0,
+          "self_shift_obs_xray1": 0.17735087675821196,
+          "self_shift_do_xray1": 3.1087632468285164e-16
+        },
+        "RelFactor + ExactAE": {
+          "acc_before_xray": 0.598,
+          "acc_after_obs_true_xray": 0.612,
+          "tv_to_exact_after_obs_true_xray": 0.002609747680007382,
+          "self_shift_obs_xray1": 0.17279729375614725,
+          "self_shift_do_xray1": 3.526900993477966e-16
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "acc_before_xray": 0.595,
+          "acc_after_obs_true_xray": 0.6115,
+          "tv_to_exact_after_obs_true_xray": 0.009372848761738236,
+          "self_shift_obs_xray1": 0.17708262494951488,
+          "self_shift_do_xray1": 2.2351741790771485e-11
+        },
+        "C2BM": {
+          "acc_before_xray": 0.58,
+          "acc_after_obs_true_xray": 0.58,
+          "tv_to_exact_after_obs_true_xray": 0.07598681587325552,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "C2BM-RelMP": {
+          "acc_before_xray": 0.591,
+          "acc_after_obs_true_xray": 0.591,
+          "tv_to_exact_after_obs_true_xray": 0.046299897903322874,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "SCBM": {
+          "acc_before_xray": 0.597,
+          "acc_after_obs_true_xray": 0.5905,
+          "tv_to_exact_after_obs_true_xray": 0.044851959095860226,
+          "self_shift_obs_xray1": 0.018827468432486057,
+          "self_shift_do_xray1": 0.018827468432486057
+        }
+      },
+      "x_all": {
+        "Exact Bayes": {
+          "base_tv_to_exact": 0.0,
+          "base_acc": 0.7055,
+          "post_do_b0_tv_to_exact": 0.0,
+          "post_do_b0_acc": 0.866,
+          "obs_true_xray_acc": 0.7105
+        },
+        "RelFactor + ExactAE": {
+          "base_tv_to_exact": 0.0037672244104788237,
+          "base_acc": 0.7045,
+          "post_do_b0_tv_to_exact": 0.007588210984424718,
+          "post_do_b0_acc": 0.8655,
+          "obs_true_xray_tv": 0.0038189449723704098
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "base_tv_to_exact": 0.03197318161124778,
+          "base_acc": 0.7035,
+          "post_do_b0_tv_to_exact": 0.014509048755920812,
+          "post_do_b0_acc": 0.863,
+          "obs_true_xray_tv": 0.03912714482282651
+        },
+        "C2BM": {
+          "base_tv_to_exact": 0.06551207867057413,
+          "base_acc": 0.6875,
+          "post_do_b0_tv_to_exact": 0.04854157338020192,
+          "post_do_b0_acc": 0.8615
+        },
+        "C2BM-RelMP": {
+          "base_tv_to_exact": 0.05703349355495621,
+          "base_acc": 0.693,
+          "post_do_b0_tv_to_exact": 0.037201673837437096,
+          "post_do_b0_acc": 0.8625
+        },
+        "SCBM": {
+          "base_tv_to_exact": 0.04480435335410693,
+          "base_acc": 0.6995,
+          "post_do_b0_tv_to_exact": 0.05112367599977611,
+          "post_do_b0_acc": 0.859
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "x_roots_queries": {
+        "none": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4387443727107928,
+            "mean_shift_from_exact_base": 0.0
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.004590255075186979,
+            "mean_p_dysp1": 0.4341678982120875,
+            "mean_shift_from_exact_base": 0.004590255075186979
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.005830712512783331,
+            "mean_p_dysp1": 0.444575085223576,
+            "mean_shift_from_exact_base": 0.005830712512783331
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.012901616537766617,
+            "mean_p_dysp1": 0.44841257429122927,
+            "mean_shift_from_exact_base": 0.012901616537766617
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.04973826607040682,
+            "mean_p_dysp1": 0.4254223152063787,
+            "mean_shift_from_exact_base": 0.04973826607040682
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.06139004379876483,
+            "mean_p_dysp1": 0.437765608407557,
+            "mean_shift_from_exact_base": 0.06139004379876483
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.0197902324184006,
+            "mean_p_dysp1": 0.4424014421999454,
+            "mean_shift_from_exact_base": 0.0197902324184006
+          }
+        },
+        "obs_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.619634534099819,
+            "mean_shift_from_exact_base": 0.1808901613890261
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.006047917213217356,
+            "mean_p_dysp1": 0.6137024214150675,
+            "mean_shift_from_exact_base": 0.17495804870427487
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.00788734548141886,
+            "mean_p_dysp1": 0.611796675884591,
+            "mean_shift_from_exact_base": 0.1730523031737982
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.01076488384936279,
+            "mean_p_dysp1": 0.6227469902336598,
+            "mean_shift_from_exact_base": 0.1840026184392884
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.19421221866060956,
+            "mean_p_dysp1": 0.4254223152063787,
+            "mean_shift_from_exact_base": 0.04973826607040682
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.1822674326028664,
+            "mean_p_dysp1": 0.437765608407557,
+            "mean_shift_from_exact_base": 0.06139004379876483
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.12721690820626014,
+            "mean_p_dysp1": 0.49249427372962234,
+            "mean_shift_from_exact_base": 0.06373385936591208
+          }
+        },
+        "do_xray1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.4387443727107927,
+            "mean_shift_from_exact_base": 3.0775382242609337e-16
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.004590255075187006,
+            "mean_p_dysp1": 0.4341678982120874,
+            "mean_shift_from_exact_base": 0.004590255075187124
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.005830712512783315,
+            "mean_p_dysp1": 0.44457508522357597,
+            "mean_shift_from_exact_base": 0.005830712512783195
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.012901616411106822,
+            "mean_p_dysp1": 0.44841257424652575,
+            "mean_shift_from_exact_base": 0.012901616411106747
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.049738266070406795,
+            "mean_p_dysp1": 0.4254223152063787,
+            "mean_shift_from_exact_base": 0.04973826607040682
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.06139004379876484,
+            "mean_p_dysp1": 0.437765608407557,
+            "mean_shift_from_exact_base": 0.06139004379876483
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.063365337998766,
+            "mean_p_dysp1": 0.4920692211315036,
+            "mean_shift_from_exact_base": 0.06336533799876591
+          }
+        },
+        "do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.13953760926547154,
+            "mean_shift_from_exact_base": 0.29920676344532127
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.008475008330685024,
+            "mean_p_dysp1": 0.1310669381715045,
+            "mean_shift_from_exact_base": 0.3076774345392882
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.004908410843393953,
+            "mean_p_dysp1": 0.14444602010886548,
+            "mean_shift_from_exact_base": 0.29429835260192727
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.007880830113257463,
+            "mean_p_dysp1": 0.1473977899774909,
+            "mean_shift_from_exact_base": 0.291346583042501
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.03167141879172922,
+            "mean_p_dysp1": 0.1469288376364857,
+            "mean_shift_from_exact_base": 0.29181553478094047
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.019789051061439713,
+            "mean_p_dysp1": 0.1405739492699504,
+            "mean_shift_from_exact_base": 0.2981704232732043
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.21582557629672186,
+            "mean_p_dysp1": 0.35536319260299204,
+            "mean_shift_from_exact_base": 0.08338118714859938
+          }
+        },
+        "do_bronc1": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.8065896015442452,
+            "mean_shift_from_exact_base": 0.3678452288334525
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.005421950598096442,
+            "mean_p_dysp1": 0.8011676509461488,
+            "mean_shift_from_exact_base": 0.3624232782353561
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.005735079293712463,
+            "mean_p_dysp1": 0.8123246808379577,
+            "mean_shift_from_exact_base": 0.373580308127165
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.006143038383171793,
+            "mean_p_dysp1": 0.8127326397895813,
+            "mean_shift_from_exact_base": 0.37398826721662426
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.035648859824302534,
+            "mean_p_dysp1": 0.8096770453155041,
+            "mean_shift_from_exact_base": 0.3709326722955122
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.031390197601563655,
+            "mean_p_dysp1": 0.8106625067591667,
+            "mean_shift_from_exact_base": 0.37191813386024675
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.25983669175724605,
+            "mean_p_dysp1": 0.5467528535574675,
+            "mean_shift_from_exact_base": 0.10800853707620645
+          }
+        },
+        "obs_xray1_do_bronc0": {
+          "Exact Bayes": {
+            "mean_tv_to_exact": 0.0,
+            "mean_p_dysp1": 0.42742633963701915,
+            "mean_shift_from_exact_base": 0.015542008003723726
+          },
+          "Smoothed-CPT + ExactAE": {
+            "mean_tv_to_exact": 0.0048623390634296125,
+            "mean_p_dysp1": 0.42309738434956823,
+            "mean_shift_from_exact_base": 0.017428320743941666
+          },
+          "RelFactor + ExactAE": {
+            "mean_tv_to_exact": 0.00863080245336237,
+            "mean_p_dysp1": 0.41895151417848336,
+            "mean_shift_from_exact_base": 0.02034195360900474
+          },
+          "FactorGraph-CBM (Neural Unary)": {
+            "mean_tv_to_exact": 0.00907423665499373,
+            "mean_p_dysp1": 0.4285396352559328,
+            "mean_shift_from_exact_base": 0.018415587927183296
+          },
+          "C2BM": {
+            "mean_tv_to_exact": 0.28049750170716686,
+            "mean_p_dysp1": 0.1469288376364857,
+            "mean_shift_from_exact_base": 0.29181553478094047
+          },
+          "C2BM-RelMP": {
+            "mean_tv_to_exact": 0.2868523901994307,
+            "mean_p_dysp1": 0.1405739492699504,
+            "mean_shift_from_exact_base": 0.2981704232732043
+          },
+          "SCBM": {
+            "mean_tv_to_exact": 0.04897218429653551,
+            "mean_p_dysp1": 0.3818123757839203,
+            "mean_shift_from_exact_base": 0.05792644858525456
+          }
+        }
+      },
+      "x_roots_xray_contrast": {
+        "Exact Bayes": {
+          "acc_before_xray": 0.581,
+          "acc_after_obs_true_xray": 0.586,
+          "tv_to_exact_after_obs_true_xray": 0.0,
+          "self_shift_obs_xray1": 0.1808901613890261,
+          "self_shift_do_xray1": 3.0775382242609337e-16
+        },
+        "RelFactor + ExactAE": {
+          "acc_before_xray": 0.579,
+          "acc_after_obs_true_xray": 0.5925,
+          "tv_to_exact_after_obs_true_xray": 0.007913745149396089,
+          "self_shift_obs_xray1": 0.16722159066101486,
+          "self_shift_do_xray1": 3.201328091506639e-16
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "acc_before_xray": 0.5745,
+          "acc_after_obs_true_xray": 0.594,
+          "tv_to_exact_after_obs_true_xray": 0.011729202673485966,
+          "self_shift_obs_xray1": 0.17433441750705242,
+          "self_shift_do_xray1": 4.693865776062012e-10
+        },
+        "C2BM": {
+          "acc_before_xray": 0.553,
+          "acc_after_obs_true_xray": 0.553,
+          "tv_to_exact_after_obs_true_xray": 0.06844889880486077,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "C2BM-RelMP": {
+          "acc_before_xray": 0.564,
+          "acc_after_obs_true_xray": 0.564,
+          "tv_to_exact_after_obs_true_xray": 0.07805501224835536,
+          "self_shift_obs_xray1": 0.0,
+          "self_shift_do_xray1": 0.0
+        },
+        "SCBM": {
+          "acc_before_xray": 0.5735,
+          "acc_after_obs_true_xray": 0.5895,
+          "tv_to_exact_after_obs_true_xray": 0.03689479782295002,
+          "self_shift_obs_xray1": 0.05705143017321825,
+          "self_shift_do_xray1": 0.05705143017321825
+        }
+      },
+      "x_all": {
+        "Exact Bayes": {
+          "base_tv_to_exact": 0.0,
+          "base_acc": 0.731,
+          "post_do_b0_tv_to_exact": 0.0,
+          "post_do_b0_acc": 0.884,
+          "obs_true_xray_acc": 0.7335
+        },
+        "RelFactor + ExactAE": {
+          "base_tv_to_exact": 0.006522773723241187,
+          "base_acc": 0.732,
+          "post_do_b0_tv_to_exact": 0.0076446239064140225,
+          "post_do_b0_acc": 0.884,
+          "obs_true_xray_tv": 0.006945327084087337
+        },
+        "FactorGraph-CBM (Neural Unary)": {
+          "base_tv_to_exact": 0.03114659752725565,
+          "base_acc": 0.724,
+          "post_do_b0_tv_to_exact": 0.019640165001393883,
+          "post_do_b0_acc": 0.878,
+          "obs_true_xray_tv": 0.042003354994034854
+        },
+        "C2BM": {
+          "base_tv_to_exact": 0.05373402960250548,
+          "base_acc": 0.721,
+          "post_do_b0_tv_to_exact": 0.051498039814601944,
+          "post_do_b0_acc": 0.877
+        },
+        "C2BM-RelMP": {
+          "base_tv_to_exact": 0.06994190065267378,
+          "base_acc": 0.7145,
+          "post_do_b0_tv_to_exact": 0.02710930811470989,
+          "post_do_b0_acc": 0.8785
+        },
+        "SCBM": {
+          "base_tv_to_exact": 0.04491703788240531,
+          "base_acc": 0.721,
+          "post_do_b0_tv_to_exact": 0.04674361481600147,
+          "post_do_b0_acc": 0.863
+        }
+      }
+    }
+  ]
+}

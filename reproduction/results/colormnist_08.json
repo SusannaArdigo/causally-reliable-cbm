@@ -1,0 +1,568 @@
+{
+  "meta": {
+    "intervention_prob": 0.8,
+    "max_epochs": 500,
+    "patience": 30,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "summary": {
+    "colormnist_iid": {
+      "C2BM": {
+        "n_seeds": 3,
+        "params": 41867,
+        "val_id_acc_mean": 0.944111111111111,
+        "test_acc_pre_mean": 0.9435333333333334,
+        "test_acc_pre_std": 0.0023570226039551605,
+        "test_number_acc_mean": 0.9041,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "MP_shared": {
+        "n_seeds": 3,
+        "params": 42729,
+        "val_id_acc_mean": 0.9462222222222222,
+        "test_acc_pre_mean": 0.9459333333333334,
+        "test_acc_pre_std": 0.0021545816814923313,
+        "test_number_acc_mean": 0.9090333333333334,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "MP_untied": {
+        "n_seeds": 3,
+        "params": 42729,
+        "val_id_acc_mean": 0.9462222222222222,
+        "test_acc_pre_mean": 0.9459333333333334,
+        "test_acc_pre_std": 0.0021545816814923313,
+        "test_number_acc_mean": 0.9090333333333334,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "RelMP": {
+        "n_seeds": 3,
+        "params": 42517,
+        "val_id_acc_mean": 0.9457777777777778,
+        "test_acc_pre_mean": 0.9441,
+        "test_acc_pre_std": 0.0011860297916438198,
+        "test_number_acc_mean": 0.9075666666666667,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      }
+    },
+    "colormnist_ood_fixed": {
+      "C2BM": {
+        "n_seeds": 3,
+        "params": 41867,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.014,
+        "test_acc_pre_std": 0.0028390139133156783,
+        "test_number_acc_mean": 0.015166666666666667,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "MP_shared": {
+        "n_seeds": 3,
+        "params": 42729,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.0063,
+        "test_acc_pre_std": 0.002405549140355829,
+        "test_number_acc_mean": 0.015533333333333335,
+        "test_do_number_acc_mean": 0.022733333333333338,
+        "test_do_number_acc_std": 0.015654889190139788,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "MP_untied": {
+        "n_seeds": 3,
+        "params": 42729,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.0063,
+        "test_acc_pre_std": 0.002405549140355829,
+        "test_number_acc_mean": 0.015533333333333335,
+        "test_do_number_acc_mean": 0.022733333333333338,
+        "test_do_number_acc_std": 0.015654889190139788,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "RelMP": {
+        "n_seeds": 3,
+        "params": 42517,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.012133333333333335,
+        "test_acc_pre_std": 0.002926127512980633,
+        "test_number_acc_mean": 0.019233333333333335,
+        "test_do_number_acc_mean": 0.6306999999999999,
+        "test_do_number_acc_std": 0.2561824740297431,
+        "spurious_do_color_tv_mean": 0.0
+      }
+    },
+    "colormnist_ood_repo": {
+      "C2BM": {
+        "n_seeds": 3,
+        "params": 41867,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.0011,
+        "test_acc_pre_std": 0.00014142135623730948,
+        "test_number_acc_mean": 0.0009666666666666666,
+        "test_do_number_acc_mean": 0.9108666666666667,
+        "test_do_number_acc_std": 0.12605356885952188,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "MP_shared": {
+        "n_seeds": 3,
+        "params": 42729,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.0,
+        "test_acc_pre_std": 0.0,
+        "test_number_acc_mean": 0.0006333333333333333,
+        "test_do_number_acc_mean": 0.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "MP_untied": {
+        "n_seeds": 3,
+        "params": 42729,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.0,
+        "test_acc_pre_std": 0.0,
+        "test_number_acc_mean": 0.0006333333333333333,
+        "test_do_number_acc_mean": 0.0,
+        "test_do_number_acc_std": 0.0,
+        "spurious_do_color_tv_mean": 0.0
+      },
+      "RelMP": {
+        "n_seeds": 3,
+        "params": 42517,
+        "val_id_acc_mean": 1.0,
+        "test_acc_pre_mean": 0.0009666666666666668,
+        "test_acc_pre_std": 0.0004921607686744467,
+        "test_number_acc_mean": 0.0015666666666666667,
+        "test_do_number_acc_mean": 0.4796,
+        "test_do_number_acc_std": 0.13591048524672408,
+        "spurious_do_color_tv_mean": 0.0
+      }
+    }
+  },
+  "records": [
+    {
+      "mode": "colormnist_iid",
+      "seed": 1,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 151,
+          "val_id_acc": 0.9406666666666667,
+          "test_acc_pre": 0.9402,
+          "test_number_acc": 0.8989,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 23.1
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 177,
+          "val_id_acc": 0.9456666666666667,
+          "test_acc_pre": 0.9429,
+          "test_number_acc": 0.9058,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 28.0
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 177,
+          "val_id_acc": 0.9456666666666667,
+          "test_acc_pre": 0.9429,
+          "test_number_acc": 0.9058,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 28.63
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 206,
+          "val_id_acc": 0.9463333333333334,
+          "test_acc_pre": 0.9455,
+          "test_number_acc": 0.9113,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 30.39
+        }
+      }
+    },
+    {
+      "mode": "colormnist_iid",
+      "seed": 2,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 198,
+          "val_id_acc": 0.945,
+          "test_acc_pre": 0.9452,
+          "test_number_acc": 0.9092,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 30.33
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 215,
+          "val_id_acc": 0.9478333333333333,
+          "test_acc_pre": 0.9477,
+          "test_number_acc": 0.9118,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 34.19
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 215,
+          "val_id_acc": 0.9478333333333333,
+          "test_acc_pre": 0.9477,
+          "test_number_acc": 0.9118,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 34.88
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 152,
+          "val_id_acc": 0.9433333333333334,
+          "test_acc_pre": 0.9426,
+          "test_number_acc": 0.9027,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 22.43
+        }
+      }
+    },
+    {
+      "mode": "colormnist_iid",
+      "seed": 3,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 153,
+          "val_id_acc": 0.9466666666666667,
+          "test_acc_pre": 0.9452,
+          "test_number_acc": 0.9042,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 23.84
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 217,
+          "val_id_acc": 0.9451666666666667,
+          "test_acc_pre": 0.9472,
+          "test_number_acc": 0.9095,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 34.33
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 217,
+          "val_id_acc": 0.9451666666666667,
+          "test_acc_pre": 0.9472,
+          "test_number_acc": 0.9095,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 34.57
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 182,
+          "val_id_acc": 0.9476666666666667,
+          "test_acc_pre": 0.9442,
+          "test_number_acc": 0.9087,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 26.5
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 1,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 175,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0103,
+          "test_number_acc": 0.0113,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 26.71
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 101,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0029,
+          "test_number_acc": 0.008,
+          "test_do_number_acc": 0.0088,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 16.05
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 101,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0029,
+          "test_number_acc": 0.008,
+          "test_do_number_acc": 0.0088,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 16.31
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 165,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0154,
+          "test_number_acc": 0.0272,
+          "test_do_number_acc": 0.2849,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 24.27
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 2,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 122,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0145,
+          "test_number_acc": 0.0165,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 18.79
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 165,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0079,
+          "test_number_acc": 0.0121,
+          "test_do_number_acc": 0.0446,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 26.0
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 165,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0079,
+          "test_number_acc": 0.0121,
+          "test_do_number_acc": 0.0446,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 26.32
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 168,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0083,
+          "test_number_acc": 0.0111,
+          "test_do_number_acc": 0.71,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 24.6
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 3,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 134,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0172,
+          "test_number_acc": 0.0177,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 20.29
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 134,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0081,
+          "test_number_acc": 0.0265,
+          "test_do_number_acc": 0.0148,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 21.28
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 134,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0081,
+          "test_number_acc": 0.0265,
+          "test_do_number_acc": 0.0148,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 21.45
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 115,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0127,
+          "test_number_acc": 0.0194,
+          "test_do_number_acc": 0.8972,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 16.64
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_repo",
+      "seed": 1,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 112,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0012,
+          "test_number_acc": 0.0007,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 17.09
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 133,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0,
+          "test_number_acc": 0.0009,
+          "test_do_number_acc": 0.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 20.9
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 133,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0,
+          "test_number_acc": 0.0009,
+          "test_do_number_acc": 0.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 21.36
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 133,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0016,
+          "test_number_acc": 0.0032,
+          "test_do_number_acc": 0.5423,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 19.54
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_repo",
+      "seed": 2,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 187,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0009,
+          "test_number_acc": 0.0014,
+          "test_do_number_acc": 0.7326,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 28.44
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 67,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0,
+          "test_number_acc": 0.0001,
+          "test_do_number_acc": 0.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 10.62
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 67,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0,
+          "test_number_acc": 0.0001,
+          "test_do_number_acc": 0.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 10.75
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 132,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0009,
+          "test_number_acc": 0.0006,
+          "test_do_number_acc": 0.2909,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 19.4
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_repo",
+      "seed": 3,
+      "models": {
+        "C2BM": {
+          "params": 41867,
+          "epochs": 86,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0012,
+          "test_number_acc": 0.0008,
+          "test_do_number_acc": 1.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 13.05
+        },
+        "MP_shared": {
+          "params": 42729,
+          "epochs": 144,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0,
+          "test_number_acc": 0.0009,
+          "test_do_number_acc": 0.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 22.77
+        },
+        "MP_untied": {
+          "params": 42729,
+          "epochs": 144,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0,
+          "test_number_acc": 0.0009,
+          "test_do_number_acc": 0.0,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 23.16
+        },
+        "RelMP": {
+          "params": 42517,
+          "epochs": 121,
+          "val_id_acc": 1.0,
+          "test_acc_pre": 0.0004,
+          "test_number_acc": 0.0009,
+          "test_do_number_acc": 0.6056,
+          "spurious_do_color_tv": 0.0,
+          "elapsed_s": 17.68
+        }
+      }
+    }
+  ]
+}

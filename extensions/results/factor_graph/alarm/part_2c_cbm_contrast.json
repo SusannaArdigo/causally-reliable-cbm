@@ -1,0 +1,112 @@
+{
+  "icu_sensors": [
+    "HRBP",
+    "HREKG",
+    "HRSAT",
+    "CVP",
+    "PCWP",
+    "LVEDVOLUME"
+  ],
+  "dropped_count": 13,
+  "per_seed": [
+    {
+      "seed": 1,
+      "models": {
+        "FactorGraph-CBM (RelFactor)": {
+          "acc_base": 0.426,
+          "acc_obs_6_dropped_icu": 0.518,
+          "gain_obs_dropped_icu": 0.09200000000000003,
+          "spurious_shift_do_dropped_icu": 8.687376976013183e-09,
+          "acc_do_bp_parents": 0.826
+        },
+        "C2BM": {
+          "acc_base": 0.398,
+          "acc_obs_6_dropped_icu": 0.398,
+          "gain_obs_dropped_icu": 0.0,
+          "spurious_shift_do_dropped_icu": 0.0,
+          "acc_do_bp_parents": 0.798
+        },
+        "C2BM-RelMP": {
+          "acc_base": 0.436,
+          "acc_obs_6_dropped_icu": 0.436,
+          "gain_obs_dropped_icu": 0.0,
+          "spurious_shift_do_dropped_icu": 0.0,
+          "acc_do_bp_parents": 0.789
+        },
+        "SCBM": {
+          "acc_base": 0.412,
+          "acc_obs_6_dropped_icu": 0.476,
+          "gain_obs_dropped_icu": 0.064,
+          "spurious_shift_do_dropped_icu": 0.09868919041007757,
+          "acc_do_bp_parents": 0.612
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "models": {
+        "FactorGraph-CBM (RelFactor)": {
+          "acc_base": 0.441,
+          "acc_obs_6_dropped_icu": 0.496,
+          "gain_obs_dropped_icu": 0.05499999999999999,
+          "spurious_shift_do_dropped_icu": 9.797513484954834e-09,
+          "acc_do_bp_parents": 0.82
+        },
+        "C2BM": {
+          "acc_base": 0.432,
+          "acc_obs_6_dropped_icu": 0.432,
+          "gain_obs_dropped_icu": 0.0,
+          "spurious_shift_do_dropped_icu": 0.0,
+          "acc_do_bp_parents": 0.807
+        },
+        "C2BM-RelMP": {
+          "acc_base": 0.469,
+          "acc_obs_6_dropped_icu": 0.469,
+          "gain_obs_dropped_icu": 0.0,
+          "spurious_shift_do_dropped_icu": 0.0,
+          "acc_do_bp_parents": 0.812
+        },
+        "SCBM": {
+          "acc_base": 0.453,
+          "acc_obs_6_dropped_icu": 0.471,
+          "gain_obs_dropped_icu": 0.01799999999999996,
+          "spurious_shift_do_dropped_icu": 0.11000636042654514,
+          "acc_do_bp_parents": 0.626
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "models": {
+        "FactorGraph-CBM (RelFactor)": {
+          "acc_base": 0.436,
+          "acc_obs_6_dropped_icu": 0.466,
+          "gain_obs_dropped_icu": 0.030000000000000027,
+          "spurious_shift_do_dropped_icu": 1.6376376152038574e-08,
+          "acc_do_bp_parents": 0.803
+        },
+        "C2BM": {
+          "acc_base": 0.434,
+          "acc_obs_6_dropped_icu": 0.434,
+          "gain_obs_dropped_icu": 0.0,
+          "spurious_shift_do_dropped_icu": 0.0,
+          "acc_do_bp_parents": 0.797
+        },
+        "C2BM-RelMP": {
+          "acc_base": 0.43,
+          "acc_obs_6_dropped_icu": 0.43,
+          "gain_obs_dropped_icu": 0.0,
+          "spurious_shift_do_dropped_icu": 0.0,
+          "acc_do_bp_parents": 0.803
+        },
+        "SCBM": {
+          "acc_base": 0.432,
+          "acc_obs_6_dropped_icu": 0.454,
+          "gain_obs_dropped_icu": 0.02200000000000002,
+          "spurious_shift_do_dropped_icu": 0.14078293626755475,
+          "acc_do_bp_parents": 0.573
+        }
+      }
+    }
+  ]
+}

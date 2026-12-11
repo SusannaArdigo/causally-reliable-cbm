@@ -1,0 +1,1517 @@
+{
+  "canon_exact": {
+    "prior_dysp": 0.43597060000000004,
+    "obs_xray1_dysp": 0.6407659694384008,
+    "do_xray1_dysp": 0.43597060000000004,
+    "do_bronc0_dysp": 0.13889680000000001,
+    "do_bronc1_dysp": 0.8064827999999999,
+    "obs_xray1_obs_bronc0_dysp": 0.41292002168408404,
+    "obs_xray1_do_bronc0_dysp": 0.44562381154272857,
+    "explain_away_E1_lung": 0.8483988400074042,
+    "explain_away_E1_T1_lung": 0.055,
+    "explain_away_X1_lung": 0.48871140131964774,
+    "explain_away_X1_T1_lung": 0.05500000000000001
+  },
+  "per_seed": [
+    {
+      "seed": 1,
+      "alpha_unif": 0.01,
+      "alpha_marg": 0.01,
+      "rel_info": {
+        "best_val_nll": 2.254389762878418,
+        "best_epoch": 108,
+        "n_params": 464
+      },
+      "unsh_info": {
+        "best_val_nll": 2.2544424533843994,
+        "best_epoch": 81,
+        "n_params": 560
+      },
+      "canon_preds": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.4378578992436831,
+          "obs_xray1_dysp": 0.6469351060102547,
+          "do_xray1_dysp": 0.4378578992436831,
+          "do_bronc0_dysp": 0.138200088495257,
+          "do_bronc1_dysp": 0.8097149245316998,
+          "obs_xray1_obs_bronc0_dysp": 0.4151856184820953,
+          "obs_xray1_do_bronc0_dysp": 0.4463020385972042,
+          "explain_away_E1_lung": 0.8595762821688986,
+          "explain_away_E1_T1_lung": 0.053,
+          "explain_away_X1_lung": 0.5097796481785762,
+          "explain_away_X1_T1_lung": 0.053000000000000005
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.43785781421823666,
+          "obs_xray1_dysp": 0.6469256305091539,
+          "do_xray1_dysp": 0.43785781421823666,
+          "do_bronc0_dysp": 0.1382013179193691,
+          "do_bronc1_dysp": 0.8097129283084779,
+          "obs_xray1_obs_bronc0_dysp": 0.41518253269253225,
+          "obs_xray1_do_bronc0_dysp": 0.4462966788409994,
+          "explain_away_E1_lung": 0.859558105380912,
+          "explain_away_E1_T1_lung": 0.05294286681494756,
+          "explain_away_X1_lung": 0.509768321256711,
+          "explain_away_X1_T1_lung": 0.05294550086593646
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.4378555946661444,
+          "obs_xray1_dysp": 0.646916892311507,
+          "do_xray1_dysp": 0.4378555946661444,
+          "do_bronc0_dysp": 0.138198074666569,
+          "do_bronc1_dysp": 0.809712036900609,
+          "obs_xray1_obs_bronc0_dysp": 0.41516704087189005,
+          "obs_xray1_do_bronc0_dysp": 0.44628338448449606,
+          "explain_away_E1_lung": 0.8595886316759739,
+          "explain_away_E1_T1_lung": 0.05289036071934018,
+          "explain_away_X1_lung": 0.5097698119353519,
+          "explain_away_X1_T1_lung": 0.05289530555143732
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.4339097954790518,
+          "obs_xray1_dysp": 0.6323185440094505,
+          "do_xray1_dysp": 0.4339097954790518,
+          "do_bronc0_dysp": 0.1370935883503305,
+          "do_bronc1_dysp": 0.8060584573107928,
+          "obs_xray1_obs_bronc0_dysp": 0.39612762069959634,
+          "obs_xray1_do_bronc0_dysp": 0.42740906163909353,
+          "explain_away_E1_lung": 0.8592204964897794,
+          "explain_away_E1_T1_lung": 0.05185388708821534,
+          "explain_away_X1_lung": 0.4878334396323064,
+          "explain_away_X1_T1_lung": 0.05185352352177785
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.43703807653494564,
+          "obs_xray1_dysp": 0.6366741699340308,
+          "do_xray1_dysp": 0.43703807653494564,
+          "do_bronc0_dysp": 0.13730838277143864,
+          "do_bronc1_dysp": 0.8107299590601275,
+          "obs_xray1_obs_bronc0_dysp": 0.3974242816875787,
+          "obs_xray1_do_bronc0_dysp": 0.4292953243065036,
+          "explain_away_E1_lung": 0.8566351796903255,
+          "explain_away_E1_T1_lung": 0.05721303958968596,
+          "explain_away_X1_lung": 0.49405742390432733,
+          "explain_away_X1_T1_lung": 0.05721110386600169
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.44066494703292847,
+          "obs_xray1_dysp": 0.6481993794441223,
+          "do_xray1_dysp": 0.44066494703292847,
+          "do_bronc0_dysp": 0.13779574632644653,
+          "do_bronc1_dysp": 0.8108179569244385,
+          "obs_xray1_obs_bronc0_dysp": 0.3995424807071686,
+          "obs_xray1_do_bronc0_dysp": 0.4307820796966553,
+          "explain_away_E1_lung": 0.8562972545623779,
+          "explain_away_E1_T1_lung": 0.05721784010529518,
+          "explain_away_X1_lung": 0.4936722218990326,
+          "explain_away_X1_T1_lung": 0.057215895503759384
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.44017457962036133,
+          "obs_xray1_dysp": 0.6255068778991699,
+          "do_xray1_dysp": 0.44017454981803894,
+          "do_bronc0_dysp": 0.13447557389736176,
+          "do_bronc1_dysp": 0.8104545474052429,
+          "obs_xray1_obs_bronc0_dysp": 0.36831483244895935,
+          "obs_xray1_do_bronc0_dysp": 0.3969787359237671,
+          "explain_away_E1_lung": 0.8653329014778137,
+          "explain_away_E1_T1_lung": 0.05226903408765793,
+          "explain_away_X1_lung": 0.4536254405975342,
+          "explain_away_X1_T1_lung": 0.052266910672187805
+        }
+      },
+      "canon_tv": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.0018872992436831104,
+          "obs_xray1_dysp": 0.006169136571853945,
+          "do_xray1_dysp": 0.0018872992436831104,
+          "do_bronc0_dysp": 0.0006967115047429723,
+          "do_bronc1_dysp": 0.0032321245316997704,
+          "obs_xray1_obs_bronc0_dysp": 0.0022655967980112768,
+          "obs_xray1_do_bronc0_dysp": 0.0006782270544756774,
+          "explain_away_E1_lung": 0.01117744216149437,
+          "explain_away_E1_T1_lung": 0.0020000000000000018,
+          "explain_away_X1_lung": 0.02106824685892847,
+          "explain_away_X1_T1_lung": 0.0020000000000000018
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.0018872142182366491,
+          "obs_xray1_dysp": 0.0061596610707529975,
+          "do_xray1_dysp": 0.0018872142182366491,
+          "do_bronc0_dysp": 0.0006954820806308881,
+          "do_bronc1_dysp": 0.003230128308477867,
+          "obs_xray1_obs_bronc0_dysp": 0.002262511008448209,
+          "obs_xray1_do_bronc0_dysp": 0.0006728672982707906,
+          "explain_away_E1_lung": 0.011159265373507837,
+          "explain_away_E1_T1_lung": 0.002057133185052424,
+          "explain_away_X1_lung": 0.021056919937063268,
+          "explain_away_X1_T1_lung": 0.0020544991340634804
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.001884994666144335,
+          "obs_xray1_dysp": 0.0061509228731060905,
+          "do_xray1_dysp": 0.001884994666144335,
+          "do_bronc0_dysp": 0.0006987253334309329,
+          "do_bronc1_dysp": 0.0032292369006090282,
+          "obs_xray1_obs_bronc0_dysp": 0.0022470191878060652,
+          "obs_xray1_do_bronc0_dysp": 0.0006595729417675222,
+          "explain_away_E1_lung": 0.011189791668569704,
+          "explain_away_E1_T1_lung": 0.002109639280659794,
+          "explain_away_X1_lung": 0.021058410615704154,
+          "explain_away_X1_T1_lung": 0.002104694448562667
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.0020608045209482007,
+          "obs_xray1_dysp": 0.008447425428950273,
+          "do_xray1_dysp": 0.0020608045209482007,
+          "do_bronc0_dysp": 0.0018032116496694839,
+          "do_bronc1_dysp": 0.00042434268920711615,
+          "obs_xray1_obs_bronc0_dysp": 0.01679240098448767,
+          "obs_xray1_do_bronc0_dysp": 0.01821474990363503,
+          "explain_away_E1_lung": 0.010821656482375222,
+          "explain_away_E1_T1_lung": 0.0031461129117846716,
+          "explain_away_X1_lung": 0.0008779616873413887,
+          "explain_away_X1_T1_lung": 0.0031464764782221204
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.0010674765349456272,
+          "obs_xray1_dysp": 0.004091799504369997,
+          "do_xray1_dysp": 0.0010674765349456272,
+          "do_bronc0_dysp": 0.0015884172285613868,
+          "do_bronc1_dysp": 0.004247159060127473,
+          "obs_xray1_obs_bronc0_dysp": 0.015495739996505276,
+          "obs_xray1_do_bronc0_dysp": 0.016328487236225014,
+          "explain_away_E1_lung": 0.00823633968292134,
+          "explain_away_E1_T1_lung": 0.002213039589685977,
+          "explain_away_X1_lung": 0.005346022584679616,
+          "explain_away_X1_T1_lung": 0.0022111038660016687
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.004694347032928453,
+          "obs_xray1_dysp": 0.007433410005721508,
+          "do_xray1_dysp": 0.004694347032928453,
+          "do_bronc0_dysp": 0.0011010834758758276,
+          "do_bronc1_dysp": 0.004335134572696714,
+          "obs_xray1_obs_bronc0_dysp": 0.013377496273431877,
+          "obs_xray1_do_bronc0_dysp": 0.014841731846073292,
+          "explain_away_E1_lung": 0.007898429456134934,
+          "explain_away_E1_T1_lung": 0.002217838242650063,
+          "explain_away_X1_lung": 0.004960835480546044,
+          "explain_away_X1_T1_lung": 0.0022159122675657547
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.0042039796203613145,
+          "obs_xray1_dysp": 0.015259106440392078,
+          "do_xray1_dysp": 0.004203964719200121,
+          "do_bronc0_dysp": 0.004421218652057621,
+          "do_bronc1_dysp": 0.003971739954662351,
+          "obs_xray1_obs_bronc0_dysp": 0.04460523393860827,
+          "obs_xray1_do_bronc0_dysp": 0.048645075618961475,
+          "explain_away_E1_lung": 0.016934054019828934,
+          "explain_away_E1_T1_lung": 0.0027309323847293544,
+          "explain_away_X1_lung": 0.035085930919791175,
+          "explain_away_X1_T1_lung": 0.0027330669760703766
+        }
+      },
+      "rand_tv": {
+        "MLE-CPT (Exact)": {
+          "obs": 0.0031178629231647477,
+          "do": 0.0045427137491083295,
+          "mixed": 0.003633904534643913
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "obs": 0.003117901181023208,
+          "do": 0.004556125222486143,
+          "mixed": 0.0036359077354237556
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "obs": 0.003117189528704807,
+          "do": 0.004567299486252548,
+          "mixed": 0.0036372115474602204
+        },
+        "UnsharedNeural (Exact)": {
+          "obs": 0.0016315935634618115,
+          "do": 0.006460952128972055,
+          "mixed": 0.0034636371504443734
+        },
+        "RelFactor (Exact)": {
+          "obs": 0.002942323049342191,
+          "do": 0.006995384829146267,
+          "mixed": 0.004395415916011307
+        },
+        "RelFactor (Damped BP)": {
+          "obs": 0.003357468011976759,
+          "do": 0.007629982826633441,
+          "mixed": 0.004442436824769598
+        },
+        "RelFactor (Learned BPNN)": {
+          "obs": 0.003239213654726694,
+          "do": 0.007261842277085765,
+          "mixed": 0.004306160448349082
+        }
+      },
+      "noisy_tv": {
+        "eps_0.1": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.0034319164039177583,
+            "noisy_obs_plus_do": 0.0039579045910177685
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.0034321609822917,
+            "noisy_obs_plus_do": 0.0039569558167226555
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.0034319542681109493,
+            "noisy_obs_plus_do": 0.003959903511908828
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.0024951614083985555,
+            "noisy_obs_plus_do": 0.0042710288885254135
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.0032856846888453767,
+            "noisy_obs_plus_do": 0.005222508440484628
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.0036256903122123016,
+            "noisy_obs_plus_do": 0.005288967143364156
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.0037122207376487216,
+            "noisy_obs_plus_do": 0.004704280092874238
+          }
+        },
+        "eps_0.2": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.002652181105333819,
+            "noisy_obs_plus_do": 0.003877354335131979
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.002652615029152888,
+            "noisy_obs_plus_do": 0.0038772870745737978
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.002652036846239965,
+            "noisy_obs_plus_do": 0.0038794261259953613
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.0024376663336983804,
+            "noisy_obs_plus_do": 0.004480968937381206
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.002213902306222476,
+            "noisy_obs_plus_do": 0.005272161076717443
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.003512950611949389,
+            "noisy_obs_plus_do": 0.005909770277252072
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.00313084272658318,
+            "noisy_obs_plus_do": 0.005140340287360071
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "alpha_unif": 0.01,
+      "alpha_marg": 0.01,
+      "rel_info": {
+        "best_val_nll": 2.234369993209839,
+        "best_epoch": 111,
+        "n_params": 464
+      },
+      "unsh_info": {
+        "best_val_nll": 2.2335619926452637,
+        "best_epoch": 140,
+        "n_params": 560
+      },
+      "canon_preds": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.44137799436877234,
+          "obs_xray1_dysp": 0.6495904228257133,
+          "do_xray1_dysp": 0.44137799436877234,
+          "do_bronc0_dysp": 0.13213223543813504,
+          "do_bronc1_dysp": 0.8193965811617121,
+          "obs_xray1_obs_bronc0_dysp": 0.40195779017080013,
+          "obs_xray1_do_bronc0_dysp": 0.4368167405766951,
+          "explain_away_E1_lung": 0.8504877286649916,
+          "explain_away_E1_T1_lung": 0.055999999999999994,
+          "explain_away_X1_lung": 0.49113169106560384,
+          "explain_away_X1_T1_lung": 0.056
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.44137720641463957,
+          "obs_xray1_dysp": 0.6495782059626628,
+          "do_xray1_dysp": 0.44137720641463957,
+          "do_bronc0_dysp": 0.1321320454196568,
+          "do_bronc1_dysp": 0.8193944114734197,
+          "obs_xray1_obs_bronc0_dysp": 0.4019495335931233,
+          "obs_xray1_do_bronc0_dysp": 0.4368057881618553,
+          "explain_away_E1_lung": 0.8504657109180034,
+          "explain_away_E1_T1_lung": 0.05574314123587226,
+          "explain_away_X1_lung": 0.4911120932240384,
+          "explain_away_X1_T1_lung": 0.05575645840292211
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.4413743543906549,
+          "obs_xray1_dysp": 0.6495666047684281,
+          "do_xray1_dysp": 0.4413743543906549,
+          "do_bronc0_dysp": 0.13212755769323353,
+          "do_bronc1_dysp": 0.8193932951416699,
+          "obs_xray1_obs_bronc0_dysp": 0.4019298098367609,
+          "obs_xray1_do_bronc0_dysp": 0.43678804827527806,
+          "explain_away_E1_lung": 0.8504888511801747,
+          "explain_away_E1_T1_lung": 0.055517832448663484,
+          "explain_away_X1_lung": 0.491104063662808,
+          "explain_away_X1_T1_lung": 0.05554271511160662
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.43999064812529787,
+          "obs_xray1_dysp": 0.6329938941479534,
+          "do_xray1_dysp": 0.43999064812529787,
+          "do_bronc0_dysp": 0.13934762784311627,
+          "do_bronc1_dysp": 0.8163786369321027,
+          "obs_xray1_obs_bronc0_dysp": 0.3885632932657451,
+          "obs_xray1_do_bronc0_dysp": 0.42310519862886675,
+          "explain_away_E1_lung": 0.8514516195268109,
+          "explain_away_E1_T1_lung": 0.05346590231558527,
+          "explain_away_X1_lung": 0.455893117707777,
+          "explain_away_X1_T1_lung": 0.05346550227793821
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.4454438811895984,
+          "obs_xray1_dysp": 0.6435399040538681,
+          "do_xray1_dysp": 0.4454438811895984,
+          "do_bronc0_dysp": 0.13735968892096606,
+          "do_bronc1_dysp": 0.8277337102003818,
+          "obs_xray1_obs_bronc0_dysp": 0.38835013878130914,
+          "obs_xray1_do_bronc0_dysp": 0.426782255523001,
+          "explain_away_E1_lung": 0.8561528876242557,
+          "explain_away_E1_T1_lung": 0.056454409393330476,
+          "explain_away_X1_lung": 0.46962655046679636,
+          "explain_away_X1_T1_lung": 0.05645680013243847
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.44966796040534973,
+          "obs_xray1_dysp": 0.6573518514633179,
+          "do_xray1_dysp": 0.44966796040534973,
+          "do_bronc0_dysp": 0.13792330026626587,
+          "do_bronc1_dysp": 0.8278365135192871,
+          "obs_xray1_obs_bronc0_dysp": 0.3909209072589874,
+          "obs_xray1_do_bronc0_dysp": 0.4285814166069031,
+          "explain_away_E1_lung": 0.8556554913520813,
+          "explain_away_E1_T1_lung": 0.056459374725818634,
+          "explain_away_X1_lung": 0.46920984983444214,
+          "explain_away_X1_T1_lung": 0.05646176636219025
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.45235106348991394,
+          "obs_xray1_dysp": 0.67789626121521,
+          "do_xray1_dysp": 0.45235106348991394,
+          "do_bronc0_dysp": 0.14518065750598907,
+          "do_bronc1_dysp": 0.822657585144043,
+          "obs_xray1_obs_bronc0_dysp": 0.4354419708251953,
+          "obs_xray1_do_bronc0_dysp": 0.466473788022995,
+          "explain_away_E1_lung": 0.8447396755218506,
+          "explain_away_E1_T1_lung": 0.05599469318985939,
+          "explain_away_X1_lung": 0.5072118043899536,
+          "explain_away_X1_T1_lung": 0.055996622890233994
+        }
+      },
+      "canon_tv": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.005407394368772328,
+          "obs_xray1_dysp": 0.00882445338731247,
+          "do_xray1_dysp": 0.005407394368772328,
+          "do_bronc0_dysp": 0.006764564561865,
+          "do_bronc1_dysp": 0.012913781161712087,
+          "obs_xray1_obs_bronc0_dysp": 0.010962231513283904,
+          "obs_xray1_do_bronc0_dysp": 0.008807070966033476,
+          "explain_away_E1_lung": 0.0020888886575873566,
+          "explain_away_E1_T1_lung": 0.001000000000000053,
+          "explain_away_X1_lung": 0.002420289745956039,
+          "explain_away_X1_T1_lung": 0.001000000000000053
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.005406606414639525,
+          "obs_xray1_dysp": 0.008812236524262024,
+          "do_xray1_dysp": 0.005406606414639525,
+          "do_bronc0_dysp": 0.006764754580343146,
+          "do_bronc1_dysp": 0.012911611473419793,
+          "obs_xray1_obs_bronc0_dysp": 0.010970488090960767,
+          "obs_xray1_do_bronc0_dysp": 0.008818023380873258,
+          "explain_away_E1_lung": 0.002066870910599247,
+          "explain_away_E1_T1_lung": 0.0007431412358723209,
+          "explain_away_X1_lung": 0.002400691904390656,
+          "explain_away_X1_T1_lung": 0.0007564584029221277
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.00540375439065488,
+          "obs_xray1_dysp": 0.008800635330027284,
+          "do_xray1_dysp": 0.00540375439065488,
+          "do_bronc0_dysp": 0.006769242306766413,
+          "do_bronc1_dysp": 0.01291049514166999,
+          "obs_xray1_obs_bronc0_dysp": 0.0109902118473231,
+          "obs_xray1_do_bronc0_dysp": 0.008835763267450558,
+          "explain_away_E1_lung": 0.0020900111727705367,
+          "explain_away_E1_T1_lung": 0.0005178324486635154,
+          "explain_away_X1_lung": 0.0023926623431602123,
+          "explain_away_X1_T1_lung": 0.0005427151116066259
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.004020048125297798,
+          "obs_xray1_dysp": 0.007772075290447461,
+          "do_xray1_dysp": 0.004020048125297798,
+          "do_bronc0_dysp": 0.00045082784311629986,
+          "do_bronc1_dysp": 0.00989583693210272,
+          "obs_xray1_obs_bronc0_dysp": 0.02435672841833897,
+          "obs_xray1_do_bronc0_dysp": 0.02251861291386187,
+          "explain_away_E1_lung": 0.003052779519406773,
+          "explain_away_E1_T1_lung": 0.0015340976844147175,
+          "explain_away_X1_lung": 0.03281828361187075,
+          "explain_away_X1_T1_lung": 0.001534497722061809
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.009473281189598337,
+          "obs_xray1_dysp": 0.0027739346154672107,
+          "do_xray1_dysp": 0.009473281189598337,
+          "do_bronc0_dysp": 0.0015371110790338566,
+          "do_bronc1_dysp": 0.021250910200381806,
+          "obs_xray1_obs_bronc0_dysp": 0.024569882902774925,
+          "obs_xray1_do_bronc0_dysp": 0.01884155601972759,
+          "explain_away_E1_lung": 0.007754047616851473,
+          "explain_away_E1_T1_lung": 0.0014544093933305004,
+          "explain_away_X1_lung": 0.019084850852851387,
+          "explain_away_X1_T1_lung": 0.0014568001324384468
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.013697345504188524,
+          "obs_xray1_dysp": 0.01658586712375587,
+          "do_xray1_dysp": 0.013697345504188524,
+          "do_bronc0_dysp": 0.0009734997337341039,
+          "do_bronc1_dysp": 0.021353691167545347,
+          "obs_xray1_obs_bronc0_dysp": 0.021999129326257805,
+          "obs_xray1_do_bronc0_dysp": 0.01704239493582549,
+          "explain_away_E1_lung": 0.007256666245838303,
+          "explain_away_E1_T1_lung": 0.0014594008028507542,
+          "explain_away_X1_lung": 0.019501521682883216,
+          "explain_away_X1_T1_lung": 0.0014617589116096771
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.01638047839107512,
+          "obs_xray1_dysp": 0.03713024707332557,
+          "do_xray1_dysp": 0.01638047839107512,
+          "do_bronc0_dysp": 0.006283850055408505,
+          "do_bronc1_dysp": 0.0161747776934624,
+          "obs_xray1_obs_bronc0_dysp": 0.022521919338788887,
+          "obs_xray1_do_bronc0_dysp": 0.02084993177678285,
+          "explain_away_E1_lung": 0.003659134683231216,
+          "explain_away_E1_T1_lung": 0.0009946615248918843,
+          "explain_away_X1_lung": 0.01850043287262826,
+          "explain_away_X1_T1_lung": 0.0009966098517179764
+        }
+      },
+      "rand_tv": {
+        "MLE-CPT (Exact)": {
+          "obs": 0.007235736957004043,
+          "do": 0.006739134143506398,
+          "mixed": 0.008743313705083569
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "obs": 0.007235589403940516,
+          "do": 0.006725832878351833,
+          "mixed": 0.00874295052988416
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "obs": 0.007235591738894157,
+          "do": 0.00671234092972288,
+          "mixed": 0.008741801850988263
+        },
+        "UnsharedNeural (Exact)": {
+          "obs": 0.005780821570605212,
+          "do": 0.006799175274191691,
+          "mixed": 0.007332610667239627
+        },
+        "RelFactor (Exact)": {
+          "obs": 0.011830717807821023,
+          "do": 0.01096824206249788,
+          "mixed": 0.012917734459159648
+        },
+        "RelFactor (Damped BP)": {
+          "obs": 0.01225698165239735,
+          "do": 0.011940660470514305,
+          "mixed": 0.012888113942636231
+        },
+        "RelFactor (Learned BPNN)": {
+          "obs": 0.013076902414852116,
+          "do": 0.0114028496087726,
+          "mixed": 0.01206999418086313
+        }
+      },
+      "noisy_tv": {
+        "eps_0.1": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.00782913401217698,
+            "noisy_obs_plus_do": 0.00999058131969549
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.007827363918844761,
+            "noisy_obs_plus_do": 0.009984780659911341
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.007826289529831533,
+            "noisy_obs_plus_do": 0.009976426413480545
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.005567226526810832,
+            "noisy_obs_plus_do": 0.007821658371608862
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.010956566410835122,
+            "noisy_obs_plus_do": 0.013524473234219543
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.01183197663148479,
+            "noisy_obs_plus_do": 0.013849566838809176
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.01340789432197746,
+            "noisy_obs_plus_do": 0.013987426007559386
+          }
+        },
+        "eps_0.2": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.006400598913328161,
+            "noisy_obs_plus_do": 0.008546892007435655
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.006399210760675399,
+            "noisy_obs_plus_do": 0.008542455930118669
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.0063974276483567535,
+            "noisy_obs_plus_do": 0.008534892249176178
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.004745384046047024,
+            "noisy_obs_plus_do": 0.00707263596685485
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.010238038411260642,
+            "noisy_obs_plus_do": 0.012795153730224532
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.012798663260256428,
+            "noisy_obs_plus_do": 0.013772741782650108
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.015202273151741883,
+            "noisy_obs_plus_do": 0.014114320112516518
+          }
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "alpha_unif": 0.01,
+      "alpha_marg": 0.01,
+      "rel_info": {
+        "best_val_nll": 2.198349714279175,
+        "best_epoch": 109,
+        "n_params": 464
+      },
+      "unsh_info": {
+        "best_val_nll": 2.198324203491211,
+        "best_epoch": 101,
+        "n_params": 560
+      },
+      "canon_preds": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.4295223954934451,
+          "obs_xray1_dysp": 0.6348561465438394,
+          "do_xray1_dysp": 0.4295223954934451,
+          "do_bronc0_dysp": 0.1373379877866021,
+          "do_bronc1_dysp": 0.8014992175630311,
+          "obs_xray1_obs_bronc0_dysp": 0.4162216250454746,
+          "obs_xray1_do_bronc0_dysp": 0.44480759669777653,
+          "explain_away_E1_lung": 0.8439979205907107,
+          "explain_away_E1_T1_lung": 0.056857142857142856,
+          "explain_away_X1_lung": 0.48404589282353283,
+          "explain_away_X1_T1_lung": 0.056857142857142856
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.4295223626708364,
+          "obs_xray1_dysp": 0.6348481593780383,
+          "do_xray1_dysp": 0.4295223626708364,
+          "do_bronc0_dysp": 0.13733907114257976,
+          "do_bronc1_dysp": 0.8014973648445933,
+          "obs_xray1_obs_bronc0_dysp": 0.4162177928206932,
+          "obs_xray1_do_bronc0_dysp": 0.44480174303229897,
+          "explain_away_E1_lung": 0.8439817249815365,
+          "explain_away_E1_T1_lung": 0.056808558631408775,
+          "explain_away_X1_lung": 0.4840363242855839,
+          "explain_away_X1_T1_lung": 0.056811236775218446
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.4295199892100093,
+          "obs_xray1_dysp": 0.6348392688555092,
+          "do_xray1_dysp": 0.4295199892100093,
+          "do_bronc0_dysp": 0.13733562290802548,
+          "do_bronc1_dysp": 0.8014964320022718,
+          "obs_xray1_obs_bronc0_dysp": 0.4162026311466042,
+          "obs_xray1_do_bronc0_dysp": 0.4447882854948504,
+          "explain_away_E1_lung": 0.8440082154425379,
+          "explain_away_E1_T1_lung": 0.056764143020716654,
+          "explain_away_X1_lung": 0.48403622992593653,
+          "explain_away_X1_T1_lung": 0.056769139808615296
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.43975322422375906,
+          "obs_xray1_dysp": 0.6396693687078108,
+          "do_xray1_dysp": 0.43975322422375906,
+          "do_bronc0_dysp": 0.1369294669939445,
+          "do_bronc1_dysp": 0.8342253224948375,
+          "obs_xray1_obs_bronc0_dysp": 0.41238327848286765,
+          "obs_xray1_do_bronc0_dysp": 0.4415388380295521,
+          "explain_away_E1_lung": 0.8357904704259201,
+          "explain_away_E1_T1_lung": 0.05184477585222962,
+          "explain_away_X1_lung": 0.46295422564836913,
+          "explain_away_X1_T1_lung": 0.051843538871104225
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.4408706055257297,
+          "obs_xray1_dysp": 0.6381929047300655,
+          "do_xray1_dysp": 0.4408706055257297,
+          "do_bronc0_dysp": 0.14325390564135396,
+          "do_bronc1_dysp": 0.8158776903392695,
+          "obs_xray1_obs_bronc0_dysp": 0.4141800322388101,
+          "obs_xray1_do_bronc0_dysp": 0.44243483062918587,
+          "explain_away_E1_lung": 0.8151203385049584,
+          "explain_away_E1_T1_lung": 0.051117668837906534,
+          "explain_away_X1_lung": 0.4547270175817641,
+          "explain_away_X1_T1_lung": 0.05111703302867432
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.44408994913101196,
+          "obs_xray1_dysp": 0.64934903383255,
+          "do_xray1_dysp": 0.44408994913101196,
+          "do_bronc0_dysp": 0.1437663584947586,
+          "do_bronc1_dysp": 0.8159576654434204,
+          "obs_xray1_obs_bronc0_dysp": 0.4164135158061981,
+          "obs_xray1_do_bronc0_dysp": 0.4441101849079132,
+          "explain_away_E1_lung": 0.814690351486206,
+          "explain_away_E1_T1_lung": 0.05112170800566673,
+          "explain_away_X1_lung": 0.4543324410915375,
+          "explain_away_X1_T1_lung": 0.0511210598051548
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.4432660639286041,
+          "obs_xray1_dysp": 0.6302449107170105,
+          "do_xray1_dysp": 0.4432660639286041,
+          "do_bronc0_dysp": 0.14175669848918915,
+          "do_bronc1_dysp": 0.8123726844787598,
+          "obs_xray1_obs_bronc0_dysp": 0.38608434796333313,
+          "obs_xray1_do_bronc0_dysp": 0.4162601828575134,
+          "explain_away_E1_lung": 0.8042272925376892,
+          "explain_away_E1_T1_lung": 0.04855603724718094,
+          "explain_away_X1_lung": 0.42734798789024353,
+          "explain_away_X1_T1_lung": 0.0485554002225399
+        }
+      },
+      "canon_tv": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.006448204506554922,
+          "obs_xray1_dysp": 0.005909822894561462,
+          "do_xray1_dysp": 0.006448204506554922,
+          "do_bronc0_dysp": 0.0015588122133978616,
+          "do_bronc1_dysp": 0.004983582436968878,
+          "obs_xray1_obs_bronc0_dysp": 0.0033016033613905427,
+          "obs_xray1_do_bronc0_dysp": 0.0008162148449520623,
+          "explain_away_E1_lung": 0.004400919416693502,
+          "explain_away_E1_T1_lung": 0.0018571428571429287,
+          "explain_away_X1_lung": 0.004665508496114912,
+          "explain_away_X1_T1_lung": 0.0018571428571428697
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.006448237329163609,
+          "obs_xray1_dysp": 0.005917810060362516,
+          "do_xray1_dysp": 0.006448237329163609,
+          "do_bronc0_dysp": 0.0015577288574202403,
+          "do_bronc1_dysp": 0.00498543515540667,
+          "obs_xray1_obs_bronc0_dysp": 0.0032977711366091456,
+          "obs_xray1_do_bronc0_dysp": 0.0008220685104296244,
+          "explain_away_E1_lung": 0.00441711502586771,
+          "explain_away_E1_T1_lung": 0.001808558631408802,
+          "explain_away_X1_lung": 0.004675077034063807,
+          "explain_away_X1_T1_lung": 0.0018112367752184944
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.006450610789990707,
+          "obs_xray1_dysp": 0.005926700582891575,
+          "do_xray1_dysp": 0.006450610789990707,
+          "do_bronc0_dysp": 0.0015611770919744944,
+          "do_bronc1_dysp": 0.004986367997728114,
+          "obs_xray1_obs_bronc0_dysp": 0.003282609462520153,
+          "obs_xray1_do_bronc0_dysp": 0.0008355260478781767,
+          "explain_away_E1_lung": 0.004390624564866302,
+          "explain_away_E1_T1_lung": 0.0017641430207166776,
+          "explain_away_X1_lung": 0.004675171393711208,
+          "explain_away_X1_T1_lung": 0.0017691398086152749
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.003782624223759107,
+          "obs_xray1_dysp": 0.0010966007305900916,
+          "do_xray1_dysp": 0.003782624223759107,
+          "do_bronc0_dysp": 0.0019673330060554772,
+          "do_bronc1_dysp": 0.02774252249483751,
+          "obs_xray1_obs_bronc0_dysp": 0.0005367432012163553,
+          "obs_xray1_do_bronc0_dysp": 0.004084973513176465,
+          "explain_away_E1_lung": 0.012608369581484008,
+          "explain_away_E1_T1_lung": 0.0031552241477703705,
+          "explain_away_X1_lung": 0.02575717567127858,
+          "explain_away_X1_T1_lung": 0.0031564611288957822
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.004900005525729723,
+          "obs_xray1_dysp": 0.002573064708335321,
+          "do_xray1_dysp": 0.004900005525729723,
+          "do_bronc0_dysp": 0.004357105641353942,
+          "do_bronc1_dysp": 0.00939489033926956,
+          "obs_xray1_obs_bronc0_dysp": 0.0012600105547261042,
+          "obs_xray1_do_bronc0_dysp": 0.003188980913542694,
+          "explain_away_E1_lung": 0.03327850150244585,
+          "explain_away_E1_T1_lung": 0.0038823311620934664,
+          "explain_away_X1_lung": 0.03398438373788368,
+          "explain_away_X1_T1_lung": 0.0038829669713256534
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.00811934913101195,
+          "obs_xray1_dysp": 0.008583049492988049,
+          "do_xray1_dysp": 0.00811934913101195,
+          "do_bronc0_dysp": 0.004869580846500424,
+          "do_bronc1_dysp": 0.009474880344581632,
+          "obs_xray1_obs_bronc0_dysp": 0.0034935090232752763,
+          "obs_xray1_do_bronc0_dysp": 0.0015136117336541632,
+          "explain_away_E1_lung": 0.033708510872939926,
+          "explain_away_E1_T1_lung": 0.003878290131688087,
+          "explain_away_X1_lung": 0.03437897512927146,
+          "explain_away_X1_T1_lung": 0.0038789420574903213
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.0072954490274429185,
+          "obs_xray1_dysp": 0.010521014017906727,
+          "do_xray1_dysp": 0.0072954490274429185,
+          "do_bronc0_dysp": 0.002859905939769772,
+          "do_bronc1_dysp": 0.005889877028179197,
+          "obs_xray1_obs_bronc0_dysp": 0.0268356886219121,
+          "obs_xray1_do_bronc0_dysp": 0.02936359888289275,
+          "explain_away_E1_lung": 0.04417154746971498,
+          "explain_away_E1_T1_lung": 0.006443936675786941,
+          "explain_away_X1_lung": 0.06136339852824302,
+          "explain_away_X1_T1_lung": 0.006444583013653728
+        }
+      },
+      "rand_tv": {
+        "MLE-CPT (Exact)": {
+          "obs": 0.007182860509868345,
+          "do": 0.0043331258357703455,
+          "mixed": 0.005867317806626007
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "obs": 0.007183247908370943,
+          "do": 0.004325579444663065,
+          "mixed": 0.005861749305509357
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "obs": 0.007184271162247126,
+          "do": 0.0043253994549584404,
+          "mixed": 0.005860444542346943
+        },
+        "UnsharedNeural (Exact)": {
+          "obs": 0.005798339215091595,
+          "do": 0.007509756838160684,
+          "mixed": 0.009816506310259897
+        },
+        "RelFactor (Exact)": {
+          "obs": 0.006037326690780579,
+          "do": 0.006449439152459913,
+          "mixed": 0.0062004614852236095
+        },
+        "RelFactor (Damped BP)": {
+          "obs": 0.0064184643932187185,
+          "do": 0.006959136435585034,
+          "mixed": 0.006383500603675315
+        },
+        "RelFactor (Learned BPNN)": {
+          "obs": 0.007963805768192174,
+          "do": 0.007003983588823491,
+          "mixed": 0.006524060236159004
+        }
+      },
+      "noisy_tv": {
+        "eps_0.1": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.007135105537542291,
+            "noisy_obs_plus_do": 0.006145727115668113
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.007134898930161109,
+            "noisy_obs_plus_do": 0.0061444588930706515
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.007135367800851449,
+            "noisy_obs_plus_do": 0.0061465152901471
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.007273110554542961,
+            "noisy_obs_plus_do": 0.008860444530491311
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.005526116016406792,
+            "noisy_obs_plus_do": 0.006132068963078299
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.005818684728844653,
+            "noisy_obs_plus_do": 0.006345961076717494
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.007099525510272768,
+            "noisy_obs_plus_do": 0.006917277343601875
+          }
+        },
+        "eps_0.2": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.006735744662446805,
+            "noisy_obs_plus_do": 0.0057845388747659494
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.0067356296422104315,
+            "noisy_obs_plus_do": 0.005781611441168858
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.006736842208831978,
+            "noisy_obs_plus_do": 0.005782889410876406
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.0064501021136483035,
+            "noisy_obs_plus_do": 0.009015689137091125
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.0057690694414531864,
+            "noisy_obs_plus_do": 0.006145702200048426
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.006793283241479928,
+            "noisy_obs_plus_do": 0.006502192645563526
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.007351526237117355,
+            "noisy_obs_plus_do": 0.006771116502311405
+          }
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "alpha_unif": 0.01,
+      "alpha_marg": 0.01,
+      "rel_info": {
+        "best_val_nll": 2.274108409881592,
+        "best_epoch": 82,
+        "n_params": 464
+      },
+      "unsh_info": {
+        "best_val_nll": 2.273871660232544,
+        "best_epoch": 93,
+        "n_params": 560
+      },
+      "canon_preds": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.43545400443077015,
+          "obs_xray1_dysp": 0.6499721562077295,
+          "do_xray1_dysp": 0.43545400443077015,
+          "do_bronc0_dysp": 0.13890498262116194,
+          "do_bronc1_dysp": 0.8004672223463031,
+          "obs_xray1_obs_bronc0_dysp": 0.4213199739137031,
+          "obs_xray1_do_bronc0_dysp": 0.4588852770367232,
+          "explain_away_E1_lung": 0.8605851979219905,
+          "explain_away_E1_T1_lung": 0.05500000000000001,
+          "explain_away_X1_lung": 0.48429220447354376,
+          "explain_away_X1_T1_lung": 0.05500000000000001
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.4354539378357293,
+          "obs_xray1_dysp": 0.6499632928194758,
+          "do_xray1_dysp": 0.4354539378357293,
+          "do_bronc0_dysp": 0.13890602189029705,
+          "do_bronc1_dysp": 0.8004654117770984,
+          "obs_xray1_obs_bronc0_dysp": 0.42131568962362503,
+          "obs_xray1_do_bronc0_dysp": 0.45887815419144595,
+          "explain_away_E1_lung": 0.8605686131702733,
+          "explain_away_E1_T1_lung": 0.054953652609656414,
+          "explain_away_X1_lung": 0.4842828552691732,
+          "explain_away_X1_T1_lung": 0.05495617908739727
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.43545151735147536,
+          "obs_xray1_dysp": 0.6499536631823623,
+          "do_xray1_dysp": 0.43545151735147536,
+          "do_bronc0_dysp": 0.13890243872883973,
+          "do_bronc1_dysp": 0.800464433716076,
+          "obs_xray1_obs_bronc0_dysp": 0.4212985297046696,
+          "obs_xray1_do_bronc0_dysp": 0.4588633824737638,
+          "explain_away_E1_lung": 0.8605989234609743,
+          "explain_away_E1_T1_lung": 0.05491082205097678,
+          "explain_away_X1_lung": 0.48428331766562754,
+          "explain_away_X1_T1_lung": 0.05491555400950537
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.4380065205757866,
+          "obs_xray1_dysp": 0.6551286643259965,
+          "do_xray1_dysp": 0.4380065205757866,
+          "do_bronc0_dysp": 0.13529822783899018,
+          "do_bronc1_dysp": 0.8012030427798355,
+          "obs_xray1_obs_bronc0_dysp": 0.42667039578750193,
+          "obs_xray1_do_bronc0_dysp": 0.4629104556347673,
+          "explain_away_E1_lung": 0.8719605370477149,
+          "explain_away_E1_T1_lung": 0.05802361476343392,
+          "explain_away_X1_lung": 0.5027031161640331,
+          "explain_away_X1_T1_lung": 0.05802237413783898
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.43427155808870266,
+          "obs_xray1_dysp": 0.6332840782111487,
+          "do_xray1_dysp": 0.43427155808870266,
+          "do_bronc0_dysp": 0.13086073459636077,
+          "do_bronc1_dysp": 0.8090747798027733,
+          "obs_xray1_obs_bronc0_dysp": 0.3967380021908005,
+          "obs_xray1_do_bronc0_dysp": 0.43030887415694835,
+          "explain_away_E1_lung": 0.843702596246728,
+          "explain_away_E1_T1_lung": 0.051168842673042406,
+          "explain_away_X1_lung": 0.4571219455134867,
+          "explain_away_X1_T1_lung": 0.051167618269116144
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.4378344416618347,
+          "obs_xray1_dysp": 0.646035373210907,
+          "do_xray1_dysp": 0.4378344416618347,
+          "do_bronc0_dysp": 0.13143812119960785,
+          "do_bronc1_dysp": 0.8091760277748108,
+          "obs_xray1_obs_bronc0_dysp": 0.3994254767894745,
+          "obs_xray1_do_bronc0_dysp": 0.432308167219162,
+          "explain_away_E1_lung": 0.8430832028388977,
+          "explain_away_E1_T1_lung": 0.05117306858301163,
+          "explain_away_X1_lung": 0.4566679000854492,
+          "explain_away_X1_T1_lung": 0.05117184296250343
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.4389106035232544,
+          "obs_xray1_dysp": 0.6389200091362,
+          "do_xray1_dysp": 0.4389106035232544,
+          "do_bronc0_dysp": 0.13776691257953644,
+          "do_bronc1_dysp": 0.804138720035553,
+          "obs_xray1_obs_bronc0_dysp": 0.39059263467788696,
+          "obs_xray1_do_bronc0_dysp": 0.4255989193916321,
+          "explain_away_E1_lung": 0.8342910408973694,
+          "explain_away_E1_T1_lung": 0.053858377039432526,
+          "explain_away_X1_lung": 0.4276290237903595,
+          "explain_away_X1_T1_lung": 0.05385703220963478
+        }
+      },
+      "canon_tv": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.000516595569229894,
+          "obs_xray1_dysp": 0.009206186769328717,
+          "do_xray1_dysp": 0.000516595569229894,
+          "do_bronc0_dysp": 8.182621162006187e-06,
+          "do_bronc1_dysp": 0.006015577653696938,
+          "obs_xray1_obs_bronc0_dysp": 0.00839995222961909,
+          "obs_xray1_do_bronc0_dysp": 0.01326146549399465,
+          "explain_away_E1_lung": 0.012186357914586332,
+          "explain_away_E1_T1_lung": 3.469446951953614e-18,
+          "explain_away_X1_lung": 0.004419196846103951,
+          "explain_away_X1_T1_lung": 0.0
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.0005166621642707925,
+          "obs_xray1_dysp": 0.009197323381075012,
+          "do_xray1_dysp": 0.0005166621642707925,
+          "do_bronc0_dysp": 9.221890297048119e-06,
+          "do_bronc1_dysp": 0.0060173882229015985,
+          "obs_xray1_obs_bronc0_dysp": 0.008395667939540968,
+          "obs_xray1_do_bronc0_dysp": 0.013254342648717332,
+          "explain_away_E1_lung": 0.012169773162869171,
+          "explain_away_E1_T1_lung": 4.634739034358945e-05,
+          "explain_away_X1_lung": 0.004428546050474574,
+          "explain_away_X1_T1_lung": 4.382091260276763e-05
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.0005190826485246547,
+          "obs_xray1_dysp": 0.009187693743961445,
+          "do_xray1_dysp": 0.0005190826485246547,
+          "do_bronc0_dysp": 5.638728839726936e-06,
+          "do_bronc1_dysp": 0.006018366283923979,
+          "obs_xray1_obs_bronc0_dysp": 0.008378508020585512,
+          "obs_xray1_do_bronc0_dysp": 0.013239570931035283,
+          "explain_away_E1_lung": 0.012200083453570112,
+          "explain_away_E1_T1_lung": 8.917794902314757e-05,
+          "explain_away_X1_lung": 0.004428083654020226,
+          "explain_away_X1_T1_lung": 8.444599049457421e-05
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.002035920575786526,
+          "obs_xray1_dysp": 0.014362694887595645,
+          "do_xray1_dysp": 0.002035920575786526,
+          "do_bronc0_dysp": 0.0035985721610097554,
+          "do_bronc1_dysp": 0.005279757220164563,
+          "obs_xray1_obs_bronc0_dysp": 0.013750374103417867,
+          "obs_xray1_do_bronc0_dysp": 0.017286644092038728,
+          "explain_away_E1_lung": 0.023561697040310706,
+          "explain_away_E1_T1_lung": 0.0030236147634339836,
+          "explain_away_X1_lung": 0.013991714844385328,
+          "explain_away_X1_T1_lung": 0.0030223741378389915
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.0016990419112973554,
+          "obs_xray1_dysp": 0.0074818912272520965,
+          "do_xray1_dysp": 0.0016990419112973554,
+          "do_bronc0_dysp": 0.008036065403639228,
+          "do_bronc1_dysp": 0.00259197980277337,
+          "obs_xray1_obs_bronc0_dysp": 0.016182019493283545,
+          "obs_xray1_do_bronc0_dysp": 0.015314937385780242,
+          "explain_away_E1_lung": 0.00469624376067615,
+          "explain_away_E1_T1_lung": 0.0038311573269575426,
+          "explain_away_X1_lung": 0.031589455806161015,
+          "explain_away_X1_T1_lung": 0.003832381730883856
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.0018638416618347031,
+          "obs_xray1_dysp": 0.00526941867366737,
+          "do_xray1_dysp": 0.0018638416618347031,
+          "do_bronc0_dysp": 0.007458671349811527,
+          "do_bronc1_dysp": 0.0026932128736496252,
+          "obs_xray1_obs_bronc0_dysp": 0.013494529993448356,
+          "obs_xray1_do_bronc0_dysp": 0.013315659224727772,
+          "explain_away_E1_lung": 0.005315629717925888,
+          "explain_away_E1_T1_lung": 0.0038269202411174465,
+          "explain_away_X1_lung": 0.032043471431876136,
+          "explain_away_X1_T1_lung": 0.0038281589001416885
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.002940003523254381,
+          "obs_xray1_dysp": 0.001845990104523243,
+          "do_xray1_dysp": 0.002940003523254381,
+          "do_bronc0_dysp": 0.001129894871044132,
+          "do_bronc1_dysp": 0.0023440948656081873,
+          "obs_xray1_obs_bronc0_dysp": 0.022327416808519462,
+          "obs_xray1_do_bronc0_dysp": 0.020024892151096485,
+          "explain_away_E1_lung": 0.014107791659454208,
+          "explain_away_E1_T1_lung": 0.001141611784696548,
+          "explain_away_X1_lung": 0.06108239243044944,
+          "explain_away_X1_T1_lung": 0.0011429994553327286
+        }
+      },
+      "rand_tv": {
+        "MLE-CPT (Exact)": {
+          "obs": 0.0038087290013563025,
+          "do": 0.013148750975762798,
+          "mixed": 0.010529874111265278
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "obs": 0.0038074046909962866,
+          "do": 0.01313104158173759,
+          "mixed": 0.010523668847674564
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "obs": 0.0038076859149132314,
+          "do": 0.013118007161610264,
+          "mixed": 0.010521455479337725
+        },
+        "UnsharedNeural (Exact)": {
+          "obs": 0.0032274866152303145,
+          "do": 0.01217528072881966,
+          "mixed": 0.009178992812146425
+        },
+        "RelFactor (Exact)": {
+          "obs": 0.0029217515561637476,
+          "do": 0.007021860578978784,
+          "mixed": 0.005867846012881544
+        },
+        "RelFactor (Damped BP)": {
+          "obs": 0.0027735202814922395,
+          "do": 0.006972050111039487,
+          "mixed": 0.005795807951369373
+        },
+        "RelFactor (Learned BPNN)": {
+          "obs": 0.002121789237192813,
+          "do": 0.0047840104366620485,
+          "mixed": 0.0037047782969832476
+        }
+      },
+      "noisy_tv": {
+        "eps_0.1": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.004589738247720924,
+            "noisy_obs_plus_do": 0.009917711513905783
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.004589081264464166,
+            "noisy_obs_plus_do": 0.009910483869845265
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.004589344037454891,
+            "noisy_obs_plus_do": 0.009903288713387269
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.004209791060653149,
+            "noisy_obs_plus_do": 0.009287147441876536
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.0033027778093210215,
+            "noisy_obs_plus_do": 0.006051058731369018
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.00332680429361689,
+            "noisy_obs_plus_do": 0.006046602981336449
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.002467585595653753,
+            "noisy_obs_plus_do": 0.004197764336892177
+          }
+        },
+        "eps_0.2": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.003466679291740861,
+            "noisy_obs_plus_do": 0.011383552020835375
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.0034661047037002116,
+            "noisy_obs_plus_do": 0.011376802353105443
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.0034659441450051675,
+            "noisy_obs_plus_do": 0.011370223713217666
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.0025044638082331438,
+            "noisy_obs_plus_do": 0.010224220102591457
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.0025175524282329475,
+            "noisy_obs_plus_do": 0.0063728878371427005
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.002602269856642261,
+            "noisy_obs_plus_do": 0.006529218532486387
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.001929466765559873,
+            "noisy_obs_plus_do": 0.004774864581897866
+          }
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "alpha_unif": 0.01,
+      "alpha_marg": 0.01,
+      "rel_info": {
+        "best_val_nll": 2.2775330543518066,
+        "best_epoch": 121,
+        "n_params": 464
+      },
+      "unsh_info": {
+        "best_val_nll": 2.278093099594116,
+        "best_epoch": 130,
+        "n_params": 560
+      },
+      "canon_preds": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.4315945148580631,
+          "obs_xray1_dysp": 0.6342383428501474,
+          "do_xray1_dysp": 0.4315945148580631,
+          "do_bronc0_dysp": 0.13050924135964057,
+          "do_bronc1_dysp": 0.8010817906591654,
+          "obs_xray1_obs_bronc0_dysp": 0.4052712432014489,
+          "obs_xray1_do_bronc0_dysp": 0.4409920297504378,
+          "explain_away_E1_lung": 0.830506980421713,
+          "explain_away_E1_T1_lung": 0.05114285714285716,
+          "explain_away_X1_lung": 0.45595839381279246,
+          "explain_away_X1_T1_lung": 0.05114285714285715
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.4315942312659708,
+          "obs_xray1_dysp": 0.6342284922589234,
+          "do_xray1_dysp": 0.4315942312659708,
+          "do_bronc0_dysp": 0.13050982727607732,
+          "do_bronc1_dysp": 0.8010799146124824,
+          "obs_xray1_obs_bronc0_dysp": 0.4052653339840003,
+          "obs_xray1_do_bronc0_dysp": 0.440983172014491,
+          "explain_away_E1_lung": 0.8304872938008435,
+          "explain_away_E1_T1_lung": 0.05102663477032233,
+          "explain_away_X1_lung": 0.4559452695112889,
+          "explain_away_X1_T1_lung": 0.05103297015228522
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.43159161715511535,
+          "obs_xray1_dysp": 0.6342172725891567,
+          "do_xray1_dysp": 0.43159161715511535,
+          "do_bronc0_dysp": 0.13050577747541783,
+          "do_bronc1_dysp": 0.8010789481485032,
+          "obs_xray1_obs_bronc0_dysp": 0.40524582767574,
+          "obs_xray1_do_bronc0_dysp": 0.4409657540727334,
+          "explain_away_E1_lung": 0.8305135606590862,
+          "explain_away_E1_T1_lung": 0.05092235300866456,
+          "explain_away_X1_lung": 0.4559406579629342,
+          "explain_away_X1_T1_lung": 0.05093424354980415
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.4348672571293236,
+          "obs_xray1_dysp": 0.6314826010182347,
+          "do_xray1_dysp": 0.4348672571293236,
+          "do_bronc0_dysp": 0.13950548205591076,
+          "do_bronc1_dysp": 0.8078600522017902,
+          "obs_xray1_obs_bronc0_dysp": 0.4091973177203794,
+          "obs_xray1_do_bronc0_dysp": 0.44370578060508264,
+          "explain_away_E1_lung": 0.830987478387047,
+          "explain_away_E1_T1_lung": 0.0525361172732246,
+          "explain_away_X1_lung": 0.44933170560977453,
+          "explain_away_X1_T1_lung": 0.05253526639516749
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.4422300429464574,
+          "obs_xray1_dysp": 0.6319880764219132,
+          "do_xray1_dysp": 0.4422300429464574,
+          "do_bronc0_dysp": 0.1439716743463464,
+          "do_bronc1_dysp": 0.8122571917829989,
+          "obs_xray1_obs_bronc0_dysp": 0.40055542989956167,
+          "obs_xray1_do_bronc0_dysp": 0.43613712151170153,
+          "explain_away_E1_lung": 0.8346625284122188,
+          "explain_away_E1_T1_lung": 0.049207832461993395,
+          "explain_away_X1_lung": 0.44245499263759447,
+          "explain_away_X1_T1_lung": 0.04920712162357085
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.44595569372177124,
+          "obs_xray1_dysp": 0.6460020542144775,
+          "do_xray1_dysp": 0.44595569372177124,
+          "do_bronc0_dysp": 0.1445094496011734,
+          "do_bronc1_dysp": 0.8123328685760498,
+          "obs_xray1_obs_bronc0_dysp": 0.40314680337905884,
+          "obs_xray1_do_bronc0_dysp": 0.43803107738494873,
+          "explain_away_E1_lung": 0.8341467976570129,
+          "explain_away_E1_T1_lung": 0.04921192303299904,
+          "explain_away_X1_lung": 0.44204339385032654,
+          "explain_away_X1_T1_lung": 0.04921121150255203
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.44926220178604126,
+          "obs_xray1_dysp": 0.6574760675430298,
+          "do_xray1_dysp": 0.44926223158836365,
+          "do_bronc0_dysp": 0.14637385308742523,
+          "do_bronc1_dysp": 0.8143334984779358,
+          "obs_xray1_obs_bronc0_dysp": 0.4256289601325989,
+          "obs_xray1_do_bronc0_dysp": 0.45934081077575684,
+          "explain_away_E1_lung": 0.7737086415290833,
+          "explain_away_E1_T1_lung": 0.05373448133468628,
+          "explain_away_X1_lung": 0.4106072783470154,
+          "explain_away_X1_T1_lung": 0.05373382568359375
+        }
+      },
+      "canon_tv": {
+        "MLE-CPT (Exact)": {
+          "prior_dysp": 0.0043760851419369085,
+          "obs_xray1_dysp": 0.00652762658825351,
+          "do_xray1_dysp": 0.0043760851419369085,
+          "do_bronc0_dysp": 0.008387558640359394,
+          "do_bronc1_dysp": 0.005401009340834595,
+          "obs_xray1_obs_bronc0_dysp": 0.007648778482635121,
+          "obs_xray1_do_bronc0_dysp": 0.004631781792290762,
+          "explain_away_E1_lung": 0.01789185958569116,
+          "explain_away_E1_T1_lung": 0.003857142857142868,
+          "explain_away_X1_lung": 0.032753007506855336,
+          "explain_away_X1_T1_lung": 0.0038571428571428194
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "prior_dysp": 0.00437636873402919,
+          "obs_xray1_dysp": 0.006537477179477419,
+          "do_xray1_dysp": 0.00437636873402919,
+          "do_bronc0_dysp": 0.008386972723922664,
+          "do_bronc1_dysp": 0.005402885387517625,
+          "obs_xray1_obs_bronc0_dysp": 0.00765468770008379,
+          "obs_xray1_do_bronc0_dysp": 0.004640639528237567,
+          "explain_away_E1_lung": 0.017911546206560727,
+          "explain_away_E1_T1_lung": 0.0039733652296776445,
+          "explain_away_X1_lung": 0.0327661318083588,
+          "explain_away_X1_T1_lung": 0.003967029847714736
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "prior_dysp": 0.004378982844884638,
+          "obs_xray1_dysp": 0.0065486968492440845,
+          "do_xray1_dysp": 0.004378982844884638,
+          "do_bronc0_dysp": 0.008391022524582153,
+          "do_bronc1_dysp": 0.005403851851496749,
+          "obs_xray1_obs_bronc0_dysp": 0.007674194008344071,
+          "obs_xray1_do_bronc0_dysp": 0.004658057469995147,
+          "explain_away_E1_lung": 0.017885279348317976,
+          "explain_away_E1_T1_lung": 0.004077646991335417,
+          "explain_away_X1_lung": 0.032770743356713566,
+          "explain_away_X1_T1_lung": 0.004065756450195773
+        },
+        "UnsharedNeural (Exact)": {
+          "prior_dysp": 0.0011033428706763992,
+          "obs_xray1_dysp": 0.009283368420166083,
+          "do_xray1_dysp": 0.0011033428706763992,
+          "do_bronc0_dysp": 0.0006086820559107753,
+          "do_bronc1_dysp": 0.001377252201790316,
+          "obs_xray1_obs_bronc0_dysp": 0.0037227039637045822,
+          "obs_xray1_do_bronc0_dysp": 0.0019180309376459481,
+          "explain_away_E1_lung": 0.017411361620357182,
+          "explain_away_E1_T1_lung": 0.002463882726775366,
+          "explain_away_X1_lung": 0.03937969570987321,
+          "explain_away_X1_T1_lung": 0.002464733604832431
+        },
+        "RelFactor (Exact)": {
+          "prior_dysp": 0.006259442946457389,
+          "obs_xray1_dysp": 0.008777893016487542,
+          "do_xray1_dysp": 0.006259442946457389,
+          "do_bronc0_dysp": 0.005074874346346472,
+          "do_bronc1_dysp": 0.005774391782998933,
+          "obs_xray1_obs_bronc0_dysp": 0.0123645917845224,
+          "obs_xray1_do_bronc0_dysp": 0.009486690031027006,
+          "explain_away_E1_lung": 0.013736311595185388,
+          "explain_away_E1_T1_lung": 0.005792167538006546,
+          "explain_away_X1_lung": 0.04625640868205333,
+          "explain_away_X1_T1_lung": 0.005792878376429108
+        },
+        "RelFactor (Damped BP)": {
+          "prior_dysp": 0.009985063919448839,
+          "obs_xray1_dysp": 0.005236069874915539,
+          "do_xray1_dysp": 0.009985063919448839,
+          "do_bronc0_dysp": 0.005612671952915219,
+          "do_bronc1_dysp": 0.00585007602663043,
+          "obs_xray1_obs_bronc0_dysp": 0.009773248107347587,
+          "obs_xray1_do_bronc0_dysp": 0.007592734157779835,
+          "explain_away_E1_lung": 0.014252064702133041,
+          "explain_away_E1_T1_lung": 0.005788049027323692,
+          "explain_away_X1_lung": 0.0466680223704824,
+          "explain_away_X1_T1_lung": 0.0057887922227382385
+        },
+        "RelFactor (Learned BPNN)": {
+          "prior_dysp": 0.013291601786041246,
+          "obs_xray1_dysp": 0.01671009810462898,
+          "do_xray1_dysp": 0.01329161668720244,
+          "do_bronc0_dysp": 0.007477060538005856,
+          "do_bronc1_dysp": 0.007850683576774625,
+          "obs_xray1_obs_bronc0_dysp": 0.012708968250837227,
+          "obs_xray1_do_bronc0_dysp": 0.013717029035350659,
+          "explain_away_E1_lung": 0.07469019102774034,
+          "explain_away_E1_T1_lung": 0.0012655186653136898,
+          "explain_away_X1_lung": 0.07810409317030997,
+          "explain_away_X1_T1_lung": 0.0012661743164062225
+        }
+      },
+      "rand_tv": {
+        "MLE-CPT (Exact)": {
+          "obs": 0.005307070458044807,
+          "do": 0.007244082038018923,
+          "mixed": 0.007992703592489728
+        },
+        "Smoothed-CPT-Unif (Exact)": {
+          "obs": 0.005306865592914334,
+          "do": 0.007234715124188699,
+          "mixed": 0.007988107338032933
+        },
+        "Smoothed-CPT-Marg (Exact)": {
+          "obs": 0.005307937796497464,
+          "do": 0.00722605547513863,
+          "mixed": 0.007987936714554885
+        },
+        "UnsharedNeural (Exact)": {
+          "obs": 0.0021835520158987854,
+          "do": 0.006079777423533509,
+          "mixed": 0.006750452877575613
+        },
+        "RelFactor (Exact)": {
+          "obs": 0.007638345039467743,
+          "do": 0.009034468621384236,
+          "mixed": 0.009535867705181573
+        },
+        "RelFactor (Damped BP)": {
+          "obs": 0.008302855825549897,
+          "do": 0.010329385146551125,
+          "mixed": 0.009570576345377857
+        },
+        "RelFactor (Learned BPNN)": {
+          "obs": 0.010053414067751705,
+          "do": 0.01262039323156356,
+          "mixed": 0.011015914152236501
+        }
+      },
+      "noisy_tv": {
+        "eps_0.1": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.0051166940991289695,
+            "noisy_obs_plus_do": 0.006977874828556287
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.0051163422198511836,
+            "noisy_obs_plus_do": 0.006970514840203611
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.005116830386392518,
+            "noisy_obs_plus_do": 0.006961938990319231
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.0020473514721789823,
+            "noisy_obs_plus_do": 0.006488941507362145
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.007491001597567626,
+            "noisy_obs_plus_do": 0.008068198351131688
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.008007780558954741,
+            "noisy_obs_plus_do": 0.00852307276764617
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.009380863662488963,
+            "noisy_obs_plus_do": 0.010460980379934542
+          }
+        },
+        "eps_0.2": {
+          "MLE-CPT (Exact)": {
+            "noisy_obs": 0.004668016929502458,
+            "noisy_obs_plus_do": 0.006762678309629827
+          },
+          "Smoothed-CPT-Unif (Exact)": {
+            "noisy_obs": 0.004668031936314367,
+            "noisy_obs_plus_do": 0.006756020296750067
+          },
+          "Smoothed-CPT-Marg (Exact)": {
+            "noisy_obs": 0.004669401135464637,
+            "noisy_obs_plus_do": 0.006748001246435609
+          },
+          "UnsharedNeural (Exact)": {
+            "noisy_obs": 0.0017726652182252422,
+            "noisy_obs_plus_do": 0.004943068740615538
+          },
+          "RelFactor (Exact)": {
+            "noisy_obs": 0.006882060475188824,
+            "noisy_obs_plus_do": 0.008070634995345593
+          },
+          "RelFactor (Damped BP)": {
+            "noisy_obs": 0.008364021597680899,
+            "noisy_obs_plus_do": 0.008943236454208607
+          },
+          "RelFactor (Learned BPNN)": {
+            "noisy_obs": 0.010532992649453335,
+            "noisy_obs_plus_do": 0.010837841150660577
+          }
+        }
+      }
+    }
+  ]
+}

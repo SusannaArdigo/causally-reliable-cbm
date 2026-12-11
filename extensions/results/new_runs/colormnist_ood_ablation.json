@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "colormnist_iid": {
+      "RelMP_exodrop05": {
+        "test_acc_pre_mean": 0.9434999999999999,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0
+      },
+      "RelMP_nogate": {
+        "test_acc_pre_mean": 0.9445600000000001,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0
+      },
+      "RelFG_nogate": {
+        "test_acc_pre_mean": 0.95214,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0
+      }
+    },
+    "colormnist_ood_fixed": {
+      "RelMP_exodrop05": {
+        "test_acc_pre_mean": 0.013000000000000001,
+        "test_do_number_acc_mean": 0.86746,
+        "test_do_number_acc_std": 0.1271176557367229
+      },
+      "RelMP_nogate": {
+        "test_acc_pre_mean": 0.014360000000000001,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0
+      },
+      "RelFG_nogate": {
+        "test_acc_pre_mean": 0.01894,
+        "test_do_number_acc_mean": 1.0,
+        "test_do_number_acc_std": 0.0
+      }
+    }
+  },
+  "records": [
+    {
+      "mode": "colormnist_iid",
+      "seed": 1,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 202,
+          "test_acc_pre": 0.9455,
+          "test_do_number_acc": 1.0
+        },
+        "RelMP_nogate": {
+          "epochs": 225,
+          "test_acc_pre": 0.949,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 190,
+          "test_acc_pre": 0.9536,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_iid",
+      "seed": 2,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 105,
+          "test_acc_pre": 0.9377,
+          "test_do_number_acc": 1.0
+        },
+        "RelMP_nogate": {
+          "epochs": 131,
+          "test_acc_pre": 0.9393,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 158,
+          "test_acc_pre": 0.9533,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_iid",
+      "seed": 3,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 143,
+          "test_acc_pre": 0.9448,
+          "test_do_number_acc": 1.0
+        },
+        "RelMP_nogate": {
+          "epochs": 162,
+          "test_acc_pre": 0.9464,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 135,
+          "test_acc_pre": 0.9519,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_iid",
+      "seed": 4,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 147,
+          "test_acc_pre": 0.9416,
+          "test_do_number_acc": 1.0
+        },
+        "RelMP_nogate": {
+          "epochs": 181,
+          "test_acc_pre": 0.943,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 114,
+          "test_acc_pre": 0.9486,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_iid",
+      "seed": 5,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 209,
+          "test_acc_pre": 0.9479,
+          "test_do_number_acc": 1.0
+        },
+        "RelMP_nogate": {
+          "epochs": 167,
+          "test_acc_pre": 0.9451,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 191,
+          "test_acc_pre": 0.9533,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 1,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 122,
+          "test_acc_pre": 0.0212,
+          "test_do_number_acc": 0.9311
+        },
+        "RelMP_nogate": {
+          "epochs": 91,
+          "test_acc_pre": 0.0221,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 153,
+          "test_acc_pre": 0.036,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 2,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 140,
+          "test_acc_pre": 0.022,
+          "test_do_number_acc": 1.0
+        },
+        "RelMP_nogate": {
+          "epochs": 137,
+          "test_acc_pre": 0.0113,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 141,
+          "test_acc_pre": 0.008,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 3,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 117,
+          "test_acc_pre": 0.0078,
+          "test_do_number_acc": 0.8343
+        },
+        "RelMP_nogate": {
+          "epochs": 146,
+          "test_acc_pre": 0.0099,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 132,
+          "test_acc_pre": 0.0184,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 4,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 109,
+          "test_acc_pre": 0.0121,
+          "test_do_number_acc": 0.9356
+        },
+        "RelMP_nogate": {
+          "epochs": 186,
+          "test_acc_pre": 0.0112,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 164,
+          "test_acc_pre": 0.0155,
+          "test_do_number_acc": 1.0
+        }
+      }
+    },
+    {
+      "mode": "colormnist_ood_fixed",
+      "seed": 5,
+      "models": {
+        "RelMP_exodrop05": {
+          "epochs": 165,
+          "test_acc_pre": 0.0019,
+          "test_do_number_acc": 0.6363
+        },
+        "RelMP_nogate": {
+          "epochs": 116,
+          "test_acc_pre": 0.0173,
+          "test_do_number_acc": 1.0
+        },
+        "RelFG_nogate": {
+          "epochs": 120,
+          "test_acc_pre": 0.0168,
+          "test_do_number_acc": 1.0
+        }
+      }
+    }
+  ]
+}

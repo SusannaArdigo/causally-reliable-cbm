@@ -1,21 +1,36 @@
 # Causally Reliable Concept Bottleneck Models
 
-[![PDF](https://img.shields.io/badge/%E2%87%A9-PDF-orange.svg?style=flat-square)](https://arxiv.org/pdf/2503.04363?)
+This repository contains our **Graph Deep Learning 2026** course project for the **Paper Reproduction Challenge**.
 
-**Authors**: [Giovanni De Felice](mailto:giovanni.de.felice@usi.ch), Arianna Casanova Flores, Francesco De Santis, Silvia Santini, Johannes Schneider, Pietro Barbiero, Alberto Termine
+**Team** · Ardigò Susanna · Perugini Andrea · Silvestri Arianna
 
----
+We reproduced and extended *Causally Reliable Concept Bottleneck Models* (C²BM) by Giovanni De Felice, Arianna Casanova Flores, Francesco De Santis, Silvia Santini, Johannes Schneider, Pietro Barbiero, and Alberto Termine. C²BM uses a causal graph to determine how correcting a predicted concept affects downstream concepts and task predictions. [Original paper](https://arxiv.org/abs/2503.04363) · [Original implementation](https://github.com/gdefe/causally-reliable-cbm)
 
-We propose Causally reliable Concept Bottleneck Models (C2BMs), a class of concept-based architectures that enforce reasoning through a bottleneck of concepts structured according to a model of the real-world causal mechanisms. We also introduce a pipeline to automatically learn this structure from observational data and unstructured background knowledge (e.g., scientific literature). 
+## What we did
 
-<p align="center">
-<img src="https://github.com/gdefe/causally-reliable-cbm/blob/main/visual_abstract.png" style="width: 18cm">
-<br>
-    
-Experimental evidence suggest that C2BM are more interpretable, causally reliable, and improve responsiveness to interventions w.r.t. standard opaque and conceptbased models, while maintaining their accuracy.
+- **Reproduction and audit.** We compared C²BM with five baselines on five Bayesian networks. We also ran experiments on reduced versions of Asia and Alarm, and on ColorMNIST, CUB, and CelebA. We compared ground-truth and released learned graphs, evaluated ColorMNIST under distribution shift and CelebA for causal fairness, and audited preprocessing issues. The standalone Bayesian-network experiments fit their autoencoders on the training split only.
+- **Relational Message Passing (RelMP).** After testing shared and untied message-passing baselines, we introduced shared edge bases and a multiplicative input gate to improve how concept corrections propagate.
+- **Relational Factor Graph (RelFG).** We used the gated mechanisms as factors on the full causal graph so diagnostic observations can inform upstream concepts, while interventions follow the direction of the causal graph. We tested this on Asia, Sachs, and Alarm and used the synthetic `ctxflip` network to evaluate context-dependent causal effects.
 
----
+## Repository contents
 
+| Path | Contents |
+| --- | --- |
+| [`reproduction/`](reproduction/) | Reproduction scripts, saved result logs, and benchmark figures. |
+| [`extensions/`](extensions/) | RelMP and factor-graph models, experiment runners, saved results, and figures. |
+| [`src/`](src/) and [`conf/`](conf/) | Model and data pipeline code, generic message-passing baselines, and Hydra experiment configurations. |
+| [`learned_graphs/`](learned_graphs/) | Learned causal graphs released with the original implementation. |
+
+The figure scripts use the saved results and require no model training.
+
+```bash
+export MPLBACKEND=Agg
+python reproduction/scripts/make_reprod_figures.py
+python extensions/experiments/make_figures.py
+python extensions/experiments/make_new_figures.py
+```
+
+## Original training pipeline
 
 (Tested with Python 3.12 on Ubuntu 22.04.3 LTS)
 
@@ -55,13 +70,45 @@ Comment out the runs you do not want to execute, e.g., less seeds or/and less da
         - set `dataset.load_graph: false`. 
         - set the `override causal_discovery: ges` in the configuration defaults. 
         - set the `override llm: gpt` and `override rag: standard` in the configuration defaults. API-keys are required. Place them in the `env.py` file. 
-   - instead, to load the same graph as we discovered in the paper (which we provide for ease of reproducibility):
-        - copy the `learned_graph/{dataset_name}/graph.pkl` file to the respective folder in `~/.cache/c2bm/{dataset_name}/`.
+   - to load a learned graph released by the paper authors:
+        - copy the `learned_graphs/{dataset_name}/graph.pkl` file to the respective folder in `~/.cache/c2bm/{dataset_name}/`.
         - set `dataset.load_true_graph: false`. 
         - set `load_graph: true`.
    - instead, to load the true graph, if available: 
         - set: `dataset.load_true_graph: true`.
         - set: `dataset.load_graph: false`.
+
+### Local Llama graph refinement with Hugging Face
+
+Using the pip virtual environment, log in interactively (the token is stored outside
+the repository):
+
+```bash
+.venv/bin/hf auth login
+.venv/bin/hf auth whoami
+```
+
+Your account must also have access to
+[meta-llama/Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct).
+Request access on its model page if downloading it returns 403. No token needs to
+be added to `env.py`; the loader uses the saved login or `HF_TOKEN`.
+
+For a short Sachs run with GES and local Llama refinement:
+
+```bash
+.venv/bin/python main.py --config-name sweep_c2bm_bn \
+  hydra.mode=RUN dataset=sachs llm=llama \
+  dataset.load_true_graph=false dataset.load_graph=false \
+  dataset.autoencoder.epochs=5 trainer.max_epochs=5 trainer.devices=1 \
+  engine.test_interv_noise=0
+```
+
+The first run downloads Llama weights and the RAG sentence embedding model.
+Sachs uses the bundled background documents. Llama inference selects CUDA, Apple
+MPS, or CPU according to availability. Generation settings are under
+`llm.generation_kwargs`; model loading settings are under `llm.llm_model_kwargs`.
+The default Llama configuration does not use 4-bit quantization. Changing from GPT
+to Llama is a different experimental setting from the paper's GPT-based results.
 
 6) (optional) to enable logging with wandb, set `trainer.logger: wandb` and insert you wandb entity in env.py:
 
@@ -69,17 +116,15 @@ Comment out the runs you do not want to execute, e.g., less seeds or/and less da
 
 8) Visualization of results:
 Results will be printed in the terminal. 
-The results are saved in the `output` folder, organized by the date and time the sweep started.
+The results are saved in the `outputs/` folder, organized by the date and time the sweep started.
 To display the results and the intervention plots:
-    - insert the output run paths in the `make_plot.py` script, following the many (commented out) examples already present in the script.
-    - execute `python make_plot.py`
+    - set the run paths in `root_result_dir` in `make_plots.py`.
+    - execute `python make_plots.py`
     - accuracies will be printed in the terminal and the plots will be saved in the `plots` folder.
 
 
 
-## Bibtex reference
-
-If you find this code useful please consider citing our paper:
+## Citation for the original C²BM paper
 
 ```
 @article{de2025causally,

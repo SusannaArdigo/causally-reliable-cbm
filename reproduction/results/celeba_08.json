@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "intervention_prob": 0.8,
+    "batch_size": 512,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "summary": {
+    "BlackBox": {
+      "n_seeds": 3,
+      "params": 37122,
+      "acc_pre_mean": 0.7701800086831647,
+      "acc_pre_std": 0.0012273035317111201,
+      "acc_all_mean": 0.7701800086831647,
+      "acc_all_std": 0.0012273035317111201,
+      "concept_acc_mean": NaN,
+      "sens_edge_mean": 0.0,
+      "sens_task_mean": 0.0
+    },
+    "CBM-Linear": {
+      "n_seeds": 3,
+      "params": 38200,
+      "acc_pre_mean": 0.7171626089570183,
+      "acc_pre_std": 0.0017387189822322458,
+      "acc_all_mean": 0.7697959456300304,
+      "acc_all_std": 2.3615094719486496e-05,
+      "concept_acc_mean": 0.8124993042335994,
+      "sens_edge_mean": 0.0,
+      "sens_task_mean": 0.0
+    },
+    "CBM-MLP": {
+      "n_seeds": 3,
+      "params": 38353,
+      "acc_pre_mean": 0.7245099021474134,
+      "acc_pre_std": 0.0026822631274338654,
+      "acc_all_mean": 0.7701633102895502,
+      "acc_all_std": 0.0003088074342735561,
+      "concept_acc_mean": 0.8127071064652469,
+      "sens_edge_mean": 0.0,
+      "sens_task_mean": 0.0
+    },
+    "CEM": {
+      "n_seeds": 3,
+      "params": 38378,
+      "acc_pre_mean": 0.7683097885983369,
+      "acc_pre_std": 0.002707921401009828,
+      "acc_all_mean": 0.8087699963263534,
+      "acc_all_std": 0.001297541474138324,
+      "concept_acc_mean": 0.813530893883564,
+      "sens_edge_mean": 0.0,
+      "sens_task_mean": 0.0
+    },
+    "C2BM": {
+      "n_seeds": 3,
+      "params": 45288,
+      "acc_pre_mean": 0.7630163978225294,
+      "acc_pre_std": 0.00013148328280420033,
+      "acc_all_mean": 0.8067661890926093,
+      "acc_all_std": 0.0011920360884062609,
+      "concept_acc_mean": 0.8119352696048417,
+      "sens_edge_mean": 0.11110852635155122,
+      "sens_task_mean": 0.13963474805156392
+    },
+    "MP_shared": {
+      "n_seeds": 3,
+      "params": 44158,
+      "acc_pre_mean": 0.766189092609291,
+      "acc_pre_std": 0.0032067003118008883,
+      "acc_all_mean": 0.8076846007414087,
+      "acc_all_std": 0.001065823290734608,
+      "concept_acc_mean": 0.8126087714806282,
+      "sens_edge_mean": 0.09675480153411627,
+      "sens_task_mean": 0.13034481313079596
+    },
+    "MP_untied": {
+      "n_seeds": 3,
+      "params": 50944,
+      "acc_pre_mean": 0.7664228701198944,
+      "acc_pre_std": 0.0017258417897611244,
+      "acc_all_mean": 0.809538122432622,
+      "acc_all_std": 0.0008302309651441539,
+      "concept_acc_mean": 0.8128202844664122,
+      "sens_edge_mean": 0.09929763359948991,
+      "sens_task_mean": 0.1302732028067112
+    },
+    "RelMP": {
+      "n_seeds": 3,
+      "params": 45732,
+      "acc_pre_mean": 0.768092709481348,
+      "acc_pre_std": 0.0017717617279098367,
+      "acc_all_mean": 0.8079183782520122,
+      "acc_all_std": 0.000952540540156431,
+      "concept_acc_mean": 0.8141784204803942,
+      "sens_edge_mean": 0.11086243023475012,
+      "sens_task_mean": 0.13557340577244759
+    },
+    "RelFG_do": {
+      "n_seeds": 3,
+      "params": 45732,
+      "acc_pre_mean": 0.7668737267474869,
+      "acc_pre_std": 0.0018151391967005511,
+      "acc_all_mean": 0.8067995858798384,
+      "acc_all_std": 0.0012448985619086972,
+      "concept_acc_mean": 0.8141153376600726,
+      "sens_edge_mean": 0.10740362563480933,
+      "sens_task_mean": 0.1388833962380886
+    }
+  },
+  "records": [
+    {
+      "seed": 1,
+      "models": {
+        "BlackBox": {
+          "params": 37122,
+          "epochs": 120,
+          "acc_pre": 0.7686604548642421,
+          "acc_all": 0.7686604548642421,
+          "gain": 0.0,
+          "concept_acc": NaN,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 20.5
+        },
+        "CBM-Linear": {
+          "params": 38200,
+          "epochs": 56,
+          "acc_pre": 0.7150085161807435,
+          "acc_all": 0.7698126440236449,
+          "gain": 0.05480412784290145,
+          "concept_acc": 0.8113359828117869,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 47.8
+        },
+        "CBM-MLP": {
+          "params": 38353,
+          "epochs": 87,
+          "acc_pre": 0.7282336439234546,
+          "acc_all": 0.7705139765554554,
+          "gain": 0.04228033263200082,
+          "concept_acc": 0.8137127208362557,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 77.8
+        },
+        "CEM": {
+          "params": 38378,
+          "epochs": 86,
+          "acc_pre": 0.7680092175132752,
+          "acc_all": 0.8070834585712855,
+          "gain": 0.03907424105801027,
+          "concept_acc": 0.8139353660844494,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 117.6
+        },
+        "C2BM": {
+          "params": 45288,
+          "epochs": 48,
+          "acc_pre": 0.7629496042480713,
+          "acc_all": 0.8069331730287547,
+          "gain": 0.043983568780683324,
+          "concept_acc": 0.8104899308686505,
+          "sens_edge": 0.11016892224550247,
+          "sens_task": 0.14221321269869805,
+          "elapsed_s": 93.0
+        },
+        "MP_shared": {
+          "params": 44158,
+          "epochs": 61,
+          "acc_pre": 0.7704137861937682,
+          "acc_all": 0.8085362188157499,
+          "gain": 0.03812243262198167,
+          "concept_acc": 0.8133620545703504,
+          "sens_edge": 0.09906396748498082,
+          "sens_task": 0.13808148447424173,
+          "elapsed_s": 129.7
+        },
+        "MP_untied": {
+          "params": 50944,
+          "epochs": 87,
+          "acc_pre": 0.7666566476304979,
+          "acc_all": 0.8106402164111812,
+          "gain": 0.043983568780683324,
+          "concept_acc": 0.8135513030313151,
+          "sens_edge": 0.10190694488584995,
+          "sens_task": 0.136991249024868,
+          "elapsed_s": 260.0
+        },
+        "RelMP": {
+          "params": 45732,
+          "epochs": 120,
+          "acc_pre": 0.7688107404067729,
+          "acc_all": 0.8087365995391244,
+          "gain": 0.03992585913235147,
+          "concept_acc": 0.8148482116020439,
+          "sens_edge": 0.10647403389215469,
+          "sens_task": 0.12077095359563828,
+          "elapsed_s": 344.5
+        },
+        "RelFG_do": {
+          "params": 45732,
+          "epochs": 48,
+          "acc_pre": 0.764502554854223,
+          "acc_all": 0.8050796513375413,
+          "gain": 0.04057709648331831,
+          "concept_acc": 0.81301695443565,
+          "sens_edge": 0.10644486252218485,
+          "sens_task": 0.13998478427529334,
+          "elapsed_s": 181.9
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "models": {
+        "BlackBox": {
+          "params": 37122,
+          "epochs": 150,
+          "acc_pre": 0.7716661657148582,
+          "acc_all": 0.7716661657148582,
+          "gain": 0.0,
+          "concept_acc": NaN,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 25.3
+        },
+        "CBM-Linear": {
+          "params": 38200,
+          "epochs": 84,
+          "acc_pre": 0.717212704137862,
+          "acc_all": 0.7697625488428014,
+          "gain": 0.0525498447049394,
+          "concept_acc": 0.8130336528292645,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 71.7
+        },
+        "CBM-MLP": {
+          "params": 38353,
+          "epochs": 41,
+          "acc_pre": 0.7220218414988478,
+          "acc_all": 0.7702134054703937,
+          "gain": 0.04819156397154589,
+          "concept_acc": 0.8127943091874562,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 36.1
+        },
+        "CEM": {
+          "params": 38378,
+          "epochs": 94,
+          "acc_pre": 0.7651537922051899,
+          "acc_all": 0.8089870754433424,
+          "gain": 0.0438332832381525,
+          "concept_acc": 0.8126495897761302,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 126.6
+        },
+        "C2BM": {
+          "params": 45288,
+          "epochs": 54,
+          "acc_pre": 0.7632000801522894,
+          "acc_all": 0.808135457369001,
+          "gain": 0.0449353772167117,
+          "concept_acc": 0.8123156219038395,
+          "sens_edge": 0.11615121833980084,
+          "sens_task": 0.14868215322494507,
+          "elapsed_s": 102.9
+        },
+        "MP_shared": {
+          "params": 44158,
+          "epochs": 54,
+          "acc_pre": 0.765504458471095,
+          "acc_all": 0.8083358380923755,
+          "gain": 0.042831379621280474,
+          "concept_acc": 0.8132229012902292,
+          "sens_edge": 0.10117710113525391,
+          "sens_task": 0.12295767143368722,
+          "elapsed_s": 115.5
+        },
+        "MP_untied": {
+          "params": 50944,
+          "epochs": 84,
+          "acc_pre": 0.768409978960024,
+          "acc_all": 0.8093377417092475,
+          "gain": 0.040927762749223495,
+          "concept_acc": 0.811831368489018,
+          "sens_edge": 0.09737272463738918,
+          "sens_task": 0.12545851841568947,
+          "elapsed_s": 252.9
+        },
+        "RelMP": {
+          "params": 45732,
+          "epochs": 54,
+          "acc_pre": 0.7656547440136259,
+          "acc_all": 0.8084360284540627,
+          "gain": 0.04278128444043683,
+          "concept_acc": 0.8127998753186609,
+          "sens_edge": 0.11371028020977975,
+          "sens_task": 0.15160564556717873,
+          "elapsed_s": 157.6
+        },
+        "RelFG_do": {
+          "params": 45732,
+          "epochs": 86,
+          "acc_pre": 0.7689109307684601,
+          "acc_all": 0.8073339344755035,
+          "gain": 0.038423003707043435,
+          "concept_acc": 0.8157276603324094,
+          "sens_edge": 0.1066782121360302,
+          "sens_task": 0.14029630720615388,
+          "elapsed_s": 328.6
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "models": {
+        "BlackBox": {
+          "params": 37122,
+          "epochs": 140,
+          "acc_pre": 0.7702134054703937,
+          "acc_all": 0.7702134054703937,
+          "gain": 0.0,
+          "concept_acc": NaN,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 23.9
+        },
+        "CBM-Linear": {
+          "params": 38200,
+          "epochs": 65,
+          "acc_pre": 0.7192666065524497,
+          "acc_all": 0.7698126440236449,
+          "gain": 0.05054603747119524,
+          "concept_acc": 0.8131282770597468,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 56.4
+        },
+        "CBM-MLP": {
+          "params": 38353,
+          "epochs": 53,
+          "acc_pre": 0.7232742210199379,
+          "acc_all": 0.7697625488428014,
+          "gain": 0.046488327822863496,
+          "concept_acc": 0.8116142893720291,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 47.8
+        },
+        "CEM": {
+          "params": 38378,
+          "epochs": 93,
+          "acc_pre": 0.7717663560765454,
+          "acc_all": 0.8102394549644324,
+          "gain": 0.03847309888788697,
+          "concept_acc": 0.8140077257901123,
+          "sens_edge": 0.0,
+          "sens_task": 0.0,
+          "elapsed_s": 128.8
+        },
+        "C2BM": {
+          "params": 45288,
+          "epochs": 59,
+          "acc_pre": 0.7628995090672277,
+          "acc_all": 0.8052299368800722,
+          "gain": 0.04233042781284446,
+          "concept_acc": 0.8130002560420354,
+          "sens_edge": 0.10700543846935034,
+          "sens_task": 0.1280088782310486,
+          "elapsed_s": 114.0
+        },
+        "MP_shared": {
+          "params": 44158,
+          "epochs": 43,
+          "acc_pre": 0.7626490331630097,
+          "acc_all": 0.8061817453161005,
+          "gain": 0.04353271215309085,
+          "concept_acc": 0.8112413585813045,
+          "sens_edge": 0.09002333598211408,
+          "sens_task": 0.12999528348445893,
+          "elapsed_s": 93.9
+        },
+        "MP_untied": {
+          "params": 50944,
+          "epochs": 73,
+          "acc_pre": 0.7642019837691614,
+          "acc_all": 0.8086364091774372,
+          "gain": 0.0444344254082758,
+          "concept_acc": 0.8130781818789032,
+          "sens_edge": 0.09861323127523064,
+          "sens_task": 0.1283698409795761,
+          "elapsed_s": 221.0
+        },
+        "RelMP": {
+          "params": 45732,
+          "epochs": 80,
+          "acc_pre": 0.7698126440236449,
+          "acc_all": 0.8065825067628494,
+          "gain": 0.03676986273920446,
+          "concept_acc": 0.8148871745204778,
+          "sens_edge": 0.11240297660231591,
+          "sens_task": 0.13434361815452575,
+          "elapsed_s": 232.2
+        },
+        "RelFG_do": {
+          "params": 45732,
+          "epochs": 73,
+          "acc_pre": 0.7672076946197776,
+          "acc_all": 0.8079851718264703,
+          "gain": 0.04077747720669278,
+          "concept_acc": 0.8136013982121586,
+          "sens_edge": 0.10908780224621296,
+          "sens_task": 0.1363690972328186,
+          "elapsed_s": 280.8
+        }
+      }
+    }
+  ]
+}

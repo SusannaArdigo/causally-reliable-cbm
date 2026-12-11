@@ -1,0 +1,344 @@
+{
+  "per_seed": [
+    {
+      "seed": 1,
+      "inference": {
+        "Exact VE": {
+          "ms_per_query": 0.7888930500080783,
+          "tv_to_ve": {
+            "obs_dropped": 0.0,
+            "do_dropped": 0.0,
+            "do_ancestor": 0.0,
+            "mixed": 0.0
+          }
+        },
+        "Damped BP (T=5)": {
+          "ms_per_query": 0.5652465333292235,
+          "tv_to_ve": {
+            "obs_dropped": 0.17495659210163608,
+            "do_dropped": 0.17042035163871574,
+            "do_ancestor": 0.08487002593169221,
+            "mixed": 0.09808600639739871
+          }
+        },
+        "Learned BPNN (T=5)": {
+          "ms_per_query": 0.5522741555776318,
+          "tv_to_ve": {
+            "obs_dropped": 0.06288868365590444,
+            "do_dropped": 0.06694087387553971,
+            "do_ancestor": 0.032731164360287696,
+            "mixed": 0.03129750612224422
+          }
+        },
+        "Damped BP (T=10)": {
+          "ms_per_query": 1.0373125444554414,
+          "tv_to_ve": {
+            "obs_dropped": 0.03450376647534802,
+            "do_dropped": 0.03970062436095993,
+            "do_ancestor": 0.016618145822553148,
+            "mixed": 0.01721891382875553
+          }
+        },
+        "Learned BPNN (T=10)": {
+          "ms_per_query": 1.0435955721833226,
+          "tv_to_ve": {
+            "obs_dropped": 0.006010113778675754,
+            "do_dropped": 0.0012933092670428575,
+            "do_ancestor": 0.009763490006266563,
+            "mixed": 0.009507320358004176
+          }
+        },
+        "Damped BP (T=20)": {
+          "ms_per_query": 2.1203788444432172,
+          "tv_to_ve": {
+            "obs_dropped": 0.0034583933021435143,
+            "do_dropped": 0.0007584195168644665,
+            "do_ancestor": 0.0020619019858433914,
+            "mixed": 0.002320421950893343
+          }
+        },
+        "Learned BPNN (T=20)": {
+          "ms_per_query": 2.2874274333136984,
+          "tv_to_ve": {
+            "obs_dropped": 0.009526249758871744,
+            "do_dropped": 0.00700303811399021,
+            "do_ancestor": 0.009113144549144206,
+            "mixed": 0.008798900703829653
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "inference": {
+        "Exact VE": {
+          "ms_per_query": 0.7643020888887501,
+          "tv_to_ve": {
+            "obs_dropped": 0.0,
+            "do_dropped": 0.0,
+            "do_ancestor": 0.0,
+            "mixed": 0.0
+          }
+        },
+        "Damped BP (T=5)": {
+          "ms_per_query": 0.5808758333538814,
+          "tv_to_ve": {
+            "obs_dropped": 0.16845083596845647,
+            "do_dropped": 0.16790796523509577,
+            "do_ancestor": 0.10720998027664445,
+            "mixed": 0.10482899046118338
+          }
+        },
+        "Learned BPNN (T=5)": {
+          "ms_per_query": 0.5826347277939526,
+          "tv_to_ve": {
+            "obs_dropped": 0.07121125630970321,
+            "do_dropped": 0.07643186132329853,
+            "do_ancestor": 0.04229510823441801,
+            "mixed": 0.043107620559942654
+          }
+        },
+        "Damped BP (T=10)": {
+          "ms_per_query": 1.061469072212478,
+          "tv_to_ve": {
+            "obs_dropped": 0.03287004097799488,
+            "do_dropped": 0.039037114930333176,
+            "do_ancestor": 0.021699581825066355,
+            "mixed": 0.019945354642275957
+          }
+        },
+        "Learned BPNN (T=10)": {
+          "ms_per_query": 1.06352597225244,
+          "tv_to_ve": {
+            "obs_dropped": 0.011854008614470639,
+            "do_dropped": 0.005953557841163367,
+            "do_ancestor": 0.008556229403781156,
+            "mixed": 0.010143969011897468
+          }
+        },
+        "Damped BP (T=20)": {
+          "ms_per_query": 2.1970201166873773,
+          "tv_to_ve": {
+            "obs_dropped": 0.004713692507881006,
+            "do_dropped": 0.0023412015380632387,
+            "do_ancestor": 0.002196489105130593,
+            "mixed": 0.002900248271836373
+          }
+        },
+        "Learned BPNN (T=20)": {
+          "ms_per_query": 2.1914359166759017,
+          "tv_to_ve": {
+            "obs_dropped": 0.010146270277017772,
+            "do_dropped": 0.007837161733310831,
+            "do_ancestor": 0.007249963175768282,
+            "mixed": 0.007776922361693648
+          }
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "inference": {
+        "Exact VE": {
+          "ms_per_query": 0.7673788111181542,
+          "tv_to_ve": {
+            "obs_dropped": 0.0,
+            "do_dropped": 0.0,
+            "do_ancestor": 0.0,
+            "mixed": 0.0
+          }
+        },
+        "Damped BP (T=5)": {
+          "ms_per_query": 0.5922033666542524,
+          "tv_to_ve": {
+            "obs_dropped": 0.16340379866383956,
+            "do_dropped": 0.1600669588358476,
+            "do_ancestor": 0.10143943979357131,
+            "mixed": 0.11667741706463054
+          }
+        },
+        "Learned BPNN (T=5)": {
+          "ms_per_query": 0.5820734944184854,
+          "tv_to_ve": {
+            "obs_dropped": 0.07524090903234067,
+            "do_dropped": 0.08006666111064692,
+            "do_ancestor": 0.04213395425527567,
+            "mixed": 0.049481977565599404
+          }
+        },
+        "Damped BP (T=10)": {
+          "ms_per_query": 1.0620025833405735,
+          "tv_to_ve": {
+            "obs_dropped": 0.036402724175136895,
+            "do_dropped": 0.04086768932255844,
+            "do_ancestor": 0.022085014725574142,
+            "mixed": 0.02320836051795158
+          }
+        },
+        "Learned BPNN (T=10)": {
+          "ms_per_query": 1.083145227797407,
+          "tv_to_ve": {
+            "obs_dropped": 0.010420670044640751,
+            "do_dropped": 0.008315448285269126,
+            "do_ancestor": 0.010132674264710834,
+            "mixed": 0.012389079534194092
+          }
+        },
+        "Damped BP (T=20)": {
+          "ms_per_query": 2.083807833332685,
+          "tv_to_ve": {
+            "obs_dropped": 0.004916584615299979,
+            "do_dropped": 0.00372102658062694,
+            "do_ancestor": 0.0028879129246493283,
+            "mixed": 0.004355684531973495
+          }
+        },
+        "Learned BPNN (T=20)": {
+          "ms_per_query": 2.0878457666791896,
+          "tv_to_ve": {
+            "obs_dropped": 0.00546681624541042,
+            "do_dropped": 0.0035749363391645995,
+            "do_ancestor": 0.0063566913295343705,
+            "mixed": 0.008883509554780436
+          }
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "inference": {
+        "Exact VE": {
+          "ms_per_query": 0.7934422333669823,
+          "tv_to_ve": {
+            "obs_dropped": 0.0,
+            "do_dropped": 0.0,
+            "do_ancestor": 0.0,
+            "mixed": 0.0
+          }
+        },
+        "Damped BP (T=5)": {
+          "ms_per_query": 0.5480552666995209,
+          "tv_to_ve": {
+            "obs_dropped": 0.15234795826628572,
+            "do_dropped": 0.16029391042009672,
+            "do_ancestor": 0.07870880681989802,
+            "mixed": 0.07996476890882309
+          }
+        },
+        "Learned BPNN (T=5)": {
+          "ms_per_query": 0.5446290499902615,
+          "tv_to_ve": {
+            "obs_dropped": 0.05366311774907513,
+            "do_dropped": 0.06551814329242385,
+            "do_ancestor": 0.025708484137910922,
+            "mixed": 0.025464350824984737
+          }
+        },
+        "Damped BP (T=10)": {
+          "ms_per_query": 1.0325594833072198,
+          "tv_to_ve": {
+            "obs_dropped": 0.032887687623189873,
+            "do_dropped": 0.04030486346896167,
+            "do_ancestor": 0.015764871044608834,
+            "mixed": 0.01552165070889374
+          }
+        },
+        "Learned BPNN (T=10)": {
+          "ms_per_query": 1.038250661117167,
+          "tv_to_ve": {
+            "obs_dropped": 0.023962662888689455,
+            "do_dropped": 0.023947273707545555,
+            "do_ancestor": 0.01371495137864964,
+            "mixed": 0.013556440801487863
+          }
+        },
+        "Damped BP (T=20)": {
+          "ms_per_query": 2.10838722778135,
+          "tv_to_ve": {
+            "obs_dropped": 0.008042915210866678,
+            "do_dropped": 0.005722827232039727,
+            "do_ancestor": 0.003318096713858051,
+            "mixed": 0.0023358070949936575
+          }
+        },
+        "Learned BPNN (T=20)": {
+          "ms_per_query": 2.092467094432019,
+          "tv_to_ve": {
+            "obs_dropped": 0.01477979345179619,
+            "do_dropped": 0.014104583029106343,
+            "do_ancestor": 0.011454690195694468,
+            "mixed": 0.010301913620810135
+          }
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "inference": {
+        "Exact VE": {
+          "ms_per_query": 0.7920573722205719,
+          "tv_to_ve": {
+            "obs_dropped": 0.0,
+            "do_dropped": 0.0,
+            "do_ancestor": 0.0,
+            "mixed": 0.0
+          }
+        },
+        "Damped BP (T=5)": {
+          "ms_per_query": 0.5858348277494466,
+          "tv_to_ve": {
+            "obs_dropped": 0.1622644116914006,
+            "do_dropped": 0.16847574149930675,
+            "do_ancestor": 0.10290732814259732,
+            "mixed": 0.09006668206570001
+          }
+        },
+        "Learned BPNN (T=5)": {
+          "ms_per_query": 0.5853061055353869,
+          "tv_to_ve": {
+            "obs_dropped": 0.06947415076245314,
+            "do_dropped": 0.08347197508180339,
+            "do_ancestor": 0.04520677310707473,
+            "mixed": 0.034106475811271124
+          }
+        },
+        "Damped BP (T=10)": {
+          "ms_per_query": 1.0684074000083557,
+          "tv_to_ve": {
+            "obs_dropped": 0.033148655664607285,
+            "do_dropped": 0.04253939474984204,
+            "do_ancestor": 0.02318838119716791,
+            "mixed": 0.01680646869642819
+          }
+        },
+        "Learned BPNN (T=10)": {
+          "ms_per_query": 1.0547821722058062,
+          "tv_to_ve": {
+            "obs_dropped": 0.012477704891332679,
+            "do_dropped": 0.00852706355355256,
+            "do_ancestor": 0.011721446163204889,
+            "mixed": 0.012336891384169641
+          }
+        },
+        "Damped BP (T=20)": {
+          "ms_per_query": 2.0926644722041803,
+          "tv_to_ve": {
+            "obs_dropped": 0.0035613990086991914,
+            "do_dropped": 0.00344953944647506,
+            "do_ancestor": 0.0031420387719530768,
+            "mixed": 0.0017268105919696535
+          }
+        },
+        "Learned BPNN (T=20)": {
+          "ms_per_query": 2.0403753166950387,
+          "tv_to_ve": {
+            "obs_dropped": 0.019884171280596843,
+            "do_dropped": 0.02207310360807054,
+            "do_ancestor": 0.01684857681480838,
+            "mixed": 0.017366036447444465
+          }
+        }
+      }
+    }
+  ]
+}

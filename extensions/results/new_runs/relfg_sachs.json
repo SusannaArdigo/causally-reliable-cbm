@@ -1,0 +1,311 @@
+{
+  "dataset": "sachs",
+  "roots": [
+    "PKC",
+    "Plcg"
+  ],
+  "non_ancestors": [
+    "Jnk",
+    "P38",
+    "Plcg",
+    "PIP3",
+    "PIP2"
+  ],
+  "summary": {
+    "RelFG_BP_lg005": {
+      "acc_base": {
+        "mean": 0.613,
+        "std": 0.011458621208504998
+      },
+      "acc_obs_nonanc": {
+        "mean": 0.6355999999999999,
+        "std": 0.012897286536322288
+      },
+      "obs_gain": {
+        "mean": 0.022599999999999974,
+        "std": 0.0025961509971494465
+      },
+      "spurious_do_nonanc_tv": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "tv_obs_jp11_exact": {
+        "mean": 0.03299942397852213,
+        "std": 0.005721647790809719
+      }
+    },
+    "RelFG_BP_lg0": {
+      "acc_base": {
+        "mean": 0.613,
+        "std": 0.011458621208504998
+      },
+      "acc_obs_nonanc": {
+        "mean": 0.6352,
+        "std": 0.014197182819137032
+      },
+      "obs_gain": {
+        "mean": 0.022199999999999952,
+        "std": 0.0039572717874818576
+      },
+      "spurious_do_nonanc_tv": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "tv_obs_jp11_exact": {
+        "mean": 0.03392937534684567,
+        "std": 0.011085125139996717
+      }
+    },
+    "FG_nogate_BP": {
+      "acc_base": {
+        "mean": 0.613,
+        "std": 0.011458621208504998
+      },
+      "acc_obs_nonanc": {
+        "mean": 0.6351,
+        "std": 0.01460958589419971
+      },
+      "obs_gain": {
+        "mean": 0.022099999999999963,
+        "std": 0.003337663853655677
+      },
+      "spurious_do_nonanc_tv": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "tv_obs_jp11_exact": {
+        "mean": 0.030035568788596496,
+        "std": 0.007987724718365901
+      }
+    },
+    "RelFG_forward": {
+      "acc_base": {
+        "mean": 0.6128,
+        "std": 0.011342839150759414
+      },
+      "acc_obs_nonanc": {
+        "mean": 0.6128,
+        "std": 0.011342839150759414
+      },
+      "obs_gain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "spurious_do_nonanc_tv": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "tv_obs_jp11_exact": {
+        "mean": 0.04676867107364463,
+        "std": 0.012506007164589604
+      }
+    }
+  },
+  "records": [
+    {
+      "seed": 1,
+      "models": {
+        "RelFG_BP_lg005": {
+          "acc_base": 0.6165,
+          "acc_obs_nonanc": 0.6375,
+          "obs_gain": 0.020999999999999908,
+          "acc_do_nonanc": 0.6165,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.0316696157995333,
+          "elapsed_s": 83.4
+        },
+        "RelFG_BP_lg0": {
+          "acc_base": 0.6165,
+          "acc_obs_nonanc": 0.6375,
+          "obs_gain": 0.020999999999999908,
+          "acc_do_nonanc": 0.6165,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.041462394861089845,
+          "elapsed_s": 81.4
+        },
+        "FG_nogate_BP": {
+          "acc_base": 0.6165,
+          "acc_obs_nonanc": 0.6385,
+          "obs_gain": 0.02199999999999991,
+          "acc_do_nonanc": 0.6165,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.027381780588970905,
+          "elapsed_s": 81.9
+        },
+        "RelFG_forward": {
+          "acc_base": 0.6165,
+          "acc_obs_nonanc": 0.6165,
+          "obs_gain": 0.0,
+          "acc_do_nonanc": 0.6165,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.02727289496065977,
+          "elapsed_s": 13.2
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "models": {
+        "RelFG_BP_lg005": {
+          "acc_base": 0.591,
+          "acc_obs_nonanc": 0.611,
+          "obs_gain": 0.020000000000000018,
+          "acc_do_nonanc": 0.591,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.041392118248195116,
+          "elapsed_s": 83.4
+        },
+        "RelFG_BP_lg0": {
+          "acc_base": 0.591,
+          "acc_obs_nonanc": 0.608,
+          "obs_gain": 0.017000000000000015,
+          "acc_do_nonanc": 0.591,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.01744742433071928,
+          "elapsed_s": 71.6
+        },
+        "FG_nogate_BP": {
+          "acc_base": 0.591,
+          "acc_obs_nonanc": 0.6075,
+          "obs_gain": 0.01650000000000007,
+          "acc_do_nonanc": 0.591,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.04580690743193096,
+          "elapsed_s": 80.9
+        },
+        "RelFG_forward": {
+          "acc_base": 0.591,
+          "acc_obs_nonanc": 0.591,
+          "obs_gain": 0.0,
+          "acc_do_nonanc": 0.591,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.0600615786671789,
+          "elapsed_s": 12.6
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "models": {
+        "RelFG_BP_lg005": {
+          "acc_base": 0.614,
+          "acc_obs_nonanc": 0.64,
+          "obs_gain": 0.026000000000000023,
+          "acc_do_nonanc": 0.614,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.025547601994817346,
+          "elapsed_s": 75.4
+        },
+        "RelFG_BP_lg0": {
+          "acc_base": 0.614,
+          "acc_obs_nonanc": 0.6415,
+          "obs_gain": 0.02749999999999997,
+          "acc_do_nonanc": 0.614,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.02576156908620385,
+          "elapsed_s": 74.6
+        },
+        "FG_nogate_BP": {
+          "acc_base": 0.614,
+          "acc_obs_nonanc": 0.6365,
+          "obs_gain": 0.022499999999999964,
+          "acc_do_nonanc": 0.614,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.027305453459206163,
+          "elapsed_s": 74.0
+        },
+        "RelFG_forward": {
+          "acc_base": 0.614,
+          "acc_obs_nonanc": 0.614,
+          "obs_gain": 0.0,
+          "acc_do_nonanc": 0.614,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.04131741753420202,
+          "elapsed_s": 12.0
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "models": {
+        "RelFG_BP_lg005": {
+          "acc_base": 0.6235,
+          "acc_obs_nonanc": 0.649,
+          "obs_gain": 0.025499999999999967,
+          "acc_do_nonanc": 0.6235,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.02895860717238501,
+          "elapsed_s": 73.4
+        },
+        "RelFG_BP_lg0": {
+          "acc_base": 0.6235,
+          "acc_obs_nonanc": 0.6495,
+          "obs_gain": 0.025999999999999912,
+          "acc_do_nonanc": 0.6235,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.04852075714124136,
+          "elapsed_s": 82.2
+        },
+        "FG_nogate_BP": {
+          "acc_base": 0.6235,
+          "acc_obs_nonanc": 0.6505,
+          "obs_gain": 0.026999999999999913,
+          "acc_do_nonanc": 0.6235,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.023883184805640383,
+          "elapsed_s": 77.0
+        },
+        "RelFG_forward": {
+          "acc_base": 0.6235,
+          "acc_obs_nonanc": 0.6235,
+          "obs_gain": 0.0,
+          "acc_do_nonanc": 0.6235,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.04460858768744167,
+          "elapsed_s": 12.5
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "models": {
+        "RelFG_BP_lg005": {
+          "acc_base": 0.62,
+          "acc_obs_nonanc": 0.6405,
+          "obs_gain": 0.020499999999999963,
+          "acc_do_nonanc": 0.62,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.037429176677679865,
+          "elapsed_s": 73.5
+        },
+        "RelFG_BP_lg0": {
+          "acc_base": 0.62,
+          "acc_obs_nonanc": 0.6395,
+          "obs_gain": 0.019499999999999962,
+          "acc_do_nonanc": 0.62,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.036454731314974,
+          "elapsed_s": 72.3
+        },
+        "FG_nogate_BP": {
+          "acc_base": 0.62,
+          "acc_obs_nonanc": 0.6425,
+          "obs_gain": 0.022499999999999964,
+          "acc_do_nonanc": 0.62,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.02580051765723407,
+          "elapsed_s": 81.8
+        },
+        "RelFG_forward": {
+          "acc_base": 0.619,
+          "acc_obs_nonanc": 0.619,
+          "obs_gain": 0.0,
+          "acc_do_nonanc": 0.619,
+          "spurious_do_nonanc_tv": 0.0,
+          "tv_obs_jp11_exact": 0.0605828765187408,
+          "elapsed_s": 13.9
+        }
+      }
+    }
+  ]
+}

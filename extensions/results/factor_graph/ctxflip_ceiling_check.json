@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 1,
+    "C_acc_exact_bayes": 0.7385,
+    "C_acc_logreg": 0.7315,
+    "C_acc_mlp": 0.693,
+    "B_acc_after_doA_exact_bayes_given_x": 0.684,
+    "B_effect_C0_exact_bayes_given_x": -0.23880479210224678,
+    "B_effect_C1_exact_bayes_given_x": 0.25236054546654046
+  },
+  {
+    "seed": 2,
+    "C_acc_exact_bayes": 0.7995,
+    "C_acc_logreg": 0.793,
+    "C_acc_mlp": 0.7375,
+    "B_acc_after_doA_exact_bayes_given_x": 0.745,
+    "B_effect_C0_exact_bayes_given_x": -0.3557233861326167,
+    "B_effect_C1_exact_bayes_given_x": 0.3421014315510856
+  },
+  {
+    "seed": 3,
+    "C_acc_exact_bayes": 0.7575,
+    "C_acc_logreg": 0.756,
+    "C_acc_mlp": 0.691,
+    "B_acc_after_doA_exact_bayes_given_x": 0.7,
+    "B_effect_C0_exact_bayes_given_x": -0.28779188876559275,
+    "B_effect_C1_exact_bayes_given_x": 0.2708612313594392
+  },
+  {
+    "seed": 4,
+    "C_acc_exact_bayes": 0.7555,
+    "C_acc_logreg": 0.7465,
+    "C_acc_mlp": 0.688,
+    "B_acc_after_doA_exact_bayes_given_x": 0.7085,
+    "B_effect_C0_exact_bayes_given_x": -0.27374085515444074,
+    "B_effect_C1_exact_bayes_given_x": 0.2410370027764748
+  },
+  {
+    "seed": 5,
+    "C_acc_exact_bayes": 0.8115,
+    "C_acc_logreg": 0.811,
+    "C_acc_mlp": 0.746,
+    "B_acc_after_doA_exact_bayes_given_x": 0.761,
+    "B_effect_C0_exact_bayes_given_x": -0.38453173305037874,
+    "B_effect_C1_exact_bayes_given_x": 0.3642847010382687
+  }
+]

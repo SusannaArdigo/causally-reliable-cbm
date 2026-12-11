@@ -1,0 +1,994 @@
+{
+  "records": [
+    {
+      "N": 500,
+      "seed": 1,
+      "n_rare_qs": 18,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.472,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.04800000000000004,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.72,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.448,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.064,
+          "tv_base_to_oracle": 0.04895124198397805,
+          "tv_obs_icu_to_oracle": 0.04504329966837759,
+          "acc_mixed": 0.69,
+          "tv_mixed_to_oracle": 0.046367303424052035,
+          "tv_rare_do_to_oracle": 0.10781524490889206,
+          "spurious_do_icu_shift": 1.6653345369377347e-17
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.04478879051212678,
+          "tv_obs_icu_to_oracle": 0.04385317374187994,
+          "acc_mixed": 0.69,
+          "tv_mixed_to_oracle": 0.04900580682028811,
+          "tv_rare_do_to_oracle": 0.08359928506480446,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.472,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.04800000000000004,
+          "tv_base_to_oracle": 0.07322765166904707,
+          "tv_obs_icu_to_oracle": 0.06570837916446633,
+          "acc_mixed": 0.68,
+          "tv_mixed_to_oracle": 0.05784253938191953,
+          "tv_rare_do_to_oracle": 0.0887077048217176,
+          "spurious_do_icu_shift": 5.551115123125783e-19
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.448,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.07306999677593086,
+          "tv_obs_icu_to_oracle": 0.0655571108377184,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.05656812232738605,
+          "tv_rare_do_to_oracle": 0.1074422453449883,
+          "spurious_do_icu_shift": 2.2204460492503132e-17
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.452,
+          "acc_obs_icu": 0.528,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.058812876740477166,
+          "tv_obs_icu_to_oracle": 0.05428249431688838,
+          "acc_mixed": 0.7,
+          "tv_mixed_to_oracle": 0.04953920026657808,
+          "tv_rare_do_to_oracle": 0.10465300847323034,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.09600000000000003,
+          "tv_obs_icu_to_oracle": 0.06326530030486241
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.09600000000000003,
+          "tv_obs_icu_to_oracle": 0.0654356758645258
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.09600000000000003,
+          "tv_obs_icu_to_oracle": 0.06414289729586835
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.10800000000000004,
+          "tv_obs_icu_to_oracle": 0.06659466408224313
+        }
+      }
+    },
+    {
+      "N": 500,
+      "seed": 2,
+      "n_rare_qs": 20,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.404,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.09999999999999998,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.57,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.404,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.09199999999999997,
+          "tv_base_to_oracle": 0.010537790336741747,
+          "tv_obs_icu_to_oracle": 0.025870718586942752,
+          "acc_mixed": 0.56,
+          "tv_mixed_to_oracle": 0.042429006948263036,
+          "tv_rare_do_to_oracle": 0.0890701447428935,
+          "spurious_do_icu_shift": 3.2751579226442116e-17
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.42,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.09200000000000003,
+          "tv_base_to_oracle": 0.011915603276966932,
+          "tv_obs_icu_to_oracle": 0.025493181954783947,
+          "acc_mixed": 0.56,
+          "tv_mixed_to_oracle": 0.04358160595798842,
+          "tv_rare_do_to_oracle": 0.06967969482239339,
+          "spurious_do_icu_shift": 1.5543122344752193e-17
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.484,
+          "gain_obs_icu": 0.07200000000000001,
+          "tv_base_to_oracle": 0.03636712996548009,
+          "tv_obs_icu_to_oracle": 0.04099846091096167,
+          "acc_mixed": 0.56,
+          "tv_mixed_to_oracle": 0.04042737408612304,
+          "tv_rare_do_to_oracle": 0.05446375962260273,
+          "spurious_do_icu_shift": 2.997602166487923e-17
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.416,
+          "acc_obs_icu": 0.484,
+          "gain_obs_icu": 0.068,
+          "tv_base_to_oracle": 0.03541349212526085,
+          "tv_obs_icu_to_oracle": 0.04046733366139873,
+          "acc_mixed": 0.57,
+          "tv_mixed_to_oracle": 0.03725119587845164,
+          "tv_rare_do_to_oracle": 0.047885824536330786,
+          "spurious_do_icu_shift": 9.992007221626408e-18
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.488,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.018221219879535764,
+          "tv_obs_icu_to_oracle": 0.03191059415527012,
+          "acc_mixed": 0.57,
+          "tv_mixed_to_oracle": 0.028400313162366894,
+          "tv_rare_do_to_oracle": 0.043948652309022694,
+          "spurious_do_icu_shift": 1.3600232051658167e-17
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.476,
+          "gain_obs_icu": 0.064,
+          "tv_obs_icu_to_oracle": 0.036916030785322206
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.4,
+          "acc_obs_icu": 0.488,
+          "gain_obs_icu": 0.08799999999999997,
+          "tv_obs_icu_to_oracle": 0.03520370895488436
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.392,
+          "acc_obs_icu": 0.484,
+          "gain_obs_icu": 0.09199999999999997,
+          "tv_obs_icu_to_oracle": 0.03528198954658643
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.388,
+          "acc_obs_icu": 0.488,
+          "gain_obs_icu": 0.09999999999999998,
+          "tv_obs_icu_to_oracle": 0.03519529380637066
+        }
+      }
+    },
+    {
+      "N": 500,
+      "seed": 3,
+      "n_rare_qs": 17,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.46,
+          "acc_obs_icu": 0.532,
+          "gain_obs_icu": 0.07200000000000001,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.65,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.484,
+          "acc_obs_icu": 0.528,
+          "gain_obs_icu": 0.04400000000000004,
+          "tv_base_to_oracle": 0.04751817206387077,
+          "tv_obs_icu_to_oracle": 0.05379604449118263,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.07285352960772612,
+          "tv_rare_do_to_oracle": 0.09592755761012633,
+          "spurious_do_icu_shift": 2.6645352591003756e-17
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.492,
+          "acc_obs_icu": 0.532,
+          "gain_obs_icu": 0.040000000000000036,
+          "tv_base_to_oracle": 0.0531191591221466,
+          "tv_obs_icu_to_oracle": 0.05695163682653204,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.08013911639831167,
+          "tv_rare_do_to_oracle": 0.07193198546682791,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.448,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.068,
+          "tv_base_to_oracle": 0.04296154205409846,
+          "tv_obs_icu_to_oracle": 0.050731126284123094,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.03771285194012778,
+          "tv_rare_do_to_oracle": 0.05724073295384249,
+          "spurious_do_icu_shift": 1.0408340855860843e-17
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.456,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.068,
+          "tv_base_to_oracle": 0.042755477305486005,
+          "tv_obs_icu_to_oracle": 0.050000904182944984,
+          "acc_mixed": 0.66,
+          "tv_mixed_to_oracle": 0.03849455493671735,
+          "tv_rare_do_to_oracle": 0.056698195862522935,
+          "spurious_do_icu_shift": 1.9290125052862094e-17
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.468,
+          "acc_obs_icu": 0.536,
+          "gain_obs_icu": 0.068,
+          "tv_base_to_oracle": 0.03042841947519361,
+          "tv_obs_icu_to_oracle": 0.03854715278052622,
+          "acc_mixed": 0.66,
+          "tv_mixed_to_oracle": 0.03649251352228632,
+          "tv_rare_do_to_oracle": 0.05654955302376328,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.496,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.01200000000000001,
+          "tv_obs_icu_to_oracle": 0.05535002848400175
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.488,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.028000000000000025,
+          "tv_obs_icu_to_oracle": 0.035644814314509485
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.476,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.04800000000000004,
+          "tv_obs_icu_to_oracle": 0.041539201309657714
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.484,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.03200000000000003,
+          "tv_obs_icu_to_oracle": 0.04548077168192566
+        }
+      }
+    },
+    {
+      "N": 500,
+      "seed": 4,
+      "n_rare_qs": 17,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.444,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.06,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.63,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.424,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.08400000000000002,
+          "tv_base_to_oracle": 0.02558944893271955,
+          "tv_obs_icu_to_oracle": 0.026961620506961916,
+          "acc_mixed": 0.63,
+          "tv_mixed_to_oracle": 0.043182050548877006,
+          "tv_rare_do_to_oracle": 0.11998143091325492,
+          "spurious_do_icu_shift": 2.6367796834847467e-17
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.436,
+          "acc_obs_icu": 0.5,
+          "gain_obs_icu": 0.064,
+          "tv_base_to_oracle": 0.01707620089227874,
+          "tv_obs_icu_to_oracle": 0.025305567630767932,
+          "acc_mixed": 0.63,
+          "tv_mixed_to_oracle": 0.04263082700755758,
+          "tv_rare_do_to_oracle": 0.07147453001126466,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.42,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.040696003190730856,
+          "tv_obs_icu_to_oracle": 0.044209846407005156,
+          "acc_mixed": 0.63,
+          "tv_mixed_to_oracle": 0.042655953864694035,
+          "tv_rare_do_to_oracle": 0.03265316943812697,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.416,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.08000000000000002,
+          "tv_base_to_oracle": 0.03597655001300403,
+          "tv_obs_icu_to_oracle": 0.03986963158282455,
+          "acc_mixed": 0.63,
+          "tv_mixed_to_oracle": 0.04239838945896548,
+          "tv_rare_do_to_oracle": 0.02271229508343779,
+          "spurious_do_icu_shift": 2.3037127760971997e-17
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.424,
+          "acc_obs_icu": 0.5,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.02126057951300674,
+          "tv_obs_icu_to_oracle": 0.02958107873974966,
+          "acc_mixed": 0.62,
+          "tv_mixed_to_oracle": 0.03762617601221956,
+          "tv_rare_do_to_oracle": 0.02177269506052591,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.416,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.10400000000000004,
+          "tv_obs_icu_to_oracle": 0.04474544250839286
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.408,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.10400000000000004,
+          "tv_obs_icu_to_oracle": 0.04456153589513339
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.408,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.10000000000000003,
+          "tv_obs_icu_to_oracle": 0.0432971482491389
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.424,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.08400000000000002,
+          "tv_obs_icu_to_oracle": 0.04801530635217992
+        }
+      }
+    },
+    {
+      "N": 500,
+      "seed": 5,
+      "n_rare_qs": 17,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.432,
+          "acc_obs_icu": 0.492,
+          "gain_obs_icu": 0.06,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.55,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.408,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.08800000000000002,
+          "tv_base_to_oracle": 0.022338336340997637,
+          "tv_obs_icu_to_oracle": 0.02706750806854879,
+          "acc_mixed": 0.54,
+          "tv_mixed_to_oracle": 0.044749127874866755,
+          "tv_rare_do_to_oracle": 0.07490072669628792,
+          "spurious_do_icu_shift": 1.8318679906315084e-17
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.432,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.064,
+          "tv_base_to_oracle": 0.02455593934937792,
+          "tv_obs_icu_to_oracle": 0.02671203328209817,
+          "acc_mixed": 0.54,
+          "tv_mixed_to_oracle": 0.047566750313629565,
+          "tv_rare_do_to_oracle": 0.0683495626501599,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.4,
+          "acc_obs_icu": 0.472,
+          "gain_obs_icu": 0.07199999999999995,
+          "tv_base_to_oracle": 0.04560232821342919,
+          "tv_obs_icu_to_oracle": 0.039545010218671406,
+          "acc_mixed": 0.56,
+          "tv_mixed_to_oracle": 0.034933584442125236,
+          "tv_rare_do_to_oracle": 0.054080788168564695,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.404,
+          "acc_obs_icu": 0.472,
+          "gain_obs_icu": 0.06799999999999995,
+          "tv_base_to_oracle": 0.04709177277011929,
+          "tv_obs_icu_to_oracle": 0.04128032081338082,
+          "acc_mixed": 0.57,
+          "tv_mixed_to_oracle": 0.03994766325194851,
+          "tv_rare_do_to_oracle": 0.05655086234065138,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.488,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.02957186929253953,
+          "tv_obs_icu_to_oracle": 0.02845053965559148,
+          "acc_mixed": 0.55,
+          "tv_mixed_to_oracle": 0.03355502454062513,
+          "tv_rare_do_to_oracle": 0.05246570053062978,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.38,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.132,
+          "tv_obs_icu_to_oracle": 0.04377862423310261
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.364,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.14800000000000002,
+          "tv_obs_icu_to_oracle": 0.0427478954314236
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.364,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.14400000000000002,
+          "tv_obs_icu_to_oracle": 0.0433055829936367
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.372,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.132,
+          "tv_obs_icu_to_oracle": 0.042707586157133125
+        }
+      }
+    },
+    {
+      "N": 7000,
+      "seed": 1,
+      "n_rare_qs": 8,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.468,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.055999999999999994,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.55,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.472,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.052000000000000046,
+          "tv_base_to_oracle": 0.0019165580386705072,
+          "tv_obs_icu_to_oracle": 0.006597967745320958,
+          "acc_mixed": 0.54,
+          "tv_mixed_to_oracle": 0.007765181039520922,
+          "tv_rare_do_to_oracle": 0.07490583932015185,
+          "spurious_do_icu_shift": 7.216449660063518e-18
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.472,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.052000000000000046,
+          "tv_base_to_oracle": 0.0020592224453484255,
+          "tv_obs_icu_to_oracle": 0.0065185594302755,
+          "acc_mixed": 0.54,
+          "tv_mixed_to_oracle": 0.0076375371662524,
+          "tv_rare_do_to_oracle": 0.0731279398773152,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.476,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.03600000000000003,
+          "tv_base_to_oracle": 0.014791631581907756,
+          "tv_obs_icu_to_oracle": 0.01394729009406925,
+          "acc_mixed": 0.54,
+          "tv_mixed_to_oracle": 0.013608783836010501,
+          "tv_rare_do_to_oracle": 0.06261550196516981,
+          "spurious_do_icu_shift": 4.718447854656916e-18
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.46,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.06,
+          "tv_base_to_oracle": 0.005220965201052555,
+          "tv_obs_icu_to_oracle": 0.009336033658126294,
+          "acc_mixed": 0.55,
+          "tv_mixed_to_oracle": 0.00971757376880139,
+          "tv_rare_do_to_oracle": 0.04426361201441194,
+          "spurious_do_icu_shift": 2.7478019859472624e-17
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.468,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.055999999999999994,
+          "tv_base_to_oracle": 0.001219772088926036,
+          "tv_obs_icu_to_oracle": 0.006140912265279986,
+          "acc_mixed": 0.55,
+          "tv_mixed_to_oracle": 0.007560371673312812,
+          "tv_rare_do_to_oracle": 0.046535805446774214,
+          "spurious_do_icu_shift": 3.9135361618036766e-17
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.496,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.01200000000000001,
+          "tv_obs_icu_to_oracle": 0.027801183330090917
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.516,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": -0.0040000000000000036,
+          "tv_obs_icu_to_oracle": 0.03649557433631519
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.504,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.01200000000000001,
+          "tv_obs_icu_to_oracle": 0.03031506638402363
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.496,
+          "acc_obs_icu": 0.508,
+          "gain_obs_icu": 0.01200000000000001,
+          "tv_obs_icu_to_oracle": 0.027644594672541174
+        }
+      }
+    },
+    {
+      "N": 7000,
+      "seed": 2,
+      "n_rare_qs": 7,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.396,
+          "acc_obs_icu": 0.492,
+          "gain_obs_icu": 0.09599999999999997,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.58,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.4,
+          "acc_obs_icu": 0.492,
+          "gain_obs_icu": 0.09199999999999997,
+          "tv_base_to_oracle": 0.002292638422181256,
+          "tv_obs_icu_to_oracle": 0.006459240255263395,
+          "acc_mixed": 0.58,
+          "tv_mixed_to_oracle": 0.007297038785160927,
+          "tv_rare_do_to_oracle": 0.04674601753914517,
+          "spurious_do_icu_shift": 9.436895709313831e-18
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.396,
+          "acc_obs_icu": 0.492,
+          "gain_obs_icu": 0.09599999999999997,
+          "tv_base_to_oracle": 0.0024606866120543726,
+          "tv_obs_icu_to_oracle": 0.00645912632502685,
+          "acc_mixed": 0.58,
+          "tv_mixed_to_oracle": 0.007530520397332272,
+          "tv_rare_do_to_oracle": 0.039658203962591794,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.404,
+          "acc_obs_icu": 0.5,
+          "gain_obs_icu": 0.09599999999999997,
+          "tv_base_to_oracle": 0.009575356853272184,
+          "tv_obs_icu_to_oracle": 0.009982379554594875,
+          "acc_mixed": 0.58,
+          "tv_mixed_to_oracle": 0.010216323013732462,
+          "tv_rare_do_to_oracle": 0.004405718773895346,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.388,
+          "acc_obs_icu": 0.492,
+          "gain_obs_icu": 0.10399999999999998,
+          "tv_base_to_oracle": 0.0044624350569585644,
+          "tv_obs_icu_to_oracle": 0.008555935170013074,
+          "acc_mixed": 0.58,
+          "tv_mixed_to_oracle": 0.007900770311555423,
+          "tv_rare_do_to_oracle": 0.006899562796249279,
+          "spurious_do_icu_shift": 4.163336342344337e-17
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.396,
+          "acc_obs_icu": 0.492,
+          "gain_obs_icu": 0.09599999999999997,
+          "tv_base_to_oracle": 0.0019023069916434116,
+          "tv_obs_icu_to_oracle": 0.006647533835674409,
+          "acc_mixed": 0.58,
+          "tv_mixed_to_oracle": 0.007350452613100502,
+          "tv_rare_do_to_oracle": 0.008693494252972176,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.408,
+          "acc_obs_icu": 0.48,
+          "gain_obs_icu": 0.07200000000000001,
+          "tv_obs_icu_to_oracle": 0.023755218617479677
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.416,
+          "acc_obs_icu": 0.476,
+          "gain_obs_icu": 0.06,
+          "tv_obs_icu_to_oracle": 0.02843543573605519
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.412,
+          "acc_obs_icu": 0.476,
+          "gain_obs_icu": 0.064,
+          "tv_obs_icu_to_oracle": 0.027811747779509757
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.404,
+          "acc_obs_icu": 0.48,
+          "gain_obs_icu": 0.07599999999999996,
+          "tv_obs_icu_to_oracle": 0.02441844378502414
+        }
+      }
+    },
+    {
+      "N": 7000,
+      "seed": 3,
+      "n_rare_qs": 15,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.48,
+          "acc_obs_icu": 0.54,
+          "gain_obs_icu": 0.06000000000000005,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.48,
+          "acc_obs_icu": 0.544,
+          "gain_obs_icu": 0.06400000000000006,
+          "tv_base_to_oracle": 0.0042352723188499915,
+          "tv_obs_icu_to_oracle": 0.00879769979187379,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.009436862614254892,
+          "tv_rare_do_to_oracle": 0.04049024689720047,
+          "spurious_do_icu_shift": 1.3877787807814458e-18
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.476,
+          "acc_obs_icu": 0.54,
+          "gain_obs_icu": 0.06400000000000006,
+          "tv_base_to_oracle": 0.0048791881984997865,
+          "tv_obs_icu_to_oracle": 0.008856602155567071,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.009628441231607065,
+          "tv_rare_do_to_oracle": 0.032473365774067106,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.48,
+          "acc_obs_icu": 0.536,
+          "gain_obs_icu": 0.05600000000000005,
+          "tv_base_to_oracle": 0.004756018313275551,
+          "tv_obs_icu_to_oracle": 0.009193936329709244,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.012161623624764828,
+          "tv_rare_do_to_oracle": 0.023996507384217484,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.476,
+          "acc_obs_icu": 0.54,
+          "gain_obs_icu": 0.06400000000000006,
+          "tv_base_to_oracle": 0.010930987346774713,
+          "tv_obs_icu_to_oracle": 0.016467646501600163,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.015472831933406815,
+          "tv_rare_do_to_oracle": 0.026128369938227612,
+          "spurious_do_icu_shift": 3.0531133177191805e-18
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.476,
+          "acc_obs_icu": 0.54,
+          "gain_obs_icu": 0.06400000000000006,
+          "tv_base_to_oracle": 0.004832216271756774,
+          "tv_obs_icu_to_oracle": 0.009250817980381182,
+          "acc_mixed": 0.67,
+          "tv_mixed_to_oracle": 0.010690452923526416,
+          "tv_rare_do_to_oracle": 0.024775355892077803,
+          "spurious_do_icu_shift": 2.4147350785597155e-17
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.48,
+          "acc_obs_icu": 0.536,
+          "gain_obs_icu": 0.05600000000000005,
+          "tv_obs_icu_to_oracle": 0.022970273003459867
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.472,
+          "acc_obs_icu": 0.548,
+          "gain_obs_icu": 0.07600000000000007,
+          "tv_obs_icu_to_oracle": 0.02329614756792647
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.5,
+          "acc_obs_icu": 0.544,
+          "gain_obs_icu": 0.04400000000000004,
+          "tv_obs_icu_to_oracle": 0.020745677527588748
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.476,
+          "acc_obs_icu": 0.544,
+          "gain_obs_icu": 0.06800000000000006,
+          "tv_obs_icu_to_oracle": 0.0230380126390865
+        }
+      }
+    },
+    {
+      "N": 7000,
+      "seed": 4,
+      "n_rare_qs": 9,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.52,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.436,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.08400000000000002,
+          "tv_base_to_oracle": 0.01185427353588549,
+          "tv_obs_icu_to_oracle": 0.013080565622815005,
+          "acc_mixed": 0.52,
+          "tv_mixed_to_oracle": 0.011428032369120916,
+          "tv_rare_do_to_oracle": 0.07991790391908091,
+          "spurious_do_icu_shift": 1.27675647831893e-17
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.08000000000000002,
+          "tv_base_to_oracle": 0.010611151336461845,
+          "tv_obs_icu_to_oracle": 0.012692297516820022,
+          "acc_mixed": 0.52,
+          "tv_mixed_to_oracle": 0.011124769181454101,
+          "tv_rare_do_to_oracle": 0.0408048587082891,
+          "spurious_do_icu_shift": 2.3314683517128286e-17
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.428,
+          "acc_obs_icu": 0.516,
+          "gain_obs_icu": 0.08800000000000002,
+          "tv_base_to_oracle": 0.014387452968746071,
+          "tv_obs_icu_to_oracle": 0.017491023733569623,
+          "acc_mixed": 0.51,
+          "tv_mixed_to_oracle": 0.014851336678177807,
+          "tv_rare_do_to_oracle": 0.022738350415752454,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.428,
+          "acc_obs_icu": 0.524,
+          "gain_obs_icu": 0.09600000000000003,
+          "tv_base_to_oracle": 0.013147242651057212,
+          "tv_obs_icu_to_oracle": 0.020165495089018493,
+          "acc_mixed": 0.51,
+          "tv_mixed_to_oracle": 0.016044002178714937,
+          "tv_rare_do_to_oracle": 0.019561507177153537,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.52,
+          "gain_obs_icu": 0.08000000000000002,
+          "tv_base_to_oracle": 0.010639604138901368,
+          "tv_obs_icu_to_oracle": 0.012340359688675116,
+          "acc_mixed": 0.52,
+          "tv_mixed_to_oracle": 0.011087166521482334,
+          "tv_rare_do_to_oracle": 0.018327074649947914,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.07200000000000001,
+          "tv_obs_icu_to_oracle": 0.040072112820004224
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.428,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.07600000000000001,
+          "tv_obs_icu_to_oracle": 0.046289406367196445
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.432,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.07200000000000001,
+          "tv_obs_icu_to_oracle": 0.045543992060242
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.512,
+          "gain_obs_icu": 0.07200000000000001,
+          "tv_obs_icu_to_oracle": 0.03973861608647381
+        }
+      }
+    },
+    {
+      "N": 7000,
+      "seed": 5,
+      "n_rare_qs": 9,
+      "frozen_encoder": {
+        "True BN (Oracle)": {
+          "acc_base": 0.492,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.01200000000000001,
+          "tv_base_to_oracle": 0.0,
+          "tv_obs_icu_to_oracle": 0.0,
+          "acc_mixed": 0.5,
+          "tv_mixed_to_oracle": 0.0,
+          "tv_rare_do_to_oracle": 0.0,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Unif)": {
+          "acc_base": 0.464,
+          "acc_obs_icu": 0.5,
+          "gain_obs_icu": 0.035999999999999976,
+          "tv_base_to_oracle": 0.013580789866425316,
+          "tv_obs_icu_to_oracle": 0.014116592040160053,
+          "acc_mixed": 0.5,
+          "tv_mixed_to_oracle": 0.013947644604207853,
+          "tv_rare_do_to_oracle": 0.04194513039280669,
+          "spurious_do_icu_shift": 0.0
+        },
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.464,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.03999999999999998,
+          "tv_base_to_oracle": 0.012647407467262995,
+          "tv_obs_icu_to_oracle": 0.013364138728555843,
+          "acc_mixed": 0.5,
+          "tv_mixed_to_oracle": 0.013328230596901533,
+          "tv_rare_do_to_oracle": 0.02822360142349636,
+          "spurious_do_icu_shift": 0.0
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.456,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.03999999999999998,
+          "tv_base_to_oracle": 0.02406979627949748,
+          "tv_obs_icu_to_oracle": 0.024575282102621457,
+          "acc_mixed": 0.5,
+          "tv_mixed_to_oracle": 0.022814155077951412,
+          "tv_rare_do_to_oracle": 0.02192208011379704,
+          "spurious_do_icu_shift": 8.326672684688674e-19
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.456,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.03999999999999998,
+          "tv_base_to_oracle": 0.023429796178864096,
+          "tv_obs_icu_to_oracle": 0.02248110508389276,
+          "acc_mixed": 0.5,
+          "tv_mixed_to_oracle": 0.020752786882390267,
+          "tv_rare_do_to_oracle": 0.021259387503709443,
+          "spurious_do_icu_shift": 0.0
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.464,
+          "acc_obs_icu": 0.504,
+          "gain_obs_icu": 0.03999999999999998,
+          "tv_base_to_oracle": 0.014389160920606258,
+          "tv_obs_icu_to_oracle": 0.014595785388146829,
+          "acc_mixed": 0.5,
+          "tv_mixed_to_oracle": 0.014407343942886588,
+          "tv_rare_do_to_oracle": 0.018406872857672826,
+          "spurious_do_icu_shift": 0.0
+        }
+      },
+      "e2e_factor_cbm": {
+        "Smoothed-CPT (Marg)": {
+          "acc_base": 0.432,
+          "acc_obs_icu": 0.488,
+          "gain_obs_icu": 0.055999999999999994,
+          "tv_obs_icu_to_oracle": 0.040337388680717
+        },
+        "UnsharedNeural": {
+          "acc_base": 0.44,
+          "acc_obs_icu": 0.496,
+          "gain_obs_icu": 0.055999999999999994,
+          "tv_obs_icu_to_oracle": 0.04888462145460449
+        },
+        "RelFactor (8b)": {
+          "acc_base": 0.424,
+          "acc_obs_icu": 0.484,
+          "gain_obs_icu": 0.06,
+          "tv_obs_icu_to_oracle": 0.046736508006543456
+        },
+        "RelFactor-Prior CPT": {
+          "acc_base": 0.432,
+          "acc_obs_icu": 0.484,
+          "gain_obs_icu": 0.05199999999999999,
+          "tv_obs_icu_to_oracle": 0.04203417159636446
+        }
+      }
+    }
+  ]
+}
